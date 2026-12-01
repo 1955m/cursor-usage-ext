@@ -1,0 +1,44 @@
+name: release
+on:
+  push:
+    tags:
+      - "v*"
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: npm test
+      - name: Zip the extension and publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          version=$(node -p "require('./package.json').version")
+          tag="${GITHUB_REF_NAME#v}"
+          if [ "$tag" != "$version" ]; then
+            echo "tag v$tag does not match package.json version $version"
+            exit 1
+          fi
+          manifest_version=$(node -p "require('./dist/manifest.json').version")
+          if [ "$manifest_version" != "$version" ]; then
+            echo "manifest version $manifest_version does not match package.json $version"
+            exit 1
+          fi
+          name="cursor-usage-$version"
+          stage="${RUNNER_TEMP}/$name"
+          rm -rf "$stage"
+          mkdir -p "$stage"
+          cp -a dist/. "$stage/"
+          ( cd "$RUNNER_TEMP" && zip -r -X "$GITHUB_WORKSPACE/$name.zip" "$name" )
+          node scripts/release-notes.mjs "$version" > "$RUNNER_TEMP/release-notes.md"
+          gh release create "v$version" "$name.zip" --title "v$version" --notes-file "$RUNNER_TEMP/release-notes.md"
