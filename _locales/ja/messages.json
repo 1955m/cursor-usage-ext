@@ -1,0 +1,2056 @@
+{
+  "lang__auto": {
+    "description": "lang__auto",
+    "message": "自動（ブラウザの言語）"
+  },
+  "appName": {
+    "description": "appName",
+    "message": "Cursor の使用量"
+  },
+  "noData": {
+    "description": "noData",
+    "message": "最初の更新が終わると数字が出ます"
+  },
+  "noDataHint": {
+    "description": "noDataHint",
+    "message": "拡張機能は 5 分ごとに更新します。「今すぐ更新」も押せます。"
+  },
+  "status__signedOut": {
+    "description": "status__signedOut",
+    "message": "Cursor にサインインしていません。この Chrome プロファイルで cursor.com にサインインしてください。"
+  },
+  "status__signedOutHint": {
+    "description": "status__signedOutHint",
+    "message": "サインインすると、次の更新（5 分以内）で自動的に戻ります。「今すぐ更新」も押せます。"
+  },
+  "status__error": {
+    "description": "status__error",
+    "message": "更新に失敗しました"
+  },
+  "status__errorHint": {
+    "description": "status__errorHint",
+    "message": "次の予定時刻に再試行します。続けては再試行しません。詳細はダッシュボードの「診断」を見てください。"
+  },
+  "status__stale": {
+    "description": "status__stale",
+    "message": "数字が古くなっています"
+  },
+  "status__ok": {
+    "description": "status__ok",
+    "message": "正常"
+  },
+  "status__partial": {
+    "description": "status__partial",
+    "message": "$p1$ 件の更新に失敗しました",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "status__running": {
+    "description": "status__running",
+    "message": "更新中…"
+  },
+  "status__lastError": {
+    "description": "status__lastError",
+    "message": "$p1$: $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "popup__today": {
+    "description": "popup__today",
+    "message": "今日"
+  },
+  "popup__requests": {
+    "description": "popup__requests",
+    "message": "$p1$ リクエスト",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "popup__cycleLeft": {
+    "description": "popup__cycleLeft",
+    "message": "期間の残り"
+  },
+  "popup__daysUnit": {
+    "description": "popup__daysUnit",
+    "message": "$p1$ 日",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "popup__cycleEnded": {
+    "description": "popup__cycleEnded",
+    "message": "期間は終了"
+  },
+  "popup__projection": {
+    "description": "popup__projection",
+    "message": "期間終了時"
+  },
+  "popup__projectionTooEarly": {
+    "description": "popup__projectionTooEarly",
+    "message": "期間が始まったばかりで、まだ予測できません"
+  },
+  "popup__projectionNone": {
+    "description": "popup__projectionNone",
+    "message": "—"
+  },
+  "popup__lastUpdate": {
+    "description": "popup__lastUpdate",
+    "message": "最終更新"
+  },
+  "popup__autoPaused": {
+    "description": "popup__autoPaused",
+    "message": "自動更新は停止中"
+  },
+  "popup__nextUpdate": {
+    "description": "popup__nextUpdate",
+    "message": "次の更新"
+  },
+  "popup__nextIn": {
+    "description": "popup__nextIn",
+    "message": "あと $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "popup__nextSoon": {
+    "description": "popup__nextSoon",
+    "message": "まもなく"
+  },
+  "popup__fetchNow": {
+    "description": "popup__fetchNow",
+    "message": "今すぐ更新"
+  },
+  "popup__fetching": {
+    "description": "popup__fetching",
+    "message": "更新中…"
+  },
+  "popup__openDashboard": {
+    "description": "popup__openDashboard",
+    "message": "ダッシュボードを開く"
+  },
+  "pools__cursor__label": {
+    "description": "pools__cursor__label",
+    "message": "Cursor モデル"
+  },
+  "pools__cursor__short": {
+    "description": "pools__cursor__short",
+    "message": "Cursor"
+  },
+  "pools__cursor__members": {
+    "description": "pools__cursor__members",
+    "message": "Grok、Composer、Auto"
+  },
+  "pools__cursor__hint": {
+    "description": "pools__cursor__hint",
+    "message": "Grok、Composer、Auto はこの枠を使います"
+  },
+  "pools__other__label": {
+    "description": "pools__other__label",
+    "message": "その他のモデル"
+  },
+  "pools__other__short": {
+    "description": "pools__other__short",
+    "message": "その他"
+  },
+  "pools__other__members": {
+    "description": "pools__other__members",
+    "message": "Claude、GPT、Gemini など"
+  },
+  "pools__other__hint": {
+    "description": "pools__other__hint",
+    "message": "Claude、GPT、Gemini などの外部モデルはこの枠を使います"
+  },
+  "pools__of": {
+    "description": "pools__of",
+    "message": "約 $p1$ / $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "pools__sizeUnknown": {
+    "description": "pools__sizeUnknown",
+    "message": "金額はまだ推定できません"
+  },
+  "pools__open": {
+    "description": "pools__open",
+    "message": "未満"
+  },
+  "pools__full": {
+    "description": "pools__full",
+    "message": "使い切り"
+  },
+  "pools__unknown": {
+    "description": "pools__unknown",
+    "message": "数字なし"
+  },
+  "pools__fullSince": {
+    "description": "pools__fullSince",
+    "message": "$p1$ から",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__fullAtLeast": {
+    "description": "pools__fullAtLeast",
+    "message": "少なくとも $p1$ から",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__extraAfterFull": {
+    "description": "pools__extraAfterFull",
+    "message": "使い切り後の追加: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__extraEarlier": {
+    "description": "pools__extraEarlier",
+    "message": "この期間に一度使い切り、追加 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__barLabel": {
+    "description": "pools__barLabel",
+    "message": "$p1$ の使用率",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__extraTitle": {
+    "description": "pools__extraTitle",
+    "message": "追加使用量"
+  },
+  "pools__extraHint": {
+    "description": "pools__extraHint",
+    "message": "枠を使い切ってから始まり、使った分だけ課金されます"
+  },
+  "pools__extraNone": {
+    "description": "pools__extraNone",
+    "message": "この期間の追加使用量はありません"
+  },
+  "pools__extraPool": {
+    "description": "pools__extraPool",
+    "message": "$p1$ $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "pools__latest": {
+    "description": "pools__latest",
+    "message": "最近の利用"
+  },
+  "pools__latestExtra": {
+    "description": "pools__latestExtra",
+    "message": "追加"
+  },
+  "pools__latestNone": {
+    "description": "pools__latestNone",
+    "message": "利用はまだありません"
+  },
+  "pools__latestLine": {
+    "description": "pools__latestLine",
+    "message": "$p1$ · $p2$ · $p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "pools__blended": {
+    "description": "pools__blended",
+    "message": "含まれる使用量（2 つの枠の合計）"
+  },
+  "pools__blendedHint": {
+    "description": "pools__blendedHint",
+    "message": "2 つの枠を合わせたもので、1 つの枠ではありません"
+  },
+  "pools__blendedOf": {
+    "description": "pools__blendedOf",
+    "message": "$p1$ / 約 $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "pools__blendedUsed": {
+    "description": "pools__blendedUsed",
+    "message": "$p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__bonus": {
+    "description": "pools__bonus",
+    "message": "うちボーナス"
+  },
+  "pools__plan": {
+    "description": "pools__plan",
+    "message": "プラン: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__planSize": {
+    "description": "pools__planSize",
+    "message": "2 つの枠の合計 約 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__changed": {
+    "description": "pools__changed",
+    "message": "$p1$ に枠の大きさが変わりました: 合計 約 $p2$ → $p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "pools__projection": {
+    "description": "pools__projection",
+    "message": "期間終了時"
+  },
+  "pools__projectEnd": {
+    "description": "pools__projectEnd",
+    "message": "約 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__projectFull": {
+    "description": "pools__projectFull",
+    "message": "$p1$ 頃に使い切り",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__projectOk": {
+    "description": "pools__projectOk",
+    "message": "期間内には使い切りません"
+  },
+  "pools__projectFullNow": {
+    "description": "pools__projectFullNow",
+    "message": "使い切り"
+  },
+  "pools__clampNote": {
+    "description": "pools__clampNote",
+    "message": "割合は 100% で止まります。使い切り後は追加使用量になり、割合は上がりません。"
+  },
+  "pools__estimateNote": {
+    "description": "pools__estimateNote",
+    "message": "枠の金額は更新ごとの割合から推定しているので「約」と表示します。"
+  },
+  "pools__apiMessages": {
+    "description": "pools__apiMessages",
+    "message": "Cursor 自身のメッセージ（英語、参考）"
+  },
+  "pools__sizeRow": {
+    "description": "pools__sizeRow",
+    "message": "2 つの枠の大きさ（推定）"
+  },
+  "pools__cursorSize": {
+    "description": "pools__cursorSize",
+    "message": "Cursor モデルの枠"
+  },
+  "pools__otherSize": {
+    "description": "pools__otherSize",
+    "message": "その他のモデルの枠"
+  },
+  "pools__sizeTotal": {
+    "description": "pools__sizeTotal",
+    "message": "2 つの枠の合計"
+  },
+  "pools__sizeHistory": {
+    "description": "pools__sizeHistory",
+    "message": "枠の大きさの変更（推定）"
+  },
+  "pools__approx": {
+    "description": "pools__approx",
+    "message": "約 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__approxChange": {
+    "description": "pools__approxChange",
+    "message": "約 $p1$ → $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "pools__sizeAt": {
+    "description": "pools__sizeAt",
+    "message": "Cursor $p1$、その他 $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "auto__pause": {
+    "description": "auto__pause",
+    "message": "自動更新を停止"
+  },
+  "auto__resume": {
+    "description": "auto__resume",
+    "message": "自動更新を再開"
+  },
+  "auto__paused": {
+    "description": "auto__paused",
+    "message": "自動更新は停止中"
+  },
+  "auto__running": {
+    "description": "auto__running",
+    "message": "自動更新はオン"
+  },
+  "auto__pausedShort": {
+    "description": "auto__pausedShort",
+    "message": "手動更新のみ"
+  },
+  "auto__diag": {
+    "description": "auto__diag",
+    "message": "自動更新"
+  },
+  "auto__diagPaused": {
+    "description": "auto__diagPaused",
+    "message": "停止"
+  },
+  "auto__diagRunning": {
+    "description": "auto__diagRunning",
+    "message": "オン"
+  },
+  "auto__failed": {
+    "description": "auto__failed",
+    "message": "自動更新を切り替えられませんでした"
+  },
+  "time__justNow": {
+    "description": "time__justNow",
+    "message": "たった今"
+  },
+  "time__secondsAgo": {
+    "description": "time__secondsAgo",
+    "message": "$p1$ 秒前",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "time__minutesAgo": {
+    "description": "time__minutesAgo",
+    "message": "$p1$ 分前",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "time__hoursAgo": {
+    "description": "time__hoursAgo",
+    "message": "$p1$ 時間前",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "time__daysAgo": {
+    "description": "time__daysAgo",
+    "message": "$p1$ 日前",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "time__minSec": {
+    "description": "time__minSec",
+    "message": "$p1$ 分 $p2$ 秒",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "time__sec": {
+    "description": "time__sec",
+    "message": "$p1$ 秒",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "time__never": {
+    "description": "time__never",
+    "message": "未更新"
+  },
+  "nav__overview": {
+    "description": "nav__overview",
+    "message": "概要"
+  },
+  "nav__team": {
+    "description": "nav__team",
+    "message": "チーム枠"
+  },
+  "nav__daily": {
+    "description": "nav__daily",
+    "message": "日別"
+  },
+  "nav__ptrend": {
+    "description": "nav__ptrend",
+    "message": "枠の推移"
+  },
+  "nav__trend": {
+    "description": "nav__trend",
+    "message": "累計"
+  },
+  "nav__models": {
+    "description": "nav__models",
+    "message": "モデル"
+  },
+  "nav__extra": {
+    "description": "nav__extra",
+    "message": "追加使用量"
+  },
+  "nav__breakdown": {
+    "description": "nav__breakdown",
+    "message": "日別の表"
+  },
+  "nav__events": {
+    "description": "nav__events",
+    "message": "イベント"
+  },
+  "nav__cycles": {
+    "description": "nav__cycles",
+    "message": "過去の期間"
+  },
+  "nav__plan": {
+    "description": "nav__plan",
+    "message": "プランと上限"
+  },
+  "nav__more": {
+    "description": "nav__more",
+    "message": "その他"
+  },
+  "nav__diagnostics": {
+    "description": "nav__diagnostics",
+    "message": "診断"
+  },
+  "nav__database": {
+    "description": "nav__database",
+    "message": "データベース"
+  },
+  "dash__title": {
+    "description": "dash__title",
+    "message": "Cursor 使用量ダッシュボード"
+  },
+  "dash__cycle": {
+    "description": "dash__cycle",
+    "message": "請求期間"
+  },
+  "dash__cycleRange": {
+    "description": "dash__cycleRange",
+    "message": "$p1$ – $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "dash__currentCycle": {
+    "description": "dash__currentCycle",
+    "message": "（現在）"
+  },
+  "dash__lastUpdate": {
+    "description": "dash__lastUpdate",
+    "message": "最終更新"
+  },
+  "dash__fetchNow": {
+    "description": "dash__fetchNow",
+    "message": "今すぐ更新"
+  },
+  "dash__fetching": {
+    "description": "dash__fetching",
+    "message": "更新中…"
+  },
+  "dash__fetchDone": {
+    "description": "dash__fetchDone",
+    "message": "更新しました"
+  },
+  "dash__fetchFailed": {
+    "description": "dash__fetchFailed",
+    "message": "更新に失敗しました"
+  },
+  "dash__loading": {
+    "description": "dash__loading",
+    "message": "読み込み中…"
+  },
+  "dash__loadFailed": {
+    "description": "dash__loadFailed",
+    "message": "データベースを読めませんでした"
+  },
+  "dash__updated": {
+    "description": "dash__updated",
+    "message": "データを更新しました"
+  },
+  "cards__included": {
+    "description": "cards__included",
+    "message": "含まれる使用量"
+  },
+  "cards__covered": {
+    "description": "cards__covered",
+    "message": "含まれる使用量として数えた支出"
+  },
+  "cards__coveredSub": {
+    "description": "cards__coveredSub",
+    "message": "うちボーナス $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cards__extra": {
+    "description": "cards__extra",
+    "message": "追加使用量"
+  },
+  "cards__extraSub": {
+    "description": "cards__extraSub",
+    "message": "使った分だけ課金（オンデマンド）"
+  },
+  "cards__today": {
+    "description": "cards__today",
+    "message": "今日"
+  },
+  "cards__todaySub": {
+    "description": "cards__todaySub",
+    "message": "$p1$ リクエスト",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cards__cycleSpend": {
+    "description": "cards__cycleSpend",
+    "message": "この期間のイベント合計"
+  },
+  "cards__cycleSpendSub": {
+    "description": "cards__cycleSpendSub",
+    "message": "$p1$ リクエスト",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cards__daysLeft": {
+    "description": "cards__daysLeft",
+    "message": "残り日数"
+  },
+  "cards__daysUnit": {
+    "description": "cards__daysUnit",
+    "message": "$p1$ 日",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cards__daysLeftSub": {
+    "description": "cards__daysLeftSub",
+    "message": "期間の終了 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cards__projection": {
+    "description": "cards__projection",
+    "message": "期間終了時"
+  },
+  "cards__projectionSub": {
+    "description": "cards__projectionSub",
+    "message": "今のペースで、枠ごとに予測"
+  },
+  "cards__projectionNA": {
+    "description": "cards__projectionNA",
+    "message": "—"
+  },
+  "cards__dailyAvg": {
+    "description": "cards__dailyAvg",
+    "message": "1 日の平均"
+  },
+  "cards__dailyAvgSub": {
+    "description": "cards__dailyAvgSub",
+    "message": "この期間の今日まで"
+  },
+  "daily__title": {
+    "description": "daily__title",
+    "message": "日別の使用量"
+  },
+  "daily__caption": {
+    "description": "daily__caption",
+    "message": "1 日のイベント金額（ドル）。破線があるときは、2 つの枠を合わせた 1 日あたりの平均（推定）です。"
+  },
+  "daily__paceLine": {
+    "description": "daily__paceLine",
+    "message": "1 日の平均分（推定）"
+  },
+  "daily__barLabel": {
+    "description": "daily__barLabel",
+    "message": "$p1$: $p2$、$p3$ リクエスト",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "daily__chartLabel": {
+    "description": "daily__chartLabel",
+    "message": "$p1$ 日分の日別使用量、合計 $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "daily__extraPart": {
+    "description": "daily__extraPart",
+    "message": "うち追加"
+  },
+  "trend__title": {
+    "description": "trend__title",
+    "message": "累計の推移"
+  },
+  "trend__caption": {
+    "description": "trend__caption",
+    "message": "期間の始まりからのイベント金額を、2 つの枠の合計（推定、破線があるとき）と比べ、今のペースで期間の終わりまで予測します。"
+  },
+  "trend__cumulative": {
+    "description": "trend__cumulative",
+    "message": "累計の使用量"
+  },
+  "trend__limit": {
+    "description": "trend__limit",
+    "message": "2 つの枠の合計（推定）"
+  },
+  "trend__projected": {
+    "description": "trend__projected",
+    "message": "予測"
+  },
+  "trend__chartLabel": {
+    "description": "trend__chartLabel",
+    "message": "累計使用量の折れ線"
+  },
+  "ptrend__title": {
+    "description": "ptrend__title",
+    "message": "枠の推移（5 分ごと）"
+  },
+  "ptrend__caption": {
+    "description": "ptrend__caption",
+    "message": "更新のたび（約 5 分）に、Cursor モデルとその他のモデルの使用率、および追加使用量を記録します。縦の破線は枠の大きさが変わった時刻（たとえばプランの変更）で、前後の割合は同じ基準ではありません。API に過去の割合はないので、インストール後の読み取りだけを表示します。"
+  },
+  "ptrend__today": {
+    "description": "ptrend__today",
+    "message": "今日"
+  },
+  "ptrend__cycle": {
+    "description": "ptrend__cycle",
+    "message": "この期間"
+  },
+  "ptrend__rangeLabel": {
+    "description": "ptrend__rangeLabel",
+    "message": "範囲"
+  },
+  "ptrend__pctTitle": {
+    "description": "ptrend__pctTitle",
+    "message": "使用率"
+  },
+  "ptrend__extraTitle": {
+    "description": "ptrend__extraTitle",
+    "message": "追加使用量（ドル）"
+  },
+  "ptrend__cursorSeries": {
+    "description": "ptrend__cursorSeries",
+    "message": "Cursor モデル"
+  },
+  "ptrend__otherSeries": {
+    "description": "ptrend__otherSeries",
+    "message": "その他のモデル"
+  },
+  "ptrend__extraSeries": {
+    "description": "ptrend__extraSeries",
+    "message": "追加使用量"
+  },
+  "ptrend__markerLegend": {
+    "description": "ptrend__markerLegend",
+    "message": "枠の大きさの変更（たとえばプランの変更）"
+  },
+  "ptrend__marker": {
+    "description": "ptrend__marker",
+    "message": "枠の変更 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "ptrend__markerTitle": {
+    "description": "ptrend__markerTitle",
+    "message": "$p1$: 2 つの枠の合計 約 $p2$ → $p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "ptrend__since": {
+    "description": "ptrend__since",
+    "message": "インストール後の読み取り（$p1$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "ptrend__none": {
+    "description": "ptrend__none",
+    "message": "この範囲に読み取りはありません"
+  },
+  "ptrend__pctChartLabel": {
+    "description": "ptrend__pctChartLabel",
+    "message": "Cursor モデルとその他のモデルの使用率"
+  },
+  "ptrend__extraChartLabel": {
+    "description": "ptrend__extraChartLabel",
+    "message": "追加使用量の折れ線"
+  },
+  "models__title": {
+    "description": "models__title",
+    "message": "モデルの使用"
+  },
+  "models__stackedCaption": {
+    "description": "models__stackedCaption",
+    "message": "日ごとのモデル別金額（最大 6 つ、残りは「その他」）。"
+  },
+  "models__shareTitle": {
+    "description": "models__shareTitle",
+    "message": "モデルの割合"
+  },
+  "models__other": {
+    "description": "models__other",
+    "message": "その他"
+  },
+  "models__model": {
+    "description": "models__model",
+    "message": "モデル"
+  },
+  "models__requests": {
+    "description": "models__requests",
+    "message": "リクエスト"
+  },
+  "models__inputTokens": {
+    "description": "models__inputTokens",
+    "message": "入力"
+  },
+  "models__outputTokens": {
+    "description": "models__outputTokens",
+    "message": "出力"
+  },
+  "models__cacheRead": {
+    "description": "models__cacheRead",
+    "message": "キャッシュ読み取り"
+  },
+  "models__cacheWrite": {
+    "description": "models__cacheWrite",
+    "message": "キャッシュ書き込み"
+  },
+  "models__tokens": {
+    "description": "models__tokens",
+    "message": "トークン"
+  },
+  "models__amount": {
+    "description": "models__amount",
+    "message": "金額"
+  },
+  "models__share": {
+    "description": "models__share",
+    "message": "割合"
+  },
+  "models__covered": {
+    "description": "models__covered",
+    "message": "含まれる使用量"
+  },
+  "models__extra": {
+    "description": "models__extra",
+    "message": "追加"
+  },
+  "models__total": {
+    "description": "models__total",
+    "message": "合計"
+  },
+  "models__chartLabel": {
+    "description": "models__chartLabel",
+    "message": "日ごとのモデル別金額の積み上げ"
+  },
+  "models__aggTitle": {
+    "description": "models__aggTitle",
+    "message": "期間のモデル合計（API）"
+  },
+  "models__aggCaption": {
+    "description": "models__aggCaption",
+    "message": "集計された使用イベントから。含まれる使用量のイベントだけです。"
+  },
+  "models__tier": {
+    "description": "models__tier",
+    "message": "階層"
+  },
+  "models__pool": {
+    "description": "models__pool",
+    "message": "枠"
+  },
+  "models__poolTitle": {
+    "description": "models__poolTitle",
+    "message": "枠ごと"
+  },
+  "models__poolCaption": {
+    "description": "models__poolCaption",
+    "message": "モデルが属する枠ごとの合計。追加は、枠を使い切ったあとの従量分です。枠は Cursor の Auto モデル一覧が優先され、なければ Grok、Composer、Auto が Cursor モデル、残りがその他です。"
+  },
+  "models__rangeToday": {
+    "description": "models__rangeToday",
+    "message": "今日"
+  },
+  "models__rangeCycle": {
+    "description": "models__rangeCycle",
+    "message": "この期間"
+  },
+  "models__rangeLabel": {
+    "description": "models__rangeLabel",
+    "message": "範囲"
+  },
+  "models__todayStacked": {
+    "description": "models__todayStacked",
+    "message": "今日の時間ごとのモデル別金額（最大 6 つ、残りは「その他」）。"
+  },
+  "models__hourLabel": {
+    "description": "models__hourLabel",
+    "message": "$p1$:00",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "models__todayEmpty": {
+    "description": "models__todayEmpty",
+    "message": "今日のイベントはまだありません"
+  },
+  "models__requestsShort": {
+    "description": "models__requestsShort",
+    "message": "$p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "team__label": {
+    "description": "team__label",
+    "message": "チーム枠"
+  },
+  "team__of": {
+    "description": "team__of",
+    "message": "$p1$ / $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "team__left": {
+    "description": "team__left",
+    "message": "残り $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "team__overBy": {
+    "description": "team__overBy",
+    "message": "$p1$ 超過",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "team__warn": {
+    "description": "team__warn",
+    "message": "ほぼ使い切り"
+  },
+  "team__critical": {
+    "description": "team__critical",
+    "message": "あとわずか"
+  },
+  "team__over": {
+    "description": "team__over",
+    "message": "上限を超過"
+  },
+  "team__title": {
+    "description": "team__title",
+    "message": "チーム枠の推移"
+  },
+  "team__caption": {
+    "description": "team__caption",
+    "message": "更新のたびに、チームの共有枠の使用額（ドル）を、チームのハード上限（破線）と並べて記録します。横軸は請求期間全体です。欠けた読み取りは 0 にしません。"
+  },
+  "team__series": {
+    "description": "team__series",
+    "message": "チームの使用額"
+  },
+  "team__limit": {
+    "description": "team__limit",
+    "message": "チームのハード上限"
+  },
+  "team__since": {
+    "description": "team__since",
+    "message": "インストール後の読み取り（$p1$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "team__none": {
+    "description": "team__none",
+    "message": "この期間のチーム枠の読み取りはありません"
+  },
+  "team__chartLabel": {
+    "description": "team__chartLabel",
+    "message": "チーム枠の使用額の折れ線"
+  },
+  "extra__title": {
+    "description": "extra__title",
+    "message": "追加使用量の推移"
+  },
+  "extra__caption": {
+    "description": "extra__caption",
+    "message": "期間の始まりから、従量課金（追加）のイベント金額を日ごとに累計します。横軸は期間全体で、追加のない日は横ばいです。下の棒は日ごとの追加金額です。"
+  },
+  "extra__series": {
+    "description": "extra__series",
+    "message": "追加使用量の累計"
+  },
+  "extra__daily": {
+    "description": "extra__daily",
+    "message": "日ごとの追加"
+  },
+  "extra__none": {
+    "description": "extra__none",
+    "message": "この期間の追加使用量はありません"
+  },
+  "extra__chartLabel": {
+    "description": "extra__chartLabel",
+    "message": "追加使用量の累計の折れ線"
+  },
+  "extra__dailyLabel": {
+    "description": "extra__dailyLabel",
+    "message": "日ごとの追加使用量"
+  },
+  "breakdown__title": {
+    "description": "breakdown__title",
+    "message": "日別の表"
+  },
+  "breakdown__date": {
+    "description": "breakdown__date",
+    "message": "日付"
+  },
+  "breakdown__requests": {
+    "description": "breakdown__requests",
+    "message": "リクエスト"
+  },
+  "breakdown__tokensIn": {
+    "description": "breakdown__tokensIn",
+    "message": "入力トークン"
+  },
+  "breakdown__tokensOut": {
+    "description": "breakdown__tokensOut",
+    "message": "出力トークン"
+  },
+  "breakdown__cache": {
+    "description": "breakdown__cache",
+    "message": "キャッシュトークン"
+  },
+  "breakdown__amount": {
+    "description": "breakdown__amount",
+    "message": "金額"
+  },
+  "breakdown__covered": {
+    "description": "breakdown__covered",
+    "message": "含まれる使用量"
+  },
+  "breakdown__extra": {
+    "description": "breakdown__extra",
+    "message": "追加"
+  },
+  "breakdown__cumulative": {
+    "description": "breakdown__cumulative",
+    "message": "累計"
+  },
+  "breakdown__csv": {
+    "description": "breakdown__csv",
+    "message": "CSV を書き出す"
+  },
+  "breakdown__csvName": {
+    "description": "breakdown__csvName",
+    "message": "cursor-usage-daily-$p1$.csv",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "breakdown__empty": {
+    "description": "breakdown__empty",
+    "message": "この期間のイベントはありません"
+  },
+  "breakdown__total": {
+    "description": "breakdown__total",
+    "message": "合計"
+  },
+  "events__title": {
+    "description": "events__title",
+    "message": "イベント"
+  },
+  "events__time": {
+    "description": "events__time",
+    "message": "時刻"
+  },
+  "events__model": {
+    "description": "events__model",
+    "message": "モデル"
+  },
+  "events__kind": {
+    "description": "events__kind",
+    "message": "種類"
+  },
+  "events__amount": {
+    "description": "events__amount",
+    "message": "金額"
+  },
+  "events__tokens": {
+    "description": "events__tokens",
+    "message": "トークン（入 / 出）"
+  },
+  "events__cache": {
+    "description": "events__cache",
+    "message": "キャッシュ（読 / 書）"
+  },
+  "events__flags": {
+    "description": "events__flags",
+    "message": "フラグ"
+  },
+  "events__filterModel": {
+    "description": "events__filterModel",
+    "message": "モデル"
+  },
+  "events__filterKind": {
+    "description": "events__filterKind",
+    "message": "種類"
+  },
+  "events__filterAll": {
+    "description": "events__filterAll",
+    "message": "すべて"
+  },
+  "events__filterText": {
+    "description": "events__filterText",
+    "message": "最低金額（ドル）"
+  },
+  "events__shown": {
+    "description": "events__shown",
+    "message": "$p1$ / $p2$ 件を表示",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "events__more": {
+    "description": "events__more",
+    "message": "さらに表示"
+  },
+  "events__covered": {
+    "description": "events__covered",
+    "message": "含まれる使用量"
+  },
+  "events__usageBased": {
+    "description": "events__usageBased",
+    "message": "追加（従量）"
+  },
+  "events__otherKind": {
+    "description": "events__otherKind",
+    "message": "その他: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "events__chargeable": {
+    "description": "events__chargeable",
+    "message": "課金対象"
+  },
+  "events__headless": {
+    "description": "events__headless",
+    "message": "ヘッドレス"
+  },
+  "events__cloudAgent": {
+    "description": "events__cloudAgent",
+    "message": "クラウドエージェント"
+  },
+  "events__serviceAccount": {
+    "description": "events__serviceAccount",
+    "message": "サービスアカウント"
+  },
+  "events__empty": {
+    "description": "events__empty",
+    "message": "条件に合うイベントはありません"
+  },
+  "events__csv": {
+    "description": "events__csv",
+    "message": "CSV を書き出す"
+  },
+  "events__csvName": {
+    "description": "events__csvName",
+    "message": "cursor-usage-events-$p1$.csv",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cycles__title": {
+    "description": "cycles__title",
+    "message": "過去の期間"
+  },
+  "cycles__range": {
+    "description": "cycles__range",
+    "message": "期間"
+  },
+  "cycles__pct": {
+    "description": "cycles__pct",
+    "message": "最後の割合"
+  },
+  "cycles__covered": {
+    "description": "cycles__covered",
+    "message": "含まれる使用量"
+  },
+  "cycles__extra": {
+    "description": "cycles__extra",
+    "message": "追加使用量"
+  },
+  "cycles__events": {
+    "description": "cycles__events",
+    "message": "イベント"
+  },
+  "cycles__eventAmount": {
+    "description": "cycles__eventAmount",
+    "message": "イベント合計"
+  },
+  "cycles__snapshots": {
+    "description": "cycles__snapshots",
+    "message": "更新回数"
+  },
+  "cycles__firstSeen": {
+    "description": "cycles__firstSeen",
+    "message": "最初の記録"
+  },
+  "cycles__lastSeen": {
+    "description": "cycles__lastSeen",
+    "message": "最後の記録"
+  },
+  "cycles__note": {
+    "description": "cycles__note",
+    "message": "この拡張機能を入れたあとに記録した期間だけです。"
+  },
+  "cycles__view": {
+    "description": "cycles__view",
+    "message": "表示"
+  },
+  "cycles__viewing": {
+    "description": "cycles__viewing",
+    "message": "表示中"
+  },
+  "plan__title": {
+    "description": "plan__title",
+    "message": "プランと上限"
+  },
+  "plan__plan": {
+    "description": "plan__plan",
+    "message": "プラン"
+  },
+  "plan__price": {
+    "description": "plan__price",
+    "message": "価格"
+  },
+  "plan__period": {
+    "description": "plan__period",
+    "message": "含まれる使用量の期間"
+  },
+  "plan__membership": {
+    "description": "plan__membership",
+    "message": "会員種別"
+  },
+  "plan__subscription": {
+    "description": "plan__subscription",
+    "message": "サブスクリプション"
+  },
+  "plan__pricing": {
+    "description": "plan__pricing",
+    "message": "料金の方式"
+  },
+  "plan__seats": {
+    "description": "plan__seats",
+    "message": "シート"
+  },
+  "plan__quota": {
+    "description": "plan__quota",
+    "message": "シートあたりのリクエスト"
+  },
+  "plan__yearly": {
+    "description": "plan__yearly",
+    "message": "年払い"
+  },
+  "plan__yes": {
+    "description": "plan__yes",
+    "message": "はい"
+  },
+  "plan__no": {
+    "description": "plan__no",
+    "message": "いいえ"
+  },
+  "plan__paymentFailed": {
+    "description": "plan__paymentFailed",
+    "message": "前回の支払いに失敗"
+  },
+  "plan__pendingCancel": {
+    "description": "plan__pendingCancel",
+    "message": "解約予定日"
+  },
+  "plan__balance": {
+    "description": "plan__balance",
+    "message": "アカウント残高"
+  },
+  "plan__hardLimit": {
+    "description": "plan__hardLimit",
+    "message": "月間支出の上限（ハード上限）"
+  },
+  "plan__ondemandLimit": {
+    "description": "plan__ondemandLimit",
+    "message": "個人の従量上限"
+  },
+  "plan__unlimited": {
+    "description": "plan__unlimited",
+    "message": "上限なし"
+  },
+  "plan__teamOndemand": {
+    "description": "plan__teamOndemand",
+    "message": "チームの従量使用"
+  },
+  "plan__pooled": {
+    "description": "plan__pooled",
+    "message": "チームの共有枠"
+  },
+  "plan__pooledUsed": {
+    "description": "plan__pooledUsed",
+    "message": "使用"
+  },
+  "plan__pooledLimit": {
+    "description": "plan__pooledLimit",
+    "message": "上限"
+  },
+  "plan__pooledRemaining": {
+    "description": "plan__pooledRemaining",
+    "message": "残り"
+  },
+  "plan__history": {
+    "description": "plan__history",
+    "message": "プランと上限の変更"
+  },
+  "plan__changedAt": {
+    "description": "plan__changedAt",
+    "message": "時刻"
+  },
+  "plan__none": {
+    "description": "plan__none",
+    "message": "—"
+  },
+  "plan__autoModels": {
+    "description": "plan__autoModels",
+    "message": "Auto が使うモデル"
+  },
+  "plan__apiMessage": {
+    "description": "plan__apiMessage",
+    "message": "API のメッセージ"
+  },
+  "plan__bonusNote": {
+    "description": "plan__bonusNote",
+    "message": "ボーナス使用量の説明"
+  },
+  "more__title": {
+    "description": "more__title",
+    "message": "その他のデータ"
+  },
+  "more__legacy": {
+    "description": "more__legacy",
+    "message": "旧リクエスト数（/api/usage）"
+  },
+  "more__legacyNote": {
+    "description": "more__legacyNote",
+    "message": "古い「高速リクエスト」の数です。今のプランでは通常 0 です。"
+  },
+  "more__teamSpend": {
+    "description": "more__teamSpend",
+    "message": "チーム使用量の中のこのアカウント"
+  },
+  "more__analytics": {
+    "description": "more__analytics",
+    "message": "日別の活動（API）"
+  },
+  "more__day": {
+    "description": "more__day",
+    "message": "日付"
+  },
+  "more__agentRequests": {
+    "description": "more__agentRequests",
+    "message": "エージェントのリクエスト"
+  },
+  "more__included": {
+    "description": "more__included",
+    "message": "含まれるリクエスト"
+  },
+  "more__usageBased": {
+    "description": "more__usageBased",
+    "message": "従量リクエスト"
+  },
+  "more__linesAdded": {
+    "description": "more__linesAdded",
+    "message": "追加した行"
+  },
+  "more__linesDeleted": {
+    "description": "more__linesDeleted",
+    "message": "削除した行"
+  },
+  "more__accepted": {
+    "description": "more__accepted",
+    "message": "採用した行"
+  },
+  "more__accepts": {
+    "description": "more__accepts",
+    "message": "採用回数"
+  },
+  "more__applies": {
+    "description": "more__applies",
+    "message": "適用回数"
+  },
+  "more__models": {
+    "description": "more__models",
+    "message": "その日のモデル別リクエスト"
+  },
+  "more__none": {
+    "description": "more__none",
+    "message": "データはまだありません"
+  },
+  "more__flags": {
+    "description": "more__flags",
+    "message": "料金のフラグ"
+  },
+  "more__startOfMonth": {
+    "description": "more__startOfMonth",
+    "message": "月の始まり"
+  },
+  "more__requests": {
+    "description": "more__requests",
+    "message": "リクエスト数"
+  },
+  "more__requestsTotal": {
+    "description": "more__requestsTotal",
+    "message": "リクエスト合計"
+  },
+  "more__tokensUsed": {
+    "description": "more__tokensUsed",
+    "message": "トークン数"
+  },
+  "more__maxRequests": {
+    "description": "more__maxRequests",
+    "message": "リクエスト上限"
+  },
+  "more__maxTokens": {
+    "description": "more__maxTokens",
+    "message": "トークン上限"
+  },
+  "more__members": {
+    "description": "more__members",
+    "message": "チームの人数"
+  },
+  "more__maxUser": {
+    "description": "more__maxUser",
+    "message": "1 人の最高支出"
+  },
+  "more__limitedUsers": {
+    "description": "more__limitedUsers",
+    "message": "制限された人数"
+  },
+  "more__ownSpend": {
+    "description": "more__ownSpend",
+    "message": "自分の支出"
+  },
+  "more__ownIncluded": {
+    "description": "more__ownIncluded",
+    "message": "自分の含まれる支出"
+  },
+  "more__ownPct": {
+    "description": "more__ownPct",
+    "message": "自分の含まれる使用率"
+  },
+  "diag__title": {
+    "description": "diag__title",
+    "message": "診断"
+  },
+  "diag__intro": {
+    "description": "diag__intro",
+    "message": "各 API 項目の最後の試行です。生の応答はこの拡張機能の中だけに残り、どこにも送りません。メール、名前、ID は除いてあります。"
+  },
+  "diag__endpoint": {
+    "description": "diag__endpoint",
+    "message": "項目"
+  },
+  "diag__time": {
+    "description": "diag__time",
+    "message": "時刻"
+  },
+  "diag__status": {
+    "description": "diag__status",
+    "message": "HTTP"
+  },
+  "diag__duration": {
+    "description": "diag__duration",
+    "message": "時間"
+  },
+  "diag__error": {
+    "description": "diag__error",
+    "message": "エラーの種類"
+  },
+  "diag__rows": {
+    "description": "diag__rows",
+    "message": "書き込んだ行"
+  },
+  "diag__ok": {
+    "description": "diag__ok",
+    "message": "成功"
+  },
+  "diag__never": {
+    "description": "diag__never",
+    "message": "未試行"
+  },
+  "diag__showRaw": {
+    "description": "diag__showRaw",
+    "message": "生の応答を表示"
+  },
+  "diag__hideRaw": {
+    "description": "diag__hideRaw",
+    "message": "隠す"
+  },
+  "diag__noRaw": {
+    "description": "diag__noRaw",
+    "message": "成功した生の応答はまだありません"
+  },
+  "diag__rawTitle": {
+    "description": "diag__rawTitle",
+    "message": "$p1$ の最後の成功した応答（$p2$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "diag__fetchNow": {
+    "description": "diag__fetchNow",
+    "message": "今すぐ更新"
+  },
+  "diag__ms": {
+    "description": "diag__ms",
+    "message": "$p1$ ms",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "diag__runStatus": {
+    "description": "diag__runStatus",
+    "message": "現在の状態"
+  },
+  "diag__dnrOn": {
+    "description": "diag__dnrOn",
+    "message": "Origin / Referer ルール: オン"
+  },
+  "diag__dnrOff": {
+    "description": "diag__dnrOff",
+    "message": "Origin / Referer ルール: オフ"
+  },
+  "diag__extraCheck": {
+    "description": "diag__extraCheck",
+    "message": "追加使用量の照合: API は $p1$、イベントの合計は $p2$、差は $p3$。",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "diag__attemptNote": {
+    "description": "diag__attemptNote",
+    "message": "「スキップ」は、必要なもの（たとえばユーザー ID）がなかったのでリクエストしなかったという意味です。"
+  },
+  "diag__endpoints__teams": {
+    "description": "diag__endpoints__teams",
+    "message": "チーム一覧（サインイン確認）"
+  },
+  "diag__endpoints__pricing": {
+    "description": "diag__endpoints__pricing",
+    "message": "料金フラグとユーザー ID"
+  },
+  "diag__endpoints__summary": {
+    "description": "diag__endpoints__summary",
+    "message": "使用量の概要"
+  },
+  "diag__endpoints__period": {
+    "description": "diag__endpoints__period",
+    "message": "この期間の使用量"
+  },
+  "diag__endpoints__cycle": {
+    "description": "diag__endpoints__cycle",
+    "message": "現在の請求期間"
+  },
+  "diag__endpoints__monthlyCycle": {
+    "description": "diag__endpoints__monthlyCycle",
+    "message": "月間の請求期間"
+  },
+  "diag__endpoints__hardLimit": {
+    "description": "diag__endpoints__hardLimit",
+    "message": "月間支出の上限"
+  },
+  "diag__endpoints__planInfo": {
+    "description": "diag__endpoints__planInfo",
+    "message": "プラン情報"
+  },
+  "diag__endpoints__stripe": {
+    "description": "diag__endpoints__stripe",
+    "message": "サブスクリプション"
+  },
+  "diag__endpoints__teamSpend": {
+    "description": "diag__endpoints__teamSpend",
+    "message": "チームの支出"
+  },
+  "diag__endpoints__legacyUsage": {
+    "description": "diag__endpoints__legacyUsage",
+    "message": "旧リクエスト数"
+  },
+  "diag__endpoints__aggregates": {
+    "description": "diag__endpoints__aggregates",
+    "message": "モデルの合計"
+  },
+  "diag__endpoints__events": {
+    "description": "diag__endpoints__events",
+    "message": "使用イベント"
+  },
+  "diag__endpoints__userAnalytics": {
+    "description": "diag__endpoints__userAnalytics",
+    "message": "日別の活動"
+  },
+  "diag__errorClass__unauthorized": {
+    "description": "diag__errorClass__unauthorized",
+    "message": "未サインイン / 権限なし"
+  },
+  "diag__errorClass__rate_limited": {
+    "description": "diag__errorClass__rate_limited",
+    "message": "リクエストが多すぎます"
+  },
+  "diag__errorClass__server": {
+    "description": "diag__errorClass__server",
+    "message": "サーバーエラー"
+  },
+  "diag__errorClass__client": {
+    "description": "diag__errorClass__client",
+    "message": "リクエストが拒否されました"
+  },
+  "diag__errorClass__network": {
+    "description": "diag__errorClass__network",
+    "message": "ネットワークエラー"
+  },
+  "diag__errorClass__timeout": {
+    "description": "diag__errorClass__timeout",
+    "message": "タイムアウト"
+  },
+  "diag__errorClass__parse": {
+    "description": "diag__errorClass__parse",
+    "message": "データの形が違います"
+  },
+  "diag__errorClass__skipped": {
+    "description": "diag__errorClass__skipped",
+    "message": "スキップ"
+  },
+  "diag__errorClass__internal": {
+    "description": "diag__errorClass__internal",
+    "message": "内部エラー"
+  },
+  "db__title": {
+    "description": "db__title",
+    "message": "データベース"
+  },
+  "db__size": {
+    "description": "db__size",
+    "message": "ファイルサイズ"
+  },
+  "db__rows": {
+    "description": "db__rows",
+    "message": "行数"
+  },
+  "db__export": {
+    "description": "db__export",
+    "message": ".sqlite ファイルを書き出す"
+  },
+  "db__exportName": {
+    "description": "db__exportName",
+    "message": "cursor-usage-$p1$.sqlite",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "db__sizeWarn": {
+    "description": "db__sizeWarn",
+    "message": "データベースは $p1$ です。バックアップを書き出してください。",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "db__exportFailed": {
+    "description": "db__exportFailed",
+    "message": "書き出しに失敗しました"
+  },
+  "db__tables__snapshots": {
+    "description": "db__tables__snapshots",
+    "message": "スナップショット"
+  },
+  "db__tables__events": {
+    "description": "db__tables__events",
+    "message": "使用イベント"
+  },
+  "db__tables__fetch_log": {
+    "description": "db__tables__fetch_log",
+    "message": "リクエスト記録"
+  },
+  "db__tables__cycles": {
+    "description": "db__tables__cycles",
+    "message": "請求期間"
+  },
+  "db__tables__model_aggregates": {
+    "description": "db__tables__model_aggregates",
+    "message": "モデルの合計"
+  },
+  "db__tables__plan_history": {
+    "description": "db__tables__plan_history",
+    "message": "プランの履歴"
+  },
+  "db__tables__limits_history": {
+    "description": "db__tables__limits_history",
+    "message": "上限の履歴"
+  },
+  "db__tables__daily_analytics": {
+    "description": "db__tables__daily_analytics",
+    "message": "日別の活動"
+  },
+  "db__tables__extras": {
+    "description": "db__tables__extras",
+    "message": "その他のデータ"
+  },
+  "db__storageNote": {
+    "description": "db__storageNote",
+    "message": "データはこの拡張機能の非公開ストレージ（OPFS）にあり、このコンピュータの外には出ません。"
+  },
+  "units__dollar": {
+    "description": "units__dollar",
+    "message": "米ドル"
+  },
+  "units__tokens": {
+    "description": "units__tokens",
+    "message": "トークン"
+  },
+  "appDescription": {
+    "description": "appDescription",
+    "message": "5 分ごとに cursor.com の使用量を読み、手元の SQLite に保存してグラフにします。"
+  },
+  "actionTitle": {
+    "description": "actionTitle",
+    "message": "Cursor の使用量"
+  },
+  "lang__label": {
+    "description": "lang__label",
+    "message": "Language"
+  },
+  "lang__en": {
+    "description": "lang__en",
+    "message": "English"
+  },
+  "lang__zh_HK": {
+    "description": "lang__zh_HK",
+    "message": "繁體中文（香港）"
+  },
+  "pools__joiner": {
+    "description": "pools__joiner",
+    "message": " · "
+  },
+  "nav__aria": {
+    "description": "nav__aria",
+    "message": "セクション"
+  },
+  "punct__list": {
+    "description": "punct__list",
+    "message": "、"
+  },
+  "punct__pair": {
+    "description": "punct__pair",
+    "message": "$p1$: $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "punct__paren": {
+    "description": "punct__paren",
+    "message": "（$p1$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "lang__zh_CN": {
+    "description": "lang__zh_CN",
+    "message": "简体中文"
+  },
+  "lang__zh_TW": {
+    "description": "lang__zh_TW",
+    "message": "繁體中文"
+  },
+  "lang__ja": {
+    "description": "lang__ja",
+    "message": "日本語"
+  },
+  "lang__ko": {
+    "description": "lang__ko",
+    "message": "한국어"
+  }
+}

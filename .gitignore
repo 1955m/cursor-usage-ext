@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-test/
+*.har
+.env*
+coverage/
+test-results/
+shots/
+*.log
+.DS_Store

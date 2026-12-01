@@ -1,0 +1,520 @@
+{
+  "applyLinesRank": 0,
+  "dailyMetrics": [
+    {
+      "acceptedLinesAdded": 60,
+      "acceptedLinesDeleted": 15,
+      "agentRequests": 5,
+      "clientVersionUsage": [
+        {
+          "count": 5,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1790812800000",
+      "linesAdded": 75,
+      "linesDeleted": 20,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "grok-4.7-xhigh"
+        },
+        {
+          "count": 2,
+          "name": "claude-haiku-5-5-thinking-high"
+        },
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-high"
+        },
+        {
+          "count": 1,
+          "name": "gpt-5.6-luna-xhigh"
+        }
+      ],
+      "subscriptionIncludedReqs": 5,
+      "totalAccepts": 10,
+      "totalApplies": 10,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 84,
+      "acceptedLinesDeleted": 21,
+      "agentRequests": 7,
+      "clientVersionUsage": [
+        {
+          "count": 7,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1790899200000",
+      "linesAdded": 105,
+      "linesDeleted": 28,
+      "modelUsage": [
+        {
+          "count": 2,
+          "name": "claude-sonnet-5-5-high"
+        },
+        {
+          "count": 2,
+          "name": "claude-haiku-5-5-thinking-max"
+        },
+        {
+          "count": 1,
+          "name": "claude-haiku-5-5-thinking-high"
+        },
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-xhigh"
+        },
+        {
+          "count": 1,
+          "name": "grok-4.7-high"
+        }
+      ],
+      "subscriptionIncludedReqs": 7,
+      "totalAccepts": 14,
+      "totalApplies": 14,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 12,
+      "acceptedLinesDeleted": 3,
+      "agentRequests": 1,
+      "clientVersionUsage": [
+        {
+          "count": 1,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1790985600000",
+      "linesAdded": 15,
+      "linesDeleted": 4,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-high"
+        }
+      ],
+      "subscriptionIncludedReqs": 1,
+      "totalAccepts": 2,
+      "totalApplies": 2,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 12,
+      "acceptedLinesDeleted": 3,
+      "agentRequests": 1,
+      "clientVersionUsage": [
+        {
+          "count": 1,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1791072000000",
+      "linesAdded": 15,
+      "linesDeleted": 4,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "claude-haiku-5-5-thinking-max"
+        }
+      ],
+      "subscriptionIncludedReqs": 1,
+      "totalAccepts": 2,
+      "totalApplies": 2,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 36,
+      "acceptedLinesDeleted": 9,
+      "agentRequests": 3,
+      "clientVersionUsage": [
+        {
+          "count": 3,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1791158400000",
+      "linesAdded": 45,
+      "linesDeleted": 12,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "gpt-5.6-luna-xhigh"
+        },
+        {
+          "count": 2,
+          "name": "claude-sonnet-5-5-high"
+        }
+      ],
+      "subscriptionIncludedReqs": 3,
+      "totalAccepts": 6,
+      "totalApplies": 6,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 48,
+      "acceptedLinesDeleted": 12,
+      "agentRequests": 4,
+      "clientVersionUsage": [
+        {
+          "count": 4,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1791244800000",
+      "linesAdded": 60,
+      "linesDeleted": 16,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "claude-haiku-5-5-thinking-max"
+        },
+        {
+          "count": 1,
+          "name": "grok-4.7-high"
+        },
+        {
+          "count": 1,
+          "name": "claude-haiku-5-5-thinking-high"
+        },
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-xhigh"
+        }
+      ],
+      "subscriptionIncludedReqs": 4,
+      "totalAccepts": 8,
+      "totalApplies": 8,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 72,
+      "acceptedLinesDeleted": 18,
+      "agentRequests": 6,
+      "clientVersionUsage": [
+        {
+          "count": 6,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1791331200000",
+      "linesAdded": 90,
+      "linesDeleted": 24,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "grok-4.7-low"
+        },
+        {
+          "count": 1,
+          "name": "claude-haiku-5-5-thinking-high"
+        },
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-xhigh"
+        },
+        {
+          "count": 2,
+          "name": "claude-sonnet-5-5-high"
+        },
+        {
+          "count": 1,
+          "name": "gpt-5.6-luna-xhigh"
+        }
+      ],
+      "subscriptionIncludedReqs": 6,
+      "totalAccepts": 12,
+      "totalApplies": 12,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 72,
+      "acceptedLinesDeleted": 18,
+      "agentRequests": 6,
+      "clientVersionUsage": [
+        {
+          "count": 6,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1791417600000",
+      "linesAdded": 90,
+      "linesDeleted": 24,
+      "modelUsage": [
+        {
+          "count": 2,
+          "name": "claude-haiku-5-5-thinking-xhigh"
+        },
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-xhigh"
+        },
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-high"
+        },
+        {
+          "count": 2,
+          "name": "gpt-5.6-luna-xhigh"
+        }
+      ],
+      "subscriptionIncludedReqs": 6,
+      "totalAccepts": 12,
+      "totalApplies": 12,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 48,
+      "acceptedLinesDeleted": 12,
+      "agentRequests": 4,
+      "clientVersionUsage": [
+        {
+          "count": 4,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1791504000000",
+      "linesAdded": 60,
+      "linesDeleted": 16,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-high"
+        },
+        {
+          "count": 1,
+          "name": "claude-opus-5-5-medium"
+        },
+        {
+          "count": 1,
+          "name": "grok-4.7-xhigh"
+        },
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-xhigh"
+        }
+      ],
+      "subscriptionIncludedReqs": 4,
+      "totalAccepts": 8,
+      "totalApplies": 8,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 12,
+      "acceptedLinesDeleted": 3,
+      "agentRequests": 1,
+      "clientVersionUsage": [
+        {
+          "count": 1,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1791590400000",
+      "linesAdded": 15,
+      "linesDeleted": 4,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-high"
+        }
+      ],
+      "subscriptionIncludedReqs": 1,
+      "totalAccepts": 2,
+      "totalApplies": 2,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 24,
+      "acceptedLinesDeleted": 6,
+      "agentRequests": 2,
+      "clientVersionUsage": [
+        {
+          "count": 2,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1791676800000",
+      "linesAdded": 30,
+      "linesDeleted": 8,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-xhigh"
+        },
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-high"
+        }
+      ],
+      "subscriptionIncludedReqs": 2,
+      "totalAccepts": 4,
+      "totalApplies": 4,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 48,
+      "acceptedLinesDeleted": 12,
+      "agentRequests": 4,
+      "clientVersionUsage": [
+        {
+          "count": 4,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1791763200000",
+      "linesAdded": 60,
+      "linesDeleted": 16,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-high"
+        },
+        {
+          "count": 1,
+          "name": "grok-4.7-xhigh"
+        },
+        {
+          "count": 2,
+          "name": "grok-4.7"
+        }
+      ],
+      "subscriptionIncludedReqs": 4,
+      "totalAccepts": 8,
+      "totalApplies": 8,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 84,
+      "acceptedLinesDeleted": 21,
+      "agentRequests": 7,
+      "clientVersionUsage": [
+        {
+          "count": 7,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1791849600000",
+      "linesAdded": 105,
+      "linesDeleted": 28,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "grok-4.7-xhigh"
+        },
+        {
+          "count": 2,
+          "name": "claude-opus-5-5-medium"
+        },
+        {
+          "count": 1,
+          "name": "claude-haiku-5-5-thinking-xhigh"
+        },
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-xhigh"
+        },
+        {
+          "count": 1,
+          "name": "claude-haiku-5-5-thinking-max"
+        },
+        {
+          "count": 1,
+          "name": "grok-4.7-high"
+        }
+      ],
+      "subscriptionIncludedReqs": 7,
+      "totalAccepts": 14,
+      "totalApplies": 14,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 96,
+      "acceptedLinesDeleted": 24,
+      "agentRequests": 8,
+      "clientVersionUsage": [
+        {
+          "count": 8,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1791936000000",
+      "linesAdded": 120,
+      "linesDeleted": 32,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "claude-haiku-5-5-thinking-xhigh"
+        },
+        {
+          "count": 2,
+          "name": "claude-sonnet-5-5-high"
+        },
+        {
+          "count": 1,
+          "name": "claude-haiku-5-5-thinking-high"
+        },
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-xhigh"
+        },
+        {
+          "count": 2,
+          "name": "claude-opus-5-5-medium"
+        },
+        {
+          "count": 1,
+          "name": "claude-haiku-5-5-thinking-max"
+        }
+      ],
+      "subscriptionIncludedReqs": 8,
+      "totalAccepts": 16,
+      "totalApplies": 16,
+      "usageBasedReqs": 0
+    },
+    {
+      "acceptedLinesAdded": 48,
+      "acceptedLinesDeleted": 12,
+      "agentRequests": 4,
+      "clientVersionUsage": [
+        {
+          "count": 4,
+          "name": "9.9.9"
+        }
+      ],
+      "date": "1792022400000",
+      "linesAdded": 60,
+      "linesDeleted": 16,
+      "modelUsage": [
+        {
+          "count": 1,
+          "name": "claude-opus-5-5-medium"
+        },
+        {
+          "count": 2,
+          "name": "claude-sonnet-5-5-high"
+        },
+        {
+          "count": 1,
+          "name": "claude-sonnet-5-5-xhigh"
+        }
+      ],
+      "subscriptionIncludedReqs": 4,
+      "totalAccepts": 8,
+      "totalApplies": 8,
+      "usageBasedReqs": 0
+    }
+  ],
+  "period": {
+    "endDate": "1792065600000",
+    "startDate": "1790812800000"
+  },
+  "tabsAcceptedRank": 0,
+  "teamAverageApplyLines": 1200,
+  "teamAverageTabsAccepted": 40,
+  "totalApplyLines": 0,
+  "totalMembersInTeam": 2,
+  "totalTabsAccepted": 0,
+  "totalTeamMembers": 2
+}

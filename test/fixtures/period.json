@@ -1,0 +1,31 @@
+{
+  "autoBucketModels": [
+    "claude-haiku-5-5-thinking-high",
+    "grok-4.7"
+  ],
+  "autoModelSelectedDisplayMessage": "Auto picks the best model for each request.",
+  "billingCycleEnd": "1793404800000",
+  "billingCycleStart": "1790812800000",
+  "displayMessage": "You've used 38% of your included usage",
+  "displayThreshold": 75,
+  "enabled": true,
+  "planUsage": {
+    "apiPercentUsed": 214,
+    "autoPercentUsed": 37.59,
+    "bonusSpend": 0,
+    "bonusTooltip": "We work with model providers to give you free usage beyond what you've purchased. Amounts may vary.",
+    "includedSpend": 1898,
+    "limit": 5000,
+    "remainingBonus": false,
+    "totalPercentUsed": 37.97,
+    "totalSpend": 1898
+  },
+  "spendLimitUsage": {
+    "individualUsed": 0,
+    "limitType": "team",
+    "pooledLimit": "500000",
+    "pooledRemaining": "500000",
+    "pooledUsed": 0,
+    "totalSpend": 0
+  }
+}

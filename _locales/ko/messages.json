@@ -1,0 +1,2056 @@
+{
+  "lang__auto": {
+    "description": "lang__auto",
+    "message": "자동 (브라우저 언어)"
+  },
+  "appName": {
+    "description": "appName",
+    "message": "Cursor 사용량"
+  },
+  "noData": {
+    "description": "noData",
+    "message": "첫 업데이트 후에 숫자가 나옵니다"
+  },
+  "noDataHint": {
+    "description": "noDataHint",
+    "message": "확장 프로그램이 5분마다 업데이트합니다. 「지금 업데이트」를 눌러도 됩니다."
+  },
+  "status__signedOut": {
+    "description": "status__signedOut",
+    "message": "Cursor에 로그인되어 있지 않습니다. 이 Chrome 프로필에서 cursor.com에 로그인하세요."
+  },
+  "status__signedOutHint": {
+    "description": "status__signedOutHint",
+    "message": "로그인하면 다음 업데이트(5분 이내)에 스스로 돌아옵니다. 「지금 업데이트」를 눌러도 됩니다."
+  },
+  "status__error": {
+    "description": "status__error",
+    "message": "업데이트 실패"
+  },
+  "status__errorHint": {
+    "description": "status__errorHint",
+    "message": "다음 예약 시각에 다시 시도합니다. 바로 이어서 다시 시도하지는 않습니다. 자세한 내용은 대시보드의 「진단」을 보세요."
+  },
+  "status__stale": {
+    "description": "status__stale",
+    "message": "숫자가 오래되었습니다"
+  },
+  "status__ok": {
+    "description": "status__ok",
+    "message": "정상"
+  },
+  "status__partial": {
+    "description": "status__partial",
+    "message": "$p1$개 항목을 업데이트하지 못했습니다",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "status__running": {
+    "description": "status__running",
+    "message": "업데이트 중…"
+  },
+  "status__lastError": {
+    "description": "status__lastError",
+    "message": "$p1$: $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "popup__today": {
+    "description": "popup__today",
+    "message": "오늘"
+  },
+  "popup__requests": {
+    "description": "popup__requests",
+    "message": "요청 $p1$회",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "popup__cycleLeft": {
+    "description": "popup__cycleLeft",
+    "message": "기간에 남은 날"
+  },
+  "popup__daysUnit": {
+    "description": "popup__daysUnit",
+    "message": "$p1$일",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "popup__cycleEnded": {
+    "description": "popup__cycleEnded",
+    "message": "기간이 끝났습니다"
+  },
+  "popup__projection": {
+    "description": "popup__projection",
+    "message": "기간이 끝날 때"
+  },
+  "popup__projectionTooEarly": {
+    "description": "popup__projectionTooEarly",
+    "message": "기간이 막 시작되어 아직 예측할 수 없습니다"
+  },
+  "popup__projectionNone": {
+    "description": "popup__projectionNone",
+    "message": "—"
+  },
+  "popup__lastUpdate": {
+    "description": "popup__lastUpdate",
+    "message": "마지막 업데이트"
+  },
+  "popup__autoPaused": {
+    "description": "popup__autoPaused",
+    "message": "자동 업데이트가 일시 중지됨"
+  },
+  "popup__nextUpdate": {
+    "description": "popup__nextUpdate",
+    "message": "다음 업데이트"
+  },
+  "popup__nextIn": {
+    "description": "popup__nextIn",
+    "message": "$p1$ 후",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "popup__nextSoon": {
+    "description": "popup__nextSoon",
+    "message": "곧"
+  },
+  "popup__fetchNow": {
+    "description": "popup__fetchNow",
+    "message": "지금 업데이트"
+  },
+  "popup__fetching": {
+    "description": "popup__fetching",
+    "message": "업데이트 중…"
+  },
+  "popup__openDashboard": {
+    "description": "popup__openDashboard",
+    "message": "대시보드 열기"
+  },
+  "pools__cursor__label": {
+    "description": "pools__cursor__label",
+    "message": "Cursor 모델"
+  },
+  "pools__cursor__short": {
+    "description": "pools__cursor__short",
+    "message": "Cursor"
+  },
+  "pools__cursor__members": {
+    "description": "pools__cursor__members",
+    "message": "Grok, Composer, Auto"
+  },
+  "pools__cursor__hint": {
+    "description": "pools__cursor__hint",
+    "message": "Grok, Composer, Auto는 이 한도를 씁니다"
+  },
+  "pools__other__label": {
+    "description": "pools__other__label",
+    "message": "다른 모델"
+  },
+  "pools__other__short": {
+    "description": "pools__other__short",
+    "message": "다른"
+  },
+  "pools__other__members": {
+    "description": "pools__other__members",
+    "message": "Claude, GPT, Gemini 등"
+  },
+  "pools__other__hint": {
+    "description": "pools__other__hint",
+    "message": "Claude, GPT, Gemini 등 외부 모델은 이 한도를 씁니다"
+  },
+  "pools__of": {
+    "description": "pools__of",
+    "message": "약 $p1$ / $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "pools__sizeUnknown": {
+    "description": "pools__sizeUnknown",
+    "message": "금액은 아직 추정할 수 없습니다"
+  },
+  "pools__open": {
+    "description": "pools__open",
+    "message": "남음"
+  },
+  "pools__full": {
+    "description": "pools__full",
+    "message": "모두 사용"
+  },
+  "pools__unknown": {
+    "description": "pools__unknown",
+    "message": "숫자 없음"
+  },
+  "pools__fullSince": {
+    "description": "pools__fullSince",
+    "message": "$p1$부터",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__fullAtLeast": {
+    "description": "pools__fullAtLeast",
+    "message": "적어도 $p1$부터",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__extraAfterFull": {
+    "description": "pools__extraAfterFull",
+    "message": "모두 사용한 뒤 추가: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__extraEarlier": {
+    "description": "pools__extraEarlier",
+    "message": "이번 기간에 한 번 모두 사용, 추가 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__barLabel": {
+    "description": "pools__barLabel",
+    "message": "$p1$ 사용 비율",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__extraTitle": {
+    "description": "pools__extraTitle",
+    "message": "추가 사용량"
+  },
+  "pools__extraHint": {
+    "description": "pools__extraHint",
+    "message": "한도를 모두 쓴 뒤 시작되며, 쓴 만큼 청구됩니다"
+  },
+  "pools__extraNone": {
+    "description": "pools__extraNone",
+    "message": "이번 기간의 추가 사용량은 없습니다"
+  },
+  "pools__extraPool": {
+    "description": "pools__extraPool",
+    "message": "$p1$ $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "pools__latest": {
+    "description": "pools__latest",
+    "message": "최근 사용"
+  },
+  "pools__latestExtra": {
+    "description": "pools__latestExtra",
+    "message": "추가"
+  },
+  "pools__latestNone": {
+    "description": "pools__latestNone",
+    "message": "아직 사용 기록이 없습니다"
+  },
+  "pools__latestLine": {
+    "description": "pools__latestLine",
+    "message": "$p1$ · $p2$ · $p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "pools__blended": {
+    "description": "pools__blended",
+    "message": "포함된 사용량 (두 한도의 합)"
+  },
+  "pools__blendedHint": {
+    "description": "pools__blendedHint",
+    "message": "두 한도를 합친 것이며, 한 한도가 아닙니다"
+  },
+  "pools__blendedOf": {
+    "description": "pools__blendedOf",
+    "message": "$p1$ / 약 $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "pools__blendedUsed": {
+    "description": "pools__blendedUsed",
+    "message": "$p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__bonus": {
+    "description": "pools__bonus",
+    "message": "그중 보너스"
+  },
+  "pools__plan": {
+    "description": "pools__plan",
+    "message": "요금제: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__planSize": {
+    "description": "pools__planSize",
+    "message": "두 한도 합계 약 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__changed": {
+    "description": "pools__changed",
+    "message": "$p1$에 한도 크기가 바뀌었습니다: 합계 약 $p2$ → $p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "pools__projection": {
+    "description": "pools__projection",
+    "message": "기간이 끝날 때"
+  },
+  "pools__projectEnd": {
+    "description": "pools__projectEnd",
+    "message": "약 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__projectFull": {
+    "description": "pools__projectFull",
+    "message": "$p1$쯤 모두 사용",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__projectOk": {
+    "description": "pools__projectOk",
+    "message": "기간 안에는 모두 쓰지 않습니다"
+  },
+  "pools__projectFullNow": {
+    "description": "pools__projectFullNow",
+    "message": "모두 사용"
+  },
+  "pools__clampNote": {
+    "description": "pools__clampNote",
+    "message": "비율은 100%에서 멈춥니다. 모두 쓴 뒤의 사용량은 추가로 계산되며 비율은 더 오르지 않습니다."
+  },
+  "pools__estimateNote": {
+    "description": "pools__estimateNote",
+    "message": "한도 금액은 업데이트마다의 비율로 추정하므로 「약」이라고 표시합니다."
+  },
+  "pools__apiMessages": {
+    "description": "pools__apiMessages",
+    "message": "Cursor가 보낸 메시지 (영어, 참고)"
+  },
+  "pools__sizeRow": {
+    "description": "pools__sizeRow",
+    "message": "두 한도의 크기 (추정)"
+  },
+  "pools__cursorSize": {
+    "description": "pools__cursorSize",
+    "message": "Cursor 모델 한도"
+  },
+  "pools__otherSize": {
+    "description": "pools__otherSize",
+    "message": "다른 모델 한도"
+  },
+  "pools__sizeTotal": {
+    "description": "pools__sizeTotal",
+    "message": "두 한도의 합"
+  },
+  "pools__sizeHistory": {
+    "description": "pools__sizeHistory",
+    "message": "한도 크기 변경 (추정)"
+  },
+  "pools__approx": {
+    "description": "pools__approx",
+    "message": "약 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "pools__approxChange": {
+    "description": "pools__approxChange",
+    "message": "약 $p1$ → $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "pools__sizeAt": {
+    "description": "pools__sizeAt",
+    "message": "Cursor $p1$, 다른 모델 $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "auto__pause": {
+    "description": "auto__pause",
+    "message": "자동 업데이트 일시 중지"
+  },
+  "auto__resume": {
+    "description": "auto__resume",
+    "message": "자동 업데이트 다시 시작"
+  },
+  "auto__paused": {
+    "description": "auto__paused",
+    "message": "자동 업데이트가 일시 중지됨"
+  },
+  "auto__running": {
+    "description": "auto__running",
+    "message": "자동 업데이트 켜짐"
+  },
+  "auto__pausedShort": {
+    "description": "auto__pausedShort",
+    "message": "수동 업데이트만"
+  },
+  "auto__diag": {
+    "description": "auto__diag",
+    "message": "자동 업데이트"
+  },
+  "auto__diagPaused": {
+    "description": "auto__diagPaused",
+    "message": "일시 중지"
+  },
+  "auto__diagRunning": {
+    "description": "auto__diagRunning",
+    "message": "켜짐"
+  },
+  "auto__failed": {
+    "description": "auto__failed",
+    "message": "자동 업데이트를 바꾸지 못했습니다"
+  },
+  "time__justNow": {
+    "description": "time__justNow",
+    "message": "방금"
+  },
+  "time__secondsAgo": {
+    "description": "time__secondsAgo",
+    "message": "$p1$초 전",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "time__minutesAgo": {
+    "description": "time__minutesAgo",
+    "message": "$p1$분 전",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "time__hoursAgo": {
+    "description": "time__hoursAgo",
+    "message": "$p1$시간 전",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "time__daysAgo": {
+    "description": "time__daysAgo",
+    "message": "$p1$일 전",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "time__minSec": {
+    "description": "time__minSec",
+    "message": "$p1$분 $p2$초",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "time__sec": {
+    "description": "time__sec",
+    "message": "$p1$초",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "time__never": {
+    "description": "time__never",
+    "message": "아직 없음"
+  },
+  "nav__overview": {
+    "description": "nav__overview",
+    "message": "개요"
+  },
+  "nav__team": {
+    "description": "nav__team",
+    "message": "팀 한도"
+  },
+  "nav__daily": {
+    "description": "nav__daily",
+    "message": "일별"
+  },
+  "nav__ptrend": {
+    "description": "nav__ptrend",
+    "message": "한도 추이"
+  },
+  "nav__trend": {
+    "description": "nav__trend",
+    "message": "누적"
+  },
+  "nav__models": {
+    "description": "nav__models",
+    "message": "모델"
+  },
+  "nav__extra": {
+    "description": "nav__extra",
+    "message": "추가 사용량"
+  },
+  "nav__breakdown": {
+    "description": "nav__breakdown",
+    "message": "일별 표"
+  },
+  "nav__events": {
+    "description": "nav__events",
+    "message": "이벤트"
+  },
+  "nav__cycles": {
+    "description": "nav__cycles",
+    "message": "지난 기간"
+  },
+  "nav__plan": {
+    "description": "nav__plan",
+    "message": "요금제와 한도"
+  },
+  "nav__more": {
+    "description": "nav__more",
+    "message": "기타"
+  },
+  "nav__diagnostics": {
+    "description": "nav__diagnostics",
+    "message": "진단"
+  },
+  "nav__database": {
+    "description": "nav__database",
+    "message": "데이터베이스"
+  },
+  "dash__title": {
+    "description": "dash__title",
+    "message": "Cursor 사용량 대시보드"
+  },
+  "dash__cycle": {
+    "description": "dash__cycle",
+    "message": "결제 기간"
+  },
+  "dash__cycleRange": {
+    "description": "dash__cycleRange",
+    "message": "$p1$ – $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "dash__currentCycle": {
+    "description": "dash__currentCycle",
+    "message": " (현재)"
+  },
+  "dash__lastUpdate": {
+    "description": "dash__lastUpdate",
+    "message": "마지막 업데이트"
+  },
+  "dash__fetchNow": {
+    "description": "dash__fetchNow",
+    "message": "지금 업데이트"
+  },
+  "dash__fetching": {
+    "description": "dash__fetching",
+    "message": "업데이트 중…"
+  },
+  "dash__fetchDone": {
+    "description": "dash__fetchDone",
+    "message": "업데이트했습니다"
+  },
+  "dash__fetchFailed": {
+    "description": "dash__fetchFailed",
+    "message": "업데이트 실패"
+  },
+  "dash__loading": {
+    "description": "dash__loading",
+    "message": "불러오는 중…"
+  },
+  "dash__loadFailed": {
+    "description": "dash__loadFailed",
+    "message": "데이터베이스를 읽지 못했습니다"
+  },
+  "dash__updated": {
+    "description": "dash__updated",
+    "message": "데이터를 업데이트했습니다"
+  },
+  "cards__included": {
+    "description": "cards__included",
+    "message": "포함된 사용량"
+  },
+  "cards__covered": {
+    "description": "cards__covered",
+    "message": "포함된 사용량으로 계산된 지출"
+  },
+  "cards__coveredSub": {
+    "description": "cards__coveredSub",
+    "message": "그중 보너스 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cards__extra": {
+    "description": "cards__extra",
+    "message": "추가 사용량"
+  },
+  "cards__extraSub": {
+    "description": "cards__extraSub",
+    "message": "쓴 만큼 청구 (온디맨드)"
+  },
+  "cards__today": {
+    "description": "cards__today",
+    "message": "오늘"
+  },
+  "cards__todaySub": {
+    "description": "cards__todaySub",
+    "message": "요청 $p1$회",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cards__cycleSpend": {
+    "description": "cards__cycleSpend",
+    "message": "이번 기간의 이벤트 합계"
+  },
+  "cards__cycleSpendSub": {
+    "description": "cards__cycleSpendSub",
+    "message": "요청 $p1$회",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cards__daysLeft": {
+    "description": "cards__daysLeft",
+    "message": "남은 날"
+  },
+  "cards__daysUnit": {
+    "description": "cards__daysUnit",
+    "message": "$p1$일",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cards__daysLeftSub": {
+    "description": "cards__daysLeftSub",
+    "message": "기간 종료 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cards__projection": {
+    "description": "cards__projection",
+    "message": "기간이 끝날 때"
+  },
+  "cards__projectionSub": {
+    "description": "cards__projectionSub",
+    "message": "지금 속도로, 한도마다 예측"
+  },
+  "cards__projectionNA": {
+    "description": "cards__projectionNA",
+    "message": "—"
+  },
+  "cards__dailyAvg": {
+    "description": "cards__dailyAvg",
+    "message": "하루 평균"
+  },
+  "cards__dailyAvgSub": {
+    "description": "cards__dailyAvgSub",
+    "message": "이번 기간의 오늘까지"
+  },
+  "daily__title": {
+    "description": "daily__title",
+    "message": "일별 사용량"
+  },
+  "daily__caption": {
+    "description": "daily__caption",
+    "message": "하루 이벤트 금액(달러). 점선이 있으면 두 한도를 합친 하루 평균(추정)입니다."
+  },
+  "daily__paceLine": {
+    "description": "daily__paceLine",
+    "message": "하루 평균 몫 (추정)"
+  },
+  "daily__barLabel": {
+    "description": "daily__barLabel",
+    "message": "$p1$: $p2$, 요청 $p3$회",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "daily__chartLabel": {
+    "description": "daily__chartLabel",
+    "message": "$p1$일의 일별 사용량, 합계 $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "daily__extraPart": {
+    "description": "daily__extraPart",
+    "message": "그중 추가"
+  },
+  "trend__title": {
+    "description": "trend__title",
+    "message": "누적 추이"
+  },
+  "trend__caption": {
+    "description": "trend__caption",
+    "message": "기간 시작부터 더한 이벤트 금액을, 두 한도의 합(추정, 점선이 있을 때)과 비교하고, 지금 속도로 기간 끝까지 예측합니다."
+  },
+  "trend__cumulative": {
+    "description": "trend__cumulative",
+    "message": "누적 사용량"
+  },
+  "trend__limit": {
+    "description": "trend__limit",
+    "message": "두 한도의 합 (추정)"
+  },
+  "trend__projected": {
+    "description": "trend__projected",
+    "message": "예측"
+  },
+  "trend__chartLabel": {
+    "description": "trend__chartLabel",
+    "message": "누적 사용량 꺾은선"
+  },
+  "ptrend__title": {
+    "description": "ptrend__title",
+    "message": "한도 추이 (5분마다)"
+  },
+  "ptrend__caption": {
+    "description": "ptrend__caption",
+    "message": "업데이트마다(약 5분) Cursor 모델과 다른 모델의 사용 비율, 그리고 추가 사용량을 기록합니다. 세로 점선은 한도 크기가 바뀐 시각(예를 들어 요금제 변경)이며, 앞뒤 비율의 기준은 다릅니다. API에는 과거 비율이 없어, 설치 후 읽은 값만 보여 줍니다."
+  },
+  "ptrend__today": {
+    "description": "ptrend__today",
+    "message": "오늘"
+  },
+  "ptrend__cycle": {
+    "description": "ptrend__cycle",
+    "message": "이번 기간"
+  },
+  "ptrend__rangeLabel": {
+    "description": "ptrend__rangeLabel",
+    "message": "범위"
+  },
+  "ptrend__pctTitle": {
+    "description": "ptrend__pctTitle",
+    "message": "사용 비율"
+  },
+  "ptrend__extraTitle": {
+    "description": "ptrend__extraTitle",
+    "message": "추가 사용량 (달러)"
+  },
+  "ptrend__cursorSeries": {
+    "description": "ptrend__cursorSeries",
+    "message": "Cursor 모델"
+  },
+  "ptrend__otherSeries": {
+    "description": "ptrend__otherSeries",
+    "message": "다른 모델"
+  },
+  "ptrend__extraSeries": {
+    "description": "ptrend__extraSeries",
+    "message": "추가 사용량"
+  },
+  "ptrend__markerLegend": {
+    "description": "ptrend__markerLegend",
+    "message": "한도 크기 변경 (예를 들어 요금제 변경)"
+  },
+  "ptrend__marker": {
+    "description": "ptrend__marker",
+    "message": "한도 변경 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "ptrend__markerTitle": {
+    "description": "ptrend__markerTitle",
+    "message": "$p1$: 두 한도 합계 약 $p2$ → $p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "ptrend__since": {
+    "description": "ptrend__since",
+    "message": "설치 후 읽은 값 ($p1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "ptrend__none": {
+    "description": "ptrend__none",
+    "message": "이 범위에는 읽은 값이 없습니다"
+  },
+  "ptrend__pctChartLabel": {
+    "description": "ptrend__pctChartLabel",
+    "message": "Cursor 모델과 다른 모델의 사용 비율"
+  },
+  "ptrend__extraChartLabel": {
+    "description": "ptrend__extraChartLabel",
+    "message": "추가 사용량 꺾은선"
+  },
+  "models__title": {
+    "description": "models__title",
+    "message": "모델 사용"
+  },
+  "models__stackedCaption": {
+    "description": "models__stackedCaption",
+    "message": "날마다 모델별 금액(최대 6개, 나머지는 「기타」)."
+  },
+  "models__shareTitle": {
+    "description": "models__shareTitle",
+    "message": "모델 비율"
+  },
+  "models__other": {
+    "description": "models__other",
+    "message": "기타"
+  },
+  "models__model": {
+    "description": "models__model",
+    "message": "모델"
+  },
+  "models__requests": {
+    "description": "models__requests",
+    "message": "요청"
+  },
+  "models__inputTokens": {
+    "description": "models__inputTokens",
+    "message": "입력"
+  },
+  "models__outputTokens": {
+    "description": "models__outputTokens",
+    "message": "출력"
+  },
+  "models__cacheRead": {
+    "description": "models__cacheRead",
+    "message": "캐시 읽기"
+  },
+  "models__cacheWrite": {
+    "description": "models__cacheWrite",
+    "message": "캐시 쓰기"
+  },
+  "models__tokens": {
+    "description": "models__tokens",
+    "message": "토큰"
+  },
+  "models__amount": {
+    "description": "models__amount",
+    "message": "금액"
+  },
+  "models__share": {
+    "description": "models__share",
+    "message": "비율"
+  },
+  "models__covered": {
+    "description": "models__covered",
+    "message": "포함된 사용량"
+  },
+  "models__extra": {
+    "description": "models__extra",
+    "message": "추가"
+  },
+  "models__total": {
+    "description": "models__total",
+    "message": "합계"
+  },
+  "models__chartLabel": {
+    "description": "models__chartLabel",
+    "message": "날마다 모델별 금액 누적 막대"
+  },
+  "models__aggTitle": {
+    "description": "models__aggTitle",
+    "message": "기간의 모델 합계 (API)"
+  },
+  "models__aggCaption": {
+    "description": "models__aggCaption",
+    "message": "집계된 사용 이벤트에서 옵니다. 포함된 사용량으로 계산된 이벤트만입니다."
+  },
+  "models__tier": {
+    "description": "models__tier",
+    "message": "등급"
+  },
+  "models__pool": {
+    "description": "models__pool",
+    "message": "한도"
+  },
+  "models__poolTitle": {
+    "description": "models__poolTitle",
+    "message": "한도별"
+  },
+  "models__poolCaption": {
+    "description": "models__poolCaption",
+    "message": "모델이 속한 한도별 합계입니다. 추가는 한도를 모두 쓴 뒤의 종량 부분입니다. 한도는 Cursor의 Auto 모델 목록을 먼저 따르고, 없으면 Grok, Composer, Auto는 Cursor 모델, 나머지는 다른 모델입니다."
+  },
+  "models__rangeToday": {
+    "description": "models__rangeToday",
+    "message": "오늘"
+  },
+  "models__rangeCycle": {
+    "description": "models__rangeCycle",
+    "message": "이번 기간"
+  },
+  "models__rangeLabel": {
+    "description": "models__rangeLabel",
+    "message": "범위"
+  },
+  "models__todayStacked": {
+    "description": "models__todayStacked",
+    "message": "오늘 시간별 모델 금액(최대 6개, 나머지는 「기타」)."
+  },
+  "models__hourLabel": {
+    "description": "models__hourLabel",
+    "message": "$p1$:00",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "models__todayEmpty": {
+    "description": "models__todayEmpty",
+    "message": "오늘의 이벤트는 아직 없습니다"
+  },
+  "models__requestsShort": {
+    "description": "models__requestsShort",
+    "message": "$p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "team__label": {
+    "description": "team__label",
+    "message": "팀 한도"
+  },
+  "team__of": {
+    "description": "team__of",
+    "message": "$p1$ / $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "team__left": {
+    "description": "team__left",
+    "message": "남은 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "team__overBy": {
+    "description": "team__overBy",
+    "message": "$p1$ 초과",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "team__warn": {
+    "description": "team__warn",
+    "message": "거의 다 씀"
+  },
+  "team__critical": {
+    "description": "team__critical",
+    "message": "얼마 남지 않음"
+  },
+  "team__over": {
+    "description": "team__over",
+    "message": "한도 초과"
+  },
+  "team__title": {
+    "description": "team__title",
+    "message": "팀 한도 추이"
+  },
+  "team__caption": {
+    "description": "team__caption",
+    "message": "업데이트마다 팀 공유 한도의 사용 금액(달러)을 팀 하드 한도(점선)와 나란히 기록합니다. 가로축은 결제 기간 전체입니다. 빠진 값은 0으로 보지 않습니다."
+  },
+  "team__series": {
+    "description": "team__series",
+    "message": "팀이 사용한 금액"
+  },
+  "team__limit": {
+    "description": "team__limit",
+    "message": "팀 하드 한도"
+  },
+  "team__since": {
+    "description": "team__since",
+    "message": "설치 후 읽은 값 ($p1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "team__none": {
+    "description": "team__none",
+    "message": "이번 기간의 팀 한도 값은 없습니다"
+  },
+  "team__chartLabel": {
+    "description": "team__chartLabel",
+    "message": "팀 한도 사용 금액 꺾은선"
+  },
+  "extra__title": {
+    "description": "extra__title",
+    "message": "추가 사용량 추이"
+  },
+  "extra__caption": {
+    "description": "extra__caption",
+    "message": "기간 시작부터 종량 요금(추가) 이벤트 금액을 날마다 더합니다. 가로축은 기간 전체이고, 추가가 없는 날은 그대로입니다. 아래 막대는 날마다의 추가 금액입니다."
+  },
+  "extra__series": {
+    "description": "extra__series",
+    "message": "추가 사용량 누적"
+  },
+  "extra__daily": {
+    "description": "extra__daily",
+    "message": "날마다의 추가"
+  },
+  "extra__none": {
+    "description": "extra__none",
+    "message": "이번 기간의 추가 사용량은 없습니다"
+  },
+  "extra__chartLabel": {
+    "description": "extra__chartLabel",
+    "message": "추가 사용량 누적 꺾은선"
+  },
+  "extra__dailyLabel": {
+    "description": "extra__dailyLabel",
+    "message": "날마다의 추가 사용량"
+  },
+  "breakdown__title": {
+    "description": "breakdown__title",
+    "message": "일별 표"
+  },
+  "breakdown__date": {
+    "description": "breakdown__date",
+    "message": "날짜"
+  },
+  "breakdown__requests": {
+    "description": "breakdown__requests",
+    "message": "요청"
+  },
+  "breakdown__tokensIn": {
+    "description": "breakdown__tokensIn",
+    "message": "입력 토큰"
+  },
+  "breakdown__tokensOut": {
+    "description": "breakdown__tokensOut",
+    "message": "출력 토큰"
+  },
+  "breakdown__cache": {
+    "description": "breakdown__cache",
+    "message": "캐시 토큰"
+  },
+  "breakdown__amount": {
+    "description": "breakdown__amount",
+    "message": "금액"
+  },
+  "breakdown__covered": {
+    "description": "breakdown__covered",
+    "message": "포함된 사용량"
+  },
+  "breakdown__extra": {
+    "description": "breakdown__extra",
+    "message": "추가"
+  },
+  "breakdown__cumulative": {
+    "description": "breakdown__cumulative",
+    "message": "누적"
+  },
+  "breakdown__csv": {
+    "description": "breakdown__csv",
+    "message": "CSV 내보내기"
+  },
+  "breakdown__csvName": {
+    "description": "breakdown__csvName",
+    "message": "cursor-usage-daily-$p1$.csv",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "breakdown__empty": {
+    "description": "breakdown__empty",
+    "message": "이번 기간의 이벤트는 없습니다"
+  },
+  "breakdown__total": {
+    "description": "breakdown__total",
+    "message": "합계"
+  },
+  "events__title": {
+    "description": "events__title",
+    "message": "이벤트"
+  },
+  "events__time": {
+    "description": "events__time",
+    "message": "시각"
+  },
+  "events__model": {
+    "description": "events__model",
+    "message": "모델"
+  },
+  "events__kind": {
+    "description": "events__kind",
+    "message": "종류"
+  },
+  "events__amount": {
+    "description": "events__amount",
+    "message": "금액"
+  },
+  "events__tokens": {
+    "description": "events__tokens",
+    "message": "토큰 (입력 / 출력)"
+  },
+  "events__cache": {
+    "description": "events__cache",
+    "message": "캐시 (읽기 / 쓰기)"
+  },
+  "events__flags": {
+    "description": "events__flags",
+    "message": "표시"
+  },
+  "events__filterModel": {
+    "description": "events__filterModel",
+    "message": "모델"
+  },
+  "events__filterKind": {
+    "description": "events__filterKind",
+    "message": "종류"
+  },
+  "events__filterAll": {
+    "description": "events__filterAll",
+    "message": "전체"
+  },
+  "events__filterText": {
+    "description": "events__filterText",
+    "message": "최소 금액 (달러)"
+  },
+  "events__shown": {
+    "description": "events__shown",
+    "message": "$p1$ / $p2$개 표시",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "events__more": {
+    "description": "events__more",
+    "message": "더 보기"
+  },
+  "events__covered": {
+    "description": "events__covered",
+    "message": "포함된 사용량"
+  },
+  "events__usageBased": {
+    "description": "events__usageBased",
+    "message": "추가 (종량)"
+  },
+  "events__otherKind": {
+    "description": "events__otherKind",
+    "message": "기타: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "events__chargeable": {
+    "description": "events__chargeable",
+    "message": "청구 가능"
+  },
+  "events__headless": {
+    "description": "events__headless",
+    "message": "헤드리스"
+  },
+  "events__cloudAgent": {
+    "description": "events__cloudAgent",
+    "message": "클라우드 에이전트"
+  },
+  "events__serviceAccount": {
+    "description": "events__serviceAccount",
+    "message": "서비스 계정"
+  },
+  "events__empty": {
+    "description": "events__empty",
+    "message": "조건에 맞는 이벤트가 없습니다"
+  },
+  "events__csv": {
+    "description": "events__csv",
+    "message": "CSV 내보내기"
+  },
+  "events__csvName": {
+    "description": "events__csvName",
+    "message": "cursor-usage-events-$p1$.csv",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "cycles__title": {
+    "description": "cycles__title",
+    "message": "지난 기간"
+  },
+  "cycles__range": {
+    "description": "cycles__range",
+    "message": "기간"
+  },
+  "cycles__pct": {
+    "description": "cycles__pct",
+    "message": "마지막 비율"
+  },
+  "cycles__covered": {
+    "description": "cycles__covered",
+    "message": "포함된 사용량"
+  },
+  "cycles__extra": {
+    "description": "cycles__extra",
+    "message": "추가 사용량"
+  },
+  "cycles__events": {
+    "description": "cycles__events",
+    "message": "이벤트"
+  },
+  "cycles__eventAmount": {
+    "description": "cycles__eventAmount",
+    "message": "이벤트 합계"
+  },
+  "cycles__snapshots": {
+    "description": "cycles__snapshots",
+    "message": "업데이트 횟수"
+  },
+  "cycles__firstSeen": {
+    "description": "cycles__firstSeen",
+    "message": "처음 기록"
+  },
+  "cycles__lastSeen": {
+    "description": "cycles__lastSeen",
+    "message": "마지막 기록"
+  },
+  "cycles__note": {
+    "description": "cycles__note",
+    "message": "이 확장 프로그램을 설치한 뒤에 기록된 기간만 포함합니다."
+  },
+  "cycles__view": {
+    "description": "cycles__view",
+    "message": "보기"
+  },
+  "cycles__viewing": {
+    "description": "cycles__viewing",
+    "message": "보는 중"
+  },
+  "plan__title": {
+    "description": "plan__title",
+    "message": "요금제와 한도"
+  },
+  "plan__plan": {
+    "description": "plan__plan",
+    "message": "요금제"
+  },
+  "plan__price": {
+    "description": "plan__price",
+    "message": "가격"
+  },
+  "plan__period": {
+    "description": "plan__period",
+    "message": "포함된 사용량 기간"
+  },
+  "plan__membership": {
+    "description": "plan__membership",
+    "message": "회원 유형"
+  },
+  "plan__subscription": {
+    "description": "plan__subscription",
+    "message": "구독 상태"
+  },
+  "plan__pricing": {
+    "description": "plan__pricing",
+    "message": "요금 방식"
+  },
+  "plan__seats": {
+    "description": "plan__seats",
+    "message": "시트"
+  },
+  "plan__quota": {
+    "description": "plan__quota",
+    "message": "시트당 요청"
+  },
+  "plan__yearly": {
+    "description": "plan__yearly",
+    "message": "연간 결제"
+  },
+  "plan__yes": {
+    "description": "plan__yes",
+    "message": "예"
+  },
+  "plan__no": {
+    "description": "plan__no",
+    "message": "아니요"
+  },
+  "plan__paymentFailed": {
+    "description": "plan__paymentFailed",
+    "message": "지난 결제 실패"
+  },
+  "plan__pendingCancel": {
+    "description": "plan__pendingCancel",
+    "message": "해지 예정일"
+  },
+  "plan__balance": {
+    "description": "plan__balance",
+    "message": "계정 잔액"
+  },
+  "plan__hardLimit": {
+    "description": "plan__hardLimit",
+    "message": "월 지출 상한 (하드 한도)"
+  },
+  "plan__ondemandLimit": {
+    "description": "plan__ondemandLimit",
+    "message": "개인 종량 상한"
+  },
+  "plan__unlimited": {
+    "description": "plan__unlimited",
+    "message": "상한 없음"
+  },
+  "plan__teamOndemand": {
+    "description": "plan__teamOndemand",
+    "message": "팀 종량 사용"
+  },
+  "plan__pooled": {
+    "description": "plan__pooled",
+    "message": "팀 공유 한도"
+  },
+  "plan__pooledUsed": {
+    "description": "plan__pooledUsed",
+    "message": "사용"
+  },
+  "plan__pooledLimit": {
+    "description": "plan__pooledLimit",
+    "message": "한도"
+  },
+  "plan__pooledRemaining": {
+    "description": "plan__pooledRemaining",
+    "message": "남음"
+  },
+  "plan__history": {
+    "description": "plan__history",
+    "message": "요금제와 한도 변경"
+  },
+  "plan__changedAt": {
+    "description": "plan__changedAt",
+    "message": "시각"
+  },
+  "plan__none": {
+    "description": "plan__none",
+    "message": "—"
+  },
+  "plan__autoModels": {
+    "description": "plan__autoModels",
+    "message": "Auto가 쓰는 모델"
+  },
+  "plan__apiMessage": {
+    "description": "plan__apiMessage",
+    "message": "API 메시지"
+  },
+  "plan__bonusNote": {
+    "description": "plan__bonusNote",
+    "message": "보너스 사용량 설명"
+  },
+  "more__title": {
+    "description": "more__title",
+    "message": "기타 데이터"
+  },
+  "more__legacy": {
+    "description": "more__legacy",
+    "message": "이전 요청 수 (/api/usage)"
+  },
+  "more__legacyNote": {
+    "description": "more__legacyNote",
+    "message": "예전 「빠른 요청」 수입니다. 지금 요금제는 보통 0입니다."
+  },
+  "more__teamSpend": {
+    "description": "more__teamSpend",
+    "message": "팀 사용량 안의 이 계정"
+  },
+  "more__analytics": {
+    "description": "more__analytics",
+    "message": "일별 활동 (API)"
+  },
+  "more__day": {
+    "description": "more__day",
+    "message": "날짜"
+  },
+  "more__agentRequests": {
+    "description": "more__agentRequests",
+    "message": "에이전트 요청"
+  },
+  "more__included": {
+    "description": "more__included",
+    "message": "포함된 요청"
+  },
+  "more__usageBased": {
+    "description": "more__usageBased",
+    "message": "종량 요청"
+  },
+  "more__linesAdded": {
+    "description": "more__linesAdded",
+    "message": "추가한 줄"
+  },
+  "more__linesDeleted": {
+    "description": "more__linesDeleted",
+    "message": "지운 줄"
+  },
+  "more__accepted": {
+    "description": "more__accepted",
+    "message": "받아들인 줄"
+  },
+  "more__accepts": {
+    "description": "more__accepts",
+    "message": "받아들인 횟수"
+  },
+  "more__applies": {
+    "description": "more__applies",
+    "message": "적용 횟수"
+  },
+  "more__models": {
+    "description": "more__models",
+    "message": "그날의 모델별 요청"
+  },
+  "more__none": {
+    "description": "more__none",
+    "message": "아직 데이터가 없습니다"
+  },
+  "more__flags": {
+    "description": "more__flags",
+    "message": "요금 플래그"
+  },
+  "more__startOfMonth": {
+    "description": "more__startOfMonth",
+    "message": "월의 시작"
+  },
+  "more__requests": {
+    "description": "more__requests",
+    "message": "요청 수"
+  },
+  "more__requestsTotal": {
+    "description": "more__requestsTotal",
+    "message": "요청 합계"
+  },
+  "more__tokensUsed": {
+    "description": "more__tokensUsed",
+    "message": "토큰 수"
+  },
+  "more__maxRequests": {
+    "description": "more__maxRequests",
+    "message": "요청 상한"
+  },
+  "more__maxTokens": {
+    "description": "more__maxTokens",
+    "message": "토큰 상한"
+  },
+  "more__members": {
+    "description": "more__members",
+    "message": "팀 인원"
+  },
+  "more__maxUser": {
+    "description": "more__maxUser",
+    "message": "한 사람의 최대 지출"
+  },
+  "more__limitedUsers": {
+    "description": "more__limitedUsers",
+    "message": "제한된 인원"
+  },
+  "more__ownSpend": {
+    "description": "more__ownSpend",
+    "message": "내 지출"
+  },
+  "more__ownIncluded": {
+    "description": "more__ownIncluded",
+    "message": "내 포함 지출"
+  },
+  "more__ownPct": {
+    "description": "more__ownPct",
+    "message": "내 포함 사용 비율"
+  },
+  "diag__title": {
+    "description": "diag__title",
+    "message": "진단"
+  },
+  "diag__intro": {
+    "description": "diag__intro",
+    "message": "각 API 항목의 마지막 시도입니다. 원본 응답은 이 확장 프로그램 안에만 있고 어디로도 보내지 않습니다. 이메일, 이름, ID는 빼 두었습니다."
+  },
+  "diag__endpoint": {
+    "description": "diag__endpoint",
+    "message": "항목"
+  },
+  "diag__time": {
+    "description": "diag__time",
+    "message": "시각"
+  },
+  "diag__status": {
+    "description": "diag__status",
+    "message": "HTTP"
+  },
+  "diag__duration": {
+    "description": "diag__duration",
+    "message": "걸린 시간"
+  },
+  "diag__error": {
+    "description": "diag__error",
+    "message": "오류 종류"
+  },
+  "diag__rows": {
+    "description": "diag__rows",
+    "message": "기록한 행"
+  },
+  "diag__ok": {
+    "description": "diag__ok",
+    "message": "성공"
+  },
+  "diag__never": {
+    "description": "diag__never",
+    "message": "아직 시도하지 않음"
+  },
+  "diag__showRaw": {
+    "description": "diag__showRaw",
+    "message": "원본 응답 보기"
+  },
+  "diag__hideRaw": {
+    "description": "diag__hideRaw",
+    "message": "숨기기"
+  },
+  "diag__noRaw": {
+    "description": "diag__noRaw",
+    "message": "성공한 원본 응답이 아직 없습니다"
+  },
+  "diag__rawTitle": {
+    "description": "diag__rawTitle",
+    "message": "$p1$의 마지막 성공 응답 ($p2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "diag__fetchNow": {
+    "description": "diag__fetchNow",
+    "message": "지금 업데이트"
+  },
+  "diag__ms": {
+    "description": "diag__ms",
+    "message": "$p1$ ms",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "diag__runStatus": {
+    "description": "diag__runStatus",
+    "message": "현재 상태"
+  },
+  "diag__dnrOn": {
+    "description": "diag__dnrOn",
+    "message": "Origin / Referer 규칙: 켜짐"
+  },
+  "diag__dnrOff": {
+    "description": "diag__dnrOff",
+    "message": "Origin / Referer 규칙: 꺼짐"
+  },
+  "diag__extraCheck": {
+    "description": "diag__extraCheck",
+    "message": "추가 사용량 대조: API는 $p1$, 이벤트 합계는 $p2$, 차이는 $p3$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "diag__attemptNote": {
+    "description": "diag__attemptNote",
+    "message": "「건너뜀」은 필요한 값(예를 들어 사용자 ID)이 없어 요청하지 않았다는 뜻입니다."
+  },
+  "diag__endpoints__teams": {
+    "description": "diag__endpoints__teams",
+    "message": "팀 목록 (로그인 확인)"
+  },
+  "diag__endpoints__pricing": {
+    "description": "diag__endpoints__pricing",
+    "message": "요금 플래그와 사용자 ID"
+  },
+  "diag__endpoints__summary": {
+    "description": "diag__endpoints__summary",
+    "message": "사용량 요약"
+  },
+  "diag__endpoints__period": {
+    "description": "diag__endpoints__period",
+    "message": "이번 기간의 사용량"
+  },
+  "diag__endpoints__cycle": {
+    "description": "diag__endpoints__cycle",
+    "message": "현재 결제 기간"
+  },
+  "diag__endpoints__monthlyCycle": {
+    "description": "diag__endpoints__monthlyCycle",
+    "message": "월간 결제 기간"
+  },
+  "diag__endpoints__hardLimit": {
+    "description": "diag__endpoints__hardLimit",
+    "message": "월 지출 상한"
+  },
+  "diag__endpoints__planInfo": {
+    "description": "diag__endpoints__planInfo",
+    "message": "요금제 정보"
+  },
+  "diag__endpoints__stripe": {
+    "description": "diag__endpoints__stripe",
+    "message": "구독"
+  },
+  "diag__endpoints__teamSpend": {
+    "description": "diag__endpoints__teamSpend",
+    "message": "팀 지출"
+  },
+  "diag__endpoints__legacyUsage": {
+    "description": "diag__endpoints__legacyUsage",
+    "message": "이전 요청 수"
+  },
+  "diag__endpoints__aggregates": {
+    "description": "diag__endpoints__aggregates",
+    "message": "모델 합계"
+  },
+  "diag__endpoints__events": {
+    "description": "diag__endpoints__events",
+    "message": "사용 이벤트"
+  },
+  "diag__endpoints__userAnalytics": {
+    "description": "diag__endpoints__userAnalytics",
+    "message": "일별 활동"
+  },
+  "diag__errorClass__unauthorized": {
+    "description": "diag__errorClass__unauthorized",
+    "message": "로그인 안 됨 / 권한 없음"
+  },
+  "diag__errorClass__rate_limited": {
+    "description": "diag__errorClass__rate_limited",
+    "message": "요청이 너무 많습니다"
+  },
+  "diag__errorClass__server": {
+    "description": "diag__errorClass__server",
+    "message": "서버 오류"
+  },
+  "diag__errorClass__client": {
+    "description": "diag__errorClass__client",
+    "message": "요청이 거절됨"
+  },
+  "diag__errorClass__network": {
+    "description": "diag__errorClass__network",
+    "message": "네트워크 오류"
+  },
+  "diag__errorClass__timeout": {
+    "description": "diag__errorClass__timeout",
+    "message": "시간 초과"
+  },
+  "diag__errorClass__parse": {
+    "description": "diag__errorClass__parse",
+    "message": "데이터 형식이 다름"
+  },
+  "diag__errorClass__skipped": {
+    "description": "diag__errorClass__skipped",
+    "message": "건너뜀"
+  },
+  "diag__errorClass__internal": {
+    "description": "diag__errorClass__internal",
+    "message": "내부 오류"
+  },
+  "db__title": {
+    "description": "db__title",
+    "message": "데이터베이스"
+  },
+  "db__size": {
+    "description": "db__size",
+    "message": "파일 크기"
+  },
+  "db__rows": {
+    "description": "db__rows",
+    "message": "행 수"
+  },
+  "db__export": {
+    "description": "db__export",
+    "message": ".sqlite 파일 내보내기"
+  },
+  "db__exportName": {
+    "description": "db__exportName",
+    "message": "cursor-usage-$p1$.sqlite",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "db__sizeWarn": {
+    "description": "db__sizeWarn",
+    "message": "데이터베이스가 $p1$입니다. 백업을 내보내세요.",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "db__exportFailed": {
+    "description": "db__exportFailed",
+    "message": "내보내기 실패"
+  },
+  "db__tables__snapshots": {
+    "description": "db__tables__snapshots",
+    "message": "스냅샷"
+  },
+  "db__tables__events": {
+    "description": "db__tables__events",
+    "message": "사용 이벤트"
+  },
+  "db__tables__fetch_log": {
+    "description": "db__tables__fetch_log",
+    "message": "요청 기록"
+  },
+  "db__tables__cycles": {
+    "description": "db__tables__cycles",
+    "message": "결제 기간"
+  },
+  "db__tables__model_aggregates": {
+    "description": "db__tables__model_aggregates",
+    "message": "모델 합계"
+  },
+  "db__tables__plan_history": {
+    "description": "db__tables__plan_history",
+    "message": "요금제 기록"
+  },
+  "db__tables__limits_history": {
+    "description": "db__tables__limits_history",
+    "message": "한도 기록"
+  },
+  "db__tables__daily_analytics": {
+    "description": "db__tables__daily_analytics",
+    "message": "일별 활동"
+  },
+  "db__tables__extras": {
+    "description": "db__tables__extras",
+    "message": "기타 데이터"
+  },
+  "db__storageNote": {
+    "description": "db__storageNote",
+    "message": "데이터는 이 확장 프로그램의 비공개 저장소(OPFS)에 있으며 이 컴퓨터를 떠나지 않습니다."
+  },
+  "units__dollar": {
+    "description": "units__dollar",
+    "message": "미국 달러"
+  },
+  "units__tokens": {
+    "description": "units__tokens",
+    "message": "토큰"
+  },
+  "appDescription": {
+    "description": "appDescription",
+    "message": "5분마다 cursor.com 사용량을 읽어 이 컴퓨터의 SQLite에 저장하고 차트로 보여 줍니다."
+  },
+  "actionTitle": {
+    "description": "actionTitle",
+    "message": "Cursor 사용량"
+  },
+  "lang__label": {
+    "description": "lang__label",
+    "message": "Language"
+  },
+  "lang__en": {
+    "description": "lang__en",
+    "message": "English"
+  },
+  "lang__zh_HK": {
+    "description": "lang__zh_HK",
+    "message": "繁體中文（香港）"
+  },
+  "pools__joiner": {
+    "description": "pools__joiner",
+    "message": " · "
+  },
+  "nav__aria": {
+    "description": "nav__aria",
+    "message": "구역"
+  },
+  "punct__list": {
+    "description": "punct__list",
+    "message": ", "
+  },
+  "punct__pair": {
+    "description": "punct__pair",
+    "message": "$p1$: $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "punct__paren": {
+    "description": "punct__paren",
+    "message": " ($p1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "lang__zh_CN": {
+    "description": "lang__zh_CN",
+    "message": "简体中文"
+  },
+  "lang__zh_TW": {
+    "description": "lang__zh_TW",
+    "message": "繁體中文"
+  },
+  "lang__ja": {
+    "description": "lang__ja",
+    "message": "日本語"
+  },
+  "lang__ko": {
+    "description": "lang__ko",
+    "message": "한국어"
+  }
+}

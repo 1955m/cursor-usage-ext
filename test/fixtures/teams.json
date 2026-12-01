@@ -1,0 +1,29 @@
+{
+  "teams": [
+    {
+      "adminOnlyUsagePricing": false,
+      "allowSso": false,
+      "bedrockAssumerRoleArn": "",
+      "billingCycleEnd": "1793404800000",
+      "billingCycleStart": "1790812800000",
+      "billingSource": "BILLING_SOURCE_STRIPE",
+      "grantedPermissions": [
+        "PERMISSION_VIEW_USAGE"
+      ],
+      "hasBilling": true,
+      "id": 1000001,
+      "individualSpendLimitsBlocked": false,
+      "isDirectMember": true,
+      "membershipType": "SELF_SERVE",
+      "name": "Example Team",
+      "pricingStrategy": "PRICING_STRATEGY_TIERED",
+      "privateInferenceEnablement": "PRIVATE_INFERENCE_DISABLED",
+      "purchasedSeats": 0,
+      "requestQuotaPerSeat": 500,
+      "role": "TEAM_ROLE_MEMBER",
+      "seats": 5,
+      "selfServeTieredPricingEnabled": true,
+      "subscriptionStatus": "active"
+    }
+  ]
+}

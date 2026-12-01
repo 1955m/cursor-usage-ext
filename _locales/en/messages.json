@@ -1,0 +1,2056 @@
+{
+  "lang__auto": {
+    "description": "lang__auto",
+    "message": "Auto (browser language)"
+  },
+  "appName": {
+    "message": "Cursor usage",
+    "description": "appName"
+  },
+  "noData": {
+    "message": "Numbers appear after the first update",
+    "description": "noData"
+  },
+  "noDataHint": {
+    "message": "The extension updates every 5 minutes. You can also press “Update now”.",
+    "description": "noDataHint"
+  },
+  "status__signedOut": {
+    "message": "Cursor is not signed in. Sign in to cursor.com in this Chrome profile.",
+    "description": "status__signedOut"
+  },
+  "status__signedOutHint": {
+    "message": "After you sign in, the next update (within 5 minutes) recovers on its own. You can also press “Update now”.",
+    "description": "status__signedOutHint"
+  },
+  "status__error": {
+    "message": "Update failed",
+    "description": "status__error"
+  },
+  "status__errorHint": {
+    "message": "The next scheduled update will try again. It does not retry in a tight loop. See Diagnostics on the dashboard.",
+    "description": "status__errorHint"
+  },
+  "status__stale": {
+    "message": "Numbers are out of date",
+    "description": "status__stale"
+  },
+  "status__ok": {
+    "message": "Working",
+    "description": "status__ok"
+  },
+  "status__partial": {
+    "message": "$p1$ items failed to update",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "status__partial"
+  },
+  "status__running": {
+    "message": "Updating…",
+    "description": "status__running"
+  },
+  "status__lastError": {
+    "message": "$p1$: $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "status__lastError"
+  },
+  "popup__today": {
+    "message": "Today",
+    "description": "popup__today"
+  },
+  "popup__requests": {
+    "message": "$p1$ requests",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "popup__requests"
+  },
+  "popup__cycleLeft": {
+    "message": "Left in cycle",
+    "description": "popup__cycleLeft"
+  },
+  "popup__daysUnit": {
+    "message": "$p1$ days",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "popup__daysUnit"
+  },
+  "popup__cycleEnded": {
+    "message": "Cycle ended",
+    "description": "popup__cycleEnded"
+  },
+  "popup__projection": {
+    "message": "At cycle end",
+    "description": "popup__projection"
+  },
+  "popup__projectionTooEarly": {
+    "message": "Cycle just started, too early to project",
+    "description": "popup__projectionTooEarly"
+  },
+  "popup__projectionNone": {
+    "message": "—",
+    "description": "popup__projectionNone"
+  },
+  "popup__lastUpdate": {
+    "message": "Last update",
+    "description": "popup__lastUpdate"
+  },
+  "popup__autoPaused": {
+    "message": "Auto-update is paused",
+    "description": "popup__autoPaused"
+  },
+  "popup__nextUpdate": {
+    "message": "Next update",
+    "description": "popup__nextUpdate"
+  },
+  "popup__nextIn": {
+    "message": "in $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "popup__nextIn"
+  },
+  "popup__nextSoon": {
+    "message": "soon",
+    "description": "popup__nextSoon"
+  },
+  "popup__fetchNow": {
+    "message": "Update now",
+    "description": "popup__fetchNow"
+  },
+  "popup__fetching": {
+    "message": "Updating…",
+    "description": "popup__fetching"
+  },
+  "popup__openDashboard": {
+    "message": "Open dashboard",
+    "description": "popup__openDashboard"
+  },
+  "pools__cursor__label": {
+    "message": "Cursor models",
+    "description": "pools__cursor__label"
+  },
+  "pools__cursor__short": {
+    "message": "Cursor",
+    "description": "pools__cursor__short"
+  },
+  "pools__cursor__members": {
+    "message": "Grok, Composer, Auto",
+    "description": "pools__cursor__members"
+  },
+  "pools__cursor__hint": {
+    "message": "Grok, Composer and Auto use this pool",
+    "description": "pools__cursor__hint"
+  },
+  "pools__other__label": {
+    "message": "Other models",
+    "description": "pools__other__label"
+  },
+  "pools__other__short": {
+    "message": "Other",
+    "description": "pools__other__short"
+  },
+  "pools__other__members": {
+    "message": "Claude, GPT, Gemini and others",
+    "description": "pools__other__members"
+  },
+  "pools__other__hint": {
+    "message": "Claude, GPT, Gemini and other third-party models use this pool",
+    "description": "pools__other__hint"
+  },
+  "pools__of": {
+    "message": "about $p1$ / $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "pools__of"
+  },
+  "pools__sizeUnknown": {
+    "message": "Amount not estimated yet",
+    "description": "pools__sizeUnknown"
+  },
+  "pools__open": {
+    "message": "Not full",
+    "description": "pools__open"
+  },
+  "pools__full": {
+    "message": "Full",
+    "description": "pools__full"
+  },
+  "pools__unknown": {
+    "message": "No number yet",
+    "description": "pools__unknown"
+  },
+  "pools__fullSince": {
+    "message": "since $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__fullSince"
+  },
+  "pools__fullAtLeast": {
+    "message": "since at least $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__fullAtLeast"
+  },
+  "pools__extraAfterFull": {
+    "message": "extra after full: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__extraAfterFull"
+  },
+  "pools__extraEarlier": {
+    "message": "filled earlier this cycle, extra $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__extraEarlier"
+  },
+  "pools__barLabel": {
+    "message": "$p1$ percent used",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__barLabel"
+  },
+  "pools__extraTitle": {
+    "message": "Extra usage",
+    "description": "pools__extraTitle"
+  },
+  "pools__extraHint": {
+    "message": "Starts after a pool is full, billed by usage",
+    "description": "pools__extraHint"
+  },
+  "pools__extraNone": {
+    "message": "No extra usage this cycle",
+    "description": "pools__extraNone"
+  },
+  "pools__extraPool": {
+    "message": "$p1$ $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "pools__extraPool"
+  },
+  "pools__latest": {
+    "message": "Latest use",
+    "description": "pools__latest"
+  },
+  "pools__latestExtra": {
+    "message": "extra",
+    "description": "pools__latestExtra"
+  },
+  "pools__latestNone": {
+    "message": "No usage yet",
+    "description": "pools__latestNone"
+  },
+  "pools__latestLine": {
+    "message": "$p1$ · $p2$ · $p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    },
+    "description": "pools__latestLine"
+  },
+  "pools__blended": {
+    "message": "Included usage (both pools)",
+    "description": "pools__blended"
+  },
+  "pools__blendedHint": {
+    "message": "Both pools added together, not one pool",
+    "description": "pools__blendedHint"
+  },
+  "pools__blendedOf": {
+    "message": "$p1$ / about $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "pools__blendedOf"
+  },
+  "pools__blendedUsed": {
+    "message": "$p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__blendedUsed"
+  },
+  "pools__bonus": {
+    "message": "of which bonus",
+    "description": "pools__bonus"
+  },
+  "pools__plan": {
+    "message": "Plan: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__plan"
+  },
+  "pools__planSize": {
+    "message": "both pools about $p1$ together",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__planSize"
+  },
+  "pools__changed": {
+    "message": "Pool size changed at $p1$: both pools about $p2$ → $p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    },
+    "description": "pools__changed"
+  },
+  "pools__projection": {
+    "message": "At cycle end",
+    "description": "pools__projection"
+  },
+  "pools__projectEnd": {
+    "message": "about $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__projectEnd"
+  },
+  "pools__projectFull": {
+    "message": "full around $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__projectFull"
+  },
+  "pools__projectOk": {
+    "message": "Stays within the cycle",
+    "description": "pools__projectOk"
+  },
+  "pools__projectFullNow": {
+    "message": "Full",
+    "description": "pools__projectFullNow"
+  },
+  "pools__clampNote": {
+    "message": "The percent stops at 100%. Usage after a pool is full counts as extra and does not raise the percent.",
+    "description": "pools__clampNote"
+  },
+  "pools__estimateNote": {
+    "message": "Pool amounts are estimated from the percent at each update, so they are marked “about”.",
+    "description": "pools__estimateNote"
+  },
+  "pools__apiMessages": {
+    "message": "Cursor’s own messages (English, for reference)",
+    "description": "pools__apiMessages"
+  },
+  "pools__sizeRow": {
+    "message": "Size of the two pools (estimated)",
+    "description": "pools__sizeRow"
+  },
+  "pools__cursorSize": {
+    "message": "Cursor models pool",
+    "description": "pools__cursorSize"
+  },
+  "pools__otherSize": {
+    "message": "Other models pool",
+    "description": "pools__otherSize"
+  },
+  "pools__sizeTotal": {
+    "message": "Both pools together",
+    "description": "pools__sizeTotal"
+  },
+  "pools__sizeHistory": {
+    "message": "Pool size changes (estimated)",
+    "description": "pools__sizeHistory"
+  },
+  "pools__approx": {
+    "message": "about $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__approx"
+  },
+  "pools__approxChange": {
+    "message": "about $p1$ → $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "pools__approxChange"
+  },
+  "pools__sizeAt": {
+    "message": "Cursor $p1$, Other $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "pools__sizeAt"
+  },
+  "auto__pause": {
+    "message": "Pause auto-update",
+    "description": "auto__pause"
+  },
+  "auto__resume": {
+    "message": "Resume auto-update",
+    "description": "auto__resume"
+  },
+  "auto__paused": {
+    "message": "Auto-update is paused",
+    "description": "auto__paused"
+  },
+  "auto__running": {
+    "message": "Auto-update is on",
+    "description": "auto__running"
+  },
+  "auto__pausedShort": {
+    "message": "Manual updates only",
+    "description": "auto__pausedShort"
+  },
+  "auto__diag": {
+    "message": "Auto-update",
+    "description": "auto__diag"
+  },
+  "auto__diagPaused": {
+    "message": "Paused",
+    "description": "auto__diagPaused"
+  },
+  "auto__diagRunning": {
+    "message": "On",
+    "description": "auto__diagRunning"
+  },
+  "auto__failed": {
+    "message": "Could not change auto-update",
+    "description": "auto__failed"
+  },
+  "time__justNow": {
+    "message": "just now",
+    "description": "time__justNow"
+  },
+  "time__secondsAgo": {
+    "message": "$p1$ sec ago",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "time__secondsAgo"
+  },
+  "time__minutesAgo": {
+    "message": "$p1$ min ago",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "time__minutesAgo"
+  },
+  "time__hoursAgo": {
+    "message": "$p1$ hr ago",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "time__hoursAgo"
+  },
+  "time__daysAgo": {
+    "message": "$p1$ days ago",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "time__daysAgo"
+  },
+  "time__minSec": {
+    "message": "$p1$ min $p2$ sec",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "time__minSec"
+  },
+  "time__sec": {
+    "message": "$p1$ sec",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "time__sec"
+  },
+  "time__never": {
+    "message": "not yet",
+    "description": "time__never"
+  },
+  "nav__overview": {
+    "message": "Overview",
+    "description": "nav__overview"
+  },
+  "nav__team": {
+    "message": "Team pool",
+    "description": "nav__team"
+  },
+  "nav__daily": {
+    "message": "Daily usage",
+    "description": "nav__daily"
+  },
+  "nav__ptrend": {
+    "message": "Pool trend",
+    "description": "nav__ptrend"
+  },
+  "nav__trend": {
+    "message": "Cumulative",
+    "description": "nav__trend"
+  },
+  "nav__models": {
+    "message": "Models",
+    "description": "nav__models"
+  },
+  "nav__extra": {
+    "message": "Extra usage",
+    "description": "nav__extra"
+  },
+  "nav__breakdown": {
+    "message": "Daily table",
+    "description": "nav__breakdown"
+  },
+  "nav__events": {
+    "message": "Events",
+    "description": "nav__events"
+  },
+  "nav__cycles": {
+    "message": "Past cycles",
+    "description": "nav__cycles"
+  },
+  "nav__plan": {
+    "message": "Plan and limits",
+    "description": "nav__plan"
+  },
+  "nav__more": {
+    "message": "Other data",
+    "description": "nav__more"
+  },
+  "nav__diagnostics": {
+    "message": "Diagnostics",
+    "description": "nav__diagnostics"
+  },
+  "nav__database": {
+    "message": "Database",
+    "description": "nav__database"
+  },
+  "dash__title": {
+    "message": "Cursor usage dashboard",
+    "description": "dash__title"
+  },
+  "dash__cycle": {
+    "message": "Billing cycle",
+    "description": "dash__cycle"
+  },
+  "dash__cycleRange": {
+    "message": "$p1$ – $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "dash__cycleRange"
+  },
+  "dash__currentCycle": {
+    "message": " (current)",
+    "description": "dash__currentCycle"
+  },
+  "dash__lastUpdate": {
+    "message": "Last update",
+    "description": "dash__lastUpdate"
+  },
+  "dash__fetchNow": {
+    "message": "Update now",
+    "description": "dash__fetchNow"
+  },
+  "dash__fetching": {
+    "message": "Updating…",
+    "description": "dash__fetching"
+  },
+  "dash__fetchDone": {
+    "message": "Updated",
+    "description": "dash__fetchDone"
+  },
+  "dash__fetchFailed": {
+    "message": "Update failed",
+    "description": "dash__fetchFailed"
+  },
+  "dash__loading": {
+    "message": "Loading…",
+    "description": "dash__loading"
+  },
+  "dash__loadFailed": {
+    "message": "Could not read the database",
+    "description": "dash__loadFailed"
+  },
+  "dash__updated": {
+    "message": "Data updated",
+    "description": "dash__updated"
+  },
+  "cards__included": {
+    "message": "Included usage",
+    "description": "cards__included"
+  },
+  "cards__covered": {
+    "message": "Spend counted as included",
+    "description": "cards__covered"
+  },
+  "cards__coveredSub": {
+    "message": "of which bonus $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "cards__coveredSub"
+  },
+  "cards__extra": {
+    "message": "Extra usage",
+    "description": "cards__extra"
+  },
+  "cards__extraSub": {
+    "message": "Billed by usage (on-demand)",
+    "description": "cards__extraSub"
+  },
+  "cards__today": {
+    "message": "Today",
+    "description": "cards__today"
+  },
+  "cards__todaySub": {
+    "message": "$p1$ requests",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "cards__todaySub"
+  },
+  "cards__cycleSpend": {
+    "message": "Events this cycle",
+    "description": "cards__cycleSpend"
+  },
+  "cards__cycleSpendSub": {
+    "message": "$p1$ requests",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "cards__cycleSpendSub"
+  },
+  "cards__daysLeft": {
+    "message": "Days left",
+    "description": "cards__daysLeft"
+  },
+  "cards__daysUnit": {
+    "message": "$p1$ days",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "cards__daysUnit"
+  },
+  "cards__daysLeftSub": {
+    "message": "cycle ends $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "cards__daysLeftSub"
+  },
+  "cards__projection": {
+    "message": "At cycle end",
+    "description": "cards__projection"
+  },
+  "cards__projectionSub": {
+    "message": "Each pool, at the current pace",
+    "description": "cards__projectionSub"
+  },
+  "cards__projectionNA": {
+    "message": "—",
+    "description": "cards__projectionNA"
+  },
+  "cards__dailyAvg": {
+    "message": "Daily average",
+    "description": "cards__dailyAvg"
+  },
+  "cards__dailyAvgSub": {
+    "message": "This cycle so far",
+    "description": "cards__dailyAvgSub"
+  },
+  "daily__title": {
+    "message": "Daily usage",
+    "description": "daily__title"
+  },
+  "daily__caption": {
+    "message": "Event spend per day, in dollars. When a dashed line is shown, it is the average daily share of both pools together (estimated).",
+    "description": "daily__caption"
+  },
+  "daily__paceLine": {
+    "message": "Average daily share (estimated)",
+    "description": "daily__paceLine"
+  },
+  "daily__barLabel": {
+    "message": "$p1$: $p2$, $p3$ requests",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    },
+    "description": "daily__barLabel"
+  },
+  "daily__chartLabel": {
+    "message": "Daily usage bars for $p1$ days, total $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "daily__chartLabel"
+  },
+  "daily__extraPart": {
+    "message": "of which extra",
+    "description": "daily__extraPart"
+  },
+  "trend__title": {
+    "message": "Cumulative trend",
+    "description": "trend__title"
+  },
+  "trend__caption": {
+    "message": "Event spend added up from the start of the cycle, compared with both pools together (estimated, when a dashed line is shown), and projected to the end of the cycle at the current pace.",
+    "description": "trend__caption"
+  },
+  "trend__cumulative": {
+    "message": "Cumulative usage",
+    "description": "trend__cumulative"
+  },
+  "trend__limit": {
+    "message": "Both pools together (estimated)",
+    "description": "trend__limit"
+  },
+  "trend__projected": {
+    "message": "Projected",
+    "description": "trend__projected"
+  },
+  "trend__chartLabel": {
+    "message": "Cumulative usage line chart",
+    "description": "trend__chartLabel"
+  },
+  "ptrend__title": {
+    "message": "Pool trend (every 5 minutes)",
+    "description": "ptrend__title"
+  },
+  "ptrend__caption": {
+    "message": "Each update (about every 5 minutes) records the percent used of Cursor models and Other models, and the extra usage. A vertical dashed line marks a pool-size change (for example a plan upgrade): the percent before and after is not on the same basis. The API has no past percents, so only readings taken after install are shown.",
+    "description": "ptrend__caption"
+  },
+  "ptrend__today": {
+    "message": "Today",
+    "description": "ptrend__today"
+  },
+  "ptrend__cycle": {
+    "message": "This cycle",
+    "description": "ptrend__cycle"
+  },
+  "ptrend__rangeLabel": {
+    "message": "Range",
+    "description": "ptrend__rangeLabel"
+  },
+  "ptrend__pctTitle": {
+    "message": "Percent used",
+    "description": "ptrend__pctTitle"
+  },
+  "ptrend__extraTitle": {
+    "message": "Extra usage (dollars)",
+    "description": "ptrend__extraTitle"
+  },
+  "ptrend__cursorSeries": {
+    "message": "Cursor models",
+    "description": "ptrend__cursorSeries"
+  },
+  "ptrend__otherSeries": {
+    "message": "Other models",
+    "description": "ptrend__otherSeries"
+  },
+  "ptrend__extraSeries": {
+    "message": "Extra usage",
+    "description": "ptrend__extraSeries"
+  },
+  "ptrend__markerLegend": {
+    "message": "Pool size change (for example a plan upgrade)",
+    "description": "ptrend__markerLegend"
+  },
+  "ptrend__marker": {
+    "message": "Pool size change $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "ptrend__marker"
+  },
+  "ptrend__markerTitle": {
+    "message": "$p1$: both pools about $p2$ → $p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    },
+    "description": "ptrend__markerTitle"
+  },
+  "ptrend__since": {
+    "message": "Readings since install ($p1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "ptrend__since"
+  },
+  "ptrend__none": {
+    "message": "No readings in this range",
+    "description": "ptrend__none"
+  },
+  "ptrend__pctChartLabel": {
+    "message": "Line chart of percent used for Cursor models and Other models",
+    "description": "ptrend__pctChartLabel"
+  },
+  "ptrend__extraChartLabel": {
+    "message": "Extra usage line chart",
+    "description": "ptrend__extraChartLabel"
+  },
+  "models__title": {
+    "message": "Model usage",
+    "description": "models__title"
+  },
+  "models__stackedCaption": {
+    "message": "Spend by model each day (up to 6 models; the rest are grouped as “Other”).",
+    "description": "models__stackedCaption"
+  },
+  "models__shareTitle": {
+    "message": "Share by model",
+    "description": "models__shareTitle"
+  },
+  "models__other": {
+    "message": "Other",
+    "description": "models__other"
+  },
+  "models__model": {
+    "message": "Model",
+    "description": "models__model"
+  },
+  "models__requests": {
+    "message": "Requests",
+    "description": "models__requests"
+  },
+  "models__inputTokens": {
+    "message": "Input",
+    "description": "models__inputTokens"
+  },
+  "models__outputTokens": {
+    "message": "Output",
+    "description": "models__outputTokens"
+  },
+  "models__cacheRead": {
+    "message": "Cache read",
+    "description": "models__cacheRead"
+  },
+  "models__cacheWrite": {
+    "message": "Cache write",
+    "description": "models__cacheWrite"
+  },
+  "models__tokens": {
+    "message": "Tokens",
+    "description": "models__tokens"
+  },
+  "models__amount": {
+    "message": "Amount",
+    "description": "models__amount"
+  },
+  "models__share": {
+    "message": "Share",
+    "description": "models__share"
+  },
+  "models__covered": {
+    "message": "Counted as included",
+    "description": "models__covered"
+  },
+  "models__extra": {
+    "message": "Extra",
+    "description": "models__extra"
+  },
+  "models__total": {
+    "message": "Total",
+    "description": "models__total"
+  },
+  "models__chartLabel": {
+    "message": "Stacked bars of spend by model each day",
+    "description": "models__chartLabel"
+  },
+  "models__aggTitle": {
+    "message": "Cycle model totals (API)",
+    "description": "models__aggTitle"
+  },
+  "models__aggCaption": {
+    "message": "From aggregated usage events. Only events counted as included.",
+    "description": "models__aggCaption"
+  },
+  "models__tier": {
+    "message": "Tier",
+    "description": "models__tier"
+  },
+  "models__pool": {
+    "message": "Pool",
+    "description": "models__pool"
+  },
+  "models__poolTitle": {
+    "message": "By pool",
+    "description": "models__poolTitle"
+  },
+  "models__poolCaption": {
+    "message": "Totals by the pool a model belongs to. Extra is the usage-billed part after a pool is full. A model’s pool follows Cursor’s Auto model list when that list is present; otherwise Grok, Composer and Auto are Cursor models and the rest are Other models.",
+    "description": "models__poolCaption"
+  },
+  "models__rangeToday": {
+    "message": "Today",
+    "description": "models__rangeToday"
+  },
+  "models__rangeCycle": {
+    "message": "This cycle",
+    "description": "models__rangeCycle"
+  },
+  "models__rangeLabel": {
+    "message": "Range",
+    "description": "models__rangeLabel"
+  },
+  "models__todayStacked": {
+    "message": "Spend by model each hour today (up to 6 models; the rest are grouped as “Other”).",
+    "description": "models__todayStacked"
+  },
+  "models__hourLabel": {
+    "message": "$p1$:00",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "models__hourLabel"
+  },
+  "models__todayEmpty": {
+    "message": "No events yet today",
+    "description": "models__todayEmpty"
+  },
+  "models__requestsShort": {
+    "message": "$p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "models__requestsShort"
+  },
+  "team__label": {
+    "message": "Team pool",
+    "description": "team__label"
+  },
+  "team__of": {
+    "message": "$p1$ / $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "team__of"
+  },
+  "team__left": {
+    "message": "$p1$ left",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "team__left"
+  },
+  "team__overBy": {
+    "message": "$p1$ over",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "team__overBy"
+  },
+  "team__warn": {
+    "message": "Nearly used up",
+    "description": "team__warn"
+  },
+  "team__critical": {
+    "message": "Almost used up",
+    "description": "team__critical"
+  },
+  "team__over": {
+    "message": "Over the limit",
+    "description": "team__over"
+  },
+  "team__title": {
+    "message": "Team pool trend",
+    "description": "team__title"
+  },
+  "team__caption": {
+    "message": "Each update records the team shared pool in dollars, against the team hard limit (dashed). The axis is the whole billing cycle. A missing reading is not treated as zero.",
+    "description": "team__caption"
+  },
+  "team__series": {
+    "message": "Team used",
+    "description": "team__series"
+  },
+  "team__limit": {
+    "message": "Team hard limit",
+    "description": "team__limit"
+  },
+  "team__since": {
+    "message": "Readings since install ($p1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "team__since"
+  },
+  "team__none": {
+    "message": "No team-pool readings this cycle",
+    "description": "team__none"
+  },
+  "team__chartLabel": {
+    "message": "Line chart of the team pool amount used",
+    "description": "team__chartLabel"
+  },
+  "extra__title": {
+    "message": "Extra usage trend",
+    "description": "extra__title"
+  },
+  "extra__caption": {
+    "message": "Usage-billed (extra) event spend, added up by day from the start of the cycle. The axis is the whole billing cycle; days with no extra usage stay flat. The bars below are the extra amount each day.",
+    "description": "extra__caption"
+  },
+  "extra__series": {
+    "message": "Extra usage, cumulative",
+    "description": "extra__series"
+  },
+  "extra__daily": {
+    "message": "Extra per day",
+    "description": "extra__daily"
+  },
+  "extra__none": {
+    "message": "No extra usage this cycle",
+    "description": "extra__none"
+  },
+  "extra__chartLabel": {
+    "message": "Cumulative extra usage line chart",
+    "description": "extra__chartLabel"
+  },
+  "extra__dailyLabel": {
+    "message": "Daily extra usage bars",
+    "description": "extra__dailyLabel"
+  },
+  "breakdown__title": {
+    "message": "Daily table",
+    "description": "breakdown__title"
+  },
+  "breakdown__date": {
+    "message": "Date",
+    "description": "breakdown__date"
+  },
+  "breakdown__requests": {
+    "message": "Requests",
+    "description": "breakdown__requests"
+  },
+  "breakdown__tokensIn": {
+    "message": "Input tokens",
+    "description": "breakdown__tokensIn"
+  },
+  "breakdown__tokensOut": {
+    "message": "Output tokens",
+    "description": "breakdown__tokensOut"
+  },
+  "breakdown__cache": {
+    "message": "Cache tokens",
+    "description": "breakdown__cache"
+  },
+  "breakdown__amount": {
+    "message": "Amount",
+    "description": "breakdown__amount"
+  },
+  "breakdown__covered": {
+    "message": "Counted as included",
+    "description": "breakdown__covered"
+  },
+  "breakdown__extra": {
+    "message": "Extra",
+    "description": "breakdown__extra"
+  },
+  "breakdown__cumulative": {
+    "message": "Cumulative",
+    "description": "breakdown__cumulative"
+  },
+  "breakdown__csv": {
+    "message": "Export CSV",
+    "description": "breakdown__csv"
+  },
+  "breakdown__csvName": {
+    "message": "cursor-usage-daily-$p1$.csv",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "breakdown__csvName"
+  },
+  "breakdown__empty": {
+    "message": "No events this cycle",
+    "description": "breakdown__empty"
+  },
+  "breakdown__total": {
+    "message": "Total",
+    "description": "breakdown__total"
+  },
+  "events__title": {
+    "message": "Events",
+    "description": "events__title"
+  },
+  "events__time": {
+    "message": "Time",
+    "description": "events__time"
+  },
+  "events__model": {
+    "message": "Model",
+    "description": "events__model"
+  },
+  "events__kind": {
+    "message": "Kind",
+    "description": "events__kind"
+  },
+  "events__amount": {
+    "message": "Amount",
+    "description": "events__amount"
+  },
+  "events__tokens": {
+    "message": "Tokens (in / out)",
+    "description": "events__tokens"
+  },
+  "events__cache": {
+    "message": "Cache (read / write)",
+    "description": "events__cache"
+  },
+  "events__flags": {
+    "message": "Flags",
+    "description": "events__flags"
+  },
+  "events__filterModel": {
+    "message": "Model",
+    "description": "events__filterModel"
+  },
+  "events__filterKind": {
+    "message": "Kind",
+    "description": "events__filterKind"
+  },
+  "events__filterAll": {
+    "message": "All",
+    "description": "events__filterAll"
+  },
+  "events__filterText": {
+    "message": "Minimum amount (dollars)",
+    "description": "events__filterText"
+  },
+  "events__shown": {
+    "message": "Showing $p1$ / $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "events__shown"
+  },
+  "events__more": {
+    "message": "Show more",
+    "description": "events__more"
+  },
+  "events__covered": {
+    "message": "Counted as included",
+    "description": "events__covered"
+  },
+  "events__usageBased": {
+    "message": "Extra (by usage)",
+    "description": "events__usageBased"
+  },
+  "events__otherKind": {
+    "message": "Other: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "events__otherKind"
+  },
+  "events__chargeable": {
+    "message": "Chargeable",
+    "description": "events__chargeable"
+  },
+  "events__headless": {
+    "message": "Headless",
+    "description": "events__headless"
+  },
+  "events__cloudAgent": {
+    "message": "Cloud agent",
+    "description": "events__cloudAgent"
+  },
+  "events__serviceAccount": {
+    "message": "Service account",
+    "description": "events__serviceAccount"
+  },
+  "events__empty": {
+    "message": "No events match",
+    "description": "events__empty"
+  },
+  "events__csv": {
+    "message": "Export CSV",
+    "description": "events__csv"
+  },
+  "events__csvName": {
+    "message": "cursor-usage-events-$p1$.csv",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "events__csvName"
+  },
+  "cycles__title": {
+    "message": "Past cycles",
+    "description": "cycles__title"
+  },
+  "cycles__range": {
+    "message": "Cycle",
+    "description": "cycles__range"
+  },
+  "cycles__pct": {
+    "message": "Last percent",
+    "description": "cycles__pct"
+  },
+  "cycles__covered": {
+    "message": "Counted as included",
+    "description": "cycles__covered"
+  },
+  "cycles__extra": {
+    "message": "Extra usage",
+    "description": "cycles__extra"
+  },
+  "cycles__events": {
+    "message": "Events",
+    "description": "cycles__events"
+  },
+  "cycles__eventAmount": {
+    "message": "Event total",
+    "description": "cycles__eventAmount"
+  },
+  "cycles__snapshots": {
+    "message": "Updates",
+    "description": "cycles__snapshots"
+  },
+  "cycles__firstSeen": {
+    "message": "First recorded",
+    "description": "cycles__firstSeen"
+  },
+  "cycles__lastSeen": {
+    "message": "Last recorded",
+    "description": "cycles__lastSeen"
+  },
+  "cycles__note": {
+    "message": "Only cycles recorded after this extension was installed.",
+    "description": "cycles__note"
+  },
+  "cycles__view": {
+    "message": "View",
+    "description": "cycles__view"
+  },
+  "cycles__viewing": {
+    "message": "Viewing",
+    "description": "cycles__viewing"
+  },
+  "plan__title": {
+    "message": "Plan and limits",
+    "description": "plan__title"
+  },
+  "plan__plan": {
+    "message": "Plan",
+    "description": "plan__plan"
+  },
+  "plan__price": {
+    "message": "Price",
+    "description": "plan__price"
+  },
+  "plan__period": {
+    "message": "Included-usage period",
+    "description": "plan__period"
+  },
+  "plan__membership": {
+    "message": "Membership",
+    "description": "plan__membership"
+  },
+  "plan__subscription": {
+    "message": "Subscription status",
+    "description": "plan__subscription"
+  },
+  "plan__pricing": {
+    "message": "Pricing mode",
+    "description": "plan__pricing"
+  },
+  "plan__seats": {
+    "message": "Seats",
+    "description": "plan__seats"
+  },
+  "plan__quota": {
+    "message": "Requests per seat",
+    "description": "plan__quota"
+  },
+  "plan__yearly": {
+    "message": "Yearly",
+    "description": "plan__yearly"
+  },
+  "plan__yes": {
+    "message": "Yes",
+    "description": "plan__yes"
+  },
+  "plan__no": {
+    "message": "No",
+    "description": "plan__no"
+  },
+  "plan__paymentFailed": {
+    "message": "Last payment failed",
+    "description": "plan__paymentFailed"
+  },
+  "plan__pendingCancel": {
+    "message": "Pending cancellation",
+    "description": "plan__pendingCancel"
+  },
+  "plan__balance": {
+    "message": "Account balance",
+    "description": "plan__balance"
+  },
+  "plan__hardLimit": {
+    "message": "Monthly spend cap (hard limit)",
+    "description": "plan__hardLimit"
+  },
+  "plan__ondemandLimit": {
+    "message": "Personal on-demand cap",
+    "description": "plan__ondemandLimit"
+  },
+  "plan__unlimited": {
+    "message": "No cap",
+    "description": "plan__unlimited"
+  },
+  "plan__teamOndemand": {
+    "message": "Team on-demand usage",
+    "description": "plan__teamOndemand"
+  },
+  "plan__pooled": {
+    "message": "Team shared pool",
+    "description": "plan__pooled"
+  },
+  "plan__pooledUsed": {
+    "message": "Used",
+    "description": "plan__pooledUsed"
+  },
+  "plan__pooledLimit": {
+    "message": "Limit",
+    "description": "plan__pooledLimit"
+  },
+  "plan__pooledRemaining": {
+    "message": "Left",
+    "description": "plan__pooledRemaining"
+  },
+  "plan__history": {
+    "message": "Plan and limit changes",
+    "description": "plan__history"
+  },
+  "plan__changedAt": {
+    "message": "Time",
+    "description": "plan__changedAt"
+  },
+  "plan__none": {
+    "message": "—",
+    "description": "plan__none"
+  },
+  "plan__autoModels": {
+    "message": "Models Auto uses",
+    "description": "plan__autoModels"
+  },
+  "plan__apiMessage": {
+    "message": "API message",
+    "description": "plan__apiMessage"
+  },
+  "plan__bonusNote": {
+    "message": "Bonus usage note",
+    "description": "plan__bonusNote"
+  },
+  "more__title": {
+    "message": "Other data",
+    "description": "more__title"
+  },
+  "more__legacy": {
+    "message": "Legacy request counts (/api/usage)",
+    "description": "more__legacy"
+  },
+  "more__legacyNote": {
+    "message": "The old “fast requests” count. Current plans are usually 0.",
+    "description": "more__legacyNote"
+  },
+  "more__teamSpend": {
+    "message": "This account’s row in team usage",
+    "description": "more__teamSpend"
+  },
+  "more__analytics": {
+    "message": "Daily activity (from the API)",
+    "description": "more__analytics"
+  },
+  "more__day": {
+    "message": "Date",
+    "description": "more__day"
+  },
+  "more__agentRequests": {
+    "message": "Agent requests",
+    "description": "more__agentRequests"
+  },
+  "more__included": {
+    "message": "Included requests",
+    "description": "more__included"
+  },
+  "more__usageBased": {
+    "message": "On-demand requests",
+    "description": "more__usageBased"
+  },
+  "more__linesAdded": {
+    "message": "Lines added",
+    "description": "more__linesAdded"
+  },
+  "more__linesDeleted": {
+    "message": "Lines deleted",
+    "description": "more__linesDeleted"
+  },
+  "more__accepted": {
+    "message": "Lines accepted",
+    "description": "more__accepted"
+  },
+  "more__accepts": {
+    "message": "Accepts",
+    "description": "more__accepts"
+  },
+  "more__applies": {
+    "message": "Applies",
+    "description": "more__applies"
+  },
+  "more__models": {
+    "message": "Model requests that day",
+    "description": "more__models"
+  },
+  "more__none": {
+    "message": "No data yet",
+    "description": "more__none"
+  },
+  "more__flags": {
+    "message": "Pricing flags",
+    "description": "more__flags"
+  },
+  "more__startOfMonth": {
+    "message": "Start of month",
+    "description": "more__startOfMonth"
+  },
+  "more__requests": {
+    "message": "Requests",
+    "description": "more__requests"
+  },
+  "more__requestsTotal": {
+    "message": "Total requests",
+    "description": "more__requestsTotal"
+  },
+  "more__tokensUsed": {
+    "message": "Tokens",
+    "description": "more__tokensUsed"
+  },
+  "more__maxRequests": {
+    "message": "Request cap",
+    "description": "more__maxRequests"
+  },
+  "more__maxTokens": {
+    "message": "Token cap",
+    "description": "more__maxTokens"
+  },
+  "more__members": {
+    "message": "Team members",
+    "description": "more__members"
+  },
+  "more__maxUser": {
+    "message": "Highest spend by one member",
+    "description": "more__maxUser"
+  },
+  "more__limitedUsers": {
+    "message": "Limited members",
+    "description": "more__limitedUsers"
+  },
+  "more__ownSpend": {
+    "message": "My spend",
+    "description": "more__ownSpend"
+  },
+  "more__ownIncluded": {
+    "message": "My included spend",
+    "description": "more__ownIncluded"
+  },
+  "more__ownPct": {
+    "message": "My included-usage percent",
+    "description": "more__ownPct"
+  },
+  "diag__title": {
+    "message": "Diagnostics",
+    "description": "diag__title"
+  },
+  "diag__intro": {
+    "message": "The last attempt for each API item. Raw responses stay inside this extension and are not sent anywhere. Email, names and ids are removed.",
+    "description": "diag__intro"
+  },
+  "diag__endpoint": {
+    "message": "Item",
+    "description": "diag__endpoint"
+  },
+  "diag__time": {
+    "message": "Time",
+    "description": "diag__time"
+  },
+  "diag__status": {
+    "message": "HTTP",
+    "description": "diag__status"
+  },
+  "diag__duration": {
+    "message": "Duration",
+    "description": "diag__duration"
+  },
+  "diag__error": {
+    "message": "Error class",
+    "description": "diag__error"
+  },
+  "diag__rows": {
+    "message": "Rows written",
+    "description": "diag__rows"
+  },
+  "diag__ok": {
+    "message": "OK",
+    "description": "diag__ok"
+  },
+  "diag__never": {
+    "message": "Not tried yet",
+    "description": "diag__never"
+  },
+  "diag__showRaw": {
+    "message": "Show raw response",
+    "description": "diag__showRaw"
+  },
+  "diag__hideRaw": {
+    "message": "Hide",
+    "description": "diag__hideRaw"
+  },
+  "diag__noRaw": {
+    "message": "No successful raw response yet",
+    "description": "diag__noRaw"
+  },
+  "diag__rawTitle": {
+    "message": "Last successful response for $p1$ ($p2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "diag__rawTitle"
+  },
+  "diag__fetchNow": {
+    "message": "Update now",
+    "description": "diag__fetchNow"
+  },
+  "diag__ms": {
+    "message": "$p1$ ms",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "diag__ms"
+  },
+  "diag__runStatus": {
+    "message": "Current state",
+    "description": "diag__runStatus"
+  },
+  "diag__dnrOn": {
+    "message": "Origin / Referer rule: on",
+    "description": "diag__dnrOn"
+  },
+  "diag__dnrOff": {
+    "message": "Origin / Referer rule: off",
+    "description": "diag__dnrOff"
+  },
+  "diag__extraCheck": {
+    "message": "Extra usage check: the API shows $p1$, events add up to $p2$, difference $p3$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    },
+    "description": "diag__extraCheck"
+  },
+  "diag__attemptNote": {
+    "message": "“Skipped” means that item was not requested because something it needs was missing (for example a user id).",
+    "description": "diag__attemptNote"
+  },
+  "diag__endpoints__teams": {
+    "message": "Team list (sign-in check)",
+    "description": "diag__endpoints__teams"
+  },
+  "diag__endpoints__pricing": {
+    "message": "Pricing flags and user id",
+    "description": "diag__endpoints__pricing"
+  },
+  "diag__endpoints__summary": {
+    "message": "Usage summary",
+    "description": "diag__endpoints__summary"
+  },
+  "diag__endpoints__period": {
+    "message": "Usage this period",
+    "description": "diag__endpoints__period"
+  },
+  "diag__endpoints__cycle": {
+    "message": "Current billing cycle",
+    "description": "diag__endpoints__cycle"
+  },
+  "diag__endpoints__monthlyCycle": {
+    "message": "Monthly billing cycle",
+    "description": "diag__endpoints__monthlyCycle"
+  },
+  "diag__endpoints__hardLimit": {
+    "message": "Monthly spend cap",
+    "description": "diag__endpoints__hardLimit"
+  },
+  "diag__endpoints__planInfo": {
+    "message": "Plan info",
+    "description": "diag__endpoints__planInfo"
+  },
+  "diag__endpoints__stripe": {
+    "message": "Subscription",
+    "description": "diag__endpoints__stripe"
+  },
+  "diag__endpoints__teamSpend": {
+    "message": "Team spend",
+    "description": "diag__endpoints__teamSpend"
+  },
+  "diag__endpoints__legacyUsage": {
+    "message": "Legacy request counts",
+    "description": "diag__endpoints__legacyUsage"
+  },
+  "diag__endpoints__aggregates": {
+    "message": "Model totals",
+    "description": "diag__endpoints__aggregates"
+  },
+  "diag__endpoints__events": {
+    "message": "Usage events",
+    "description": "diag__endpoints__events"
+  },
+  "diag__endpoints__userAnalytics": {
+    "message": "Daily activity",
+    "description": "diag__endpoints__userAnalytics"
+  },
+  "diag__errorClass__unauthorized": {
+    "message": "Not signed in / not allowed",
+    "description": "diag__errorClass__unauthorized"
+  },
+  "diag__errorClass__rate_limited": {
+    "message": "Too many requests",
+    "description": "diag__errorClass__rate_limited"
+  },
+  "diag__errorClass__server": {
+    "message": "Server error",
+    "description": "diag__errorClass__server"
+  },
+  "diag__errorClass__client": {
+    "message": "Request rejected",
+    "description": "diag__errorClass__client"
+  },
+  "diag__errorClass__network": {
+    "message": "Network error",
+    "description": "diag__errorClass__network"
+  },
+  "diag__errorClass__timeout": {
+    "message": "Timed out",
+    "description": "diag__errorClass__timeout"
+  },
+  "diag__errorClass__parse": {
+    "message": "Unexpected data",
+    "description": "diag__errorClass__parse"
+  },
+  "diag__errorClass__skipped": {
+    "message": "Skipped",
+    "description": "diag__errorClass__skipped"
+  },
+  "diag__errorClass__internal": {
+    "message": "Internal error",
+    "description": "diag__errorClass__internal"
+  },
+  "db__title": {
+    "message": "Database",
+    "description": "db__title"
+  },
+  "db__size": {
+    "message": "File size",
+    "description": "db__size"
+  },
+  "db__rows": {
+    "message": "Rows",
+    "description": "db__rows"
+  },
+  "db__export": {
+    "message": "Export .sqlite file",
+    "description": "db__export"
+  },
+  "db__exportName": {
+    "message": "cursor-usage-$p1$.sqlite",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "db__exportName"
+  },
+  "db__sizeWarn": {
+    "message": "The database is $p1$. Export a backup.",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "db__sizeWarn"
+  },
+  "db__exportFailed": {
+    "message": "Export failed",
+    "description": "db__exportFailed"
+  },
+  "db__tables__snapshots": {
+    "message": "Snapshots",
+    "description": "db__tables__snapshots"
+  },
+  "db__tables__events": {
+    "message": "Usage events",
+    "description": "db__tables__events"
+  },
+  "db__tables__fetch_log": {
+    "message": "Request log",
+    "description": "db__tables__fetch_log"
+  },
+  "db__tables__cycles": {
+    "message": "Billing cycles",
+    "description": "db__tables__cycles"
+  },
+  "db__tables__model_aggregates": {
+    "message": "Model totals",
+    "description": "db__tables__model_aggregates"
+  },
+  "db__tables__plan_history": {
+    "message": "Plan history",
+    "description": "db__tables__plan_history"
+  },
+  "db__tables__limits_history": {
+    "message": "Limit history",
+    "description": "db__tables__limits_history"
+  },
+  "db__tables__daily_analytics": {
+    "message": "Daily activity",
+    "description": "db__tables__daily_analytics"
+  },
+  "db__tables__extras": {
+    "message": "Other data",
+    "description": "db__tables__extras"
+  },
+  "db__storageNote": {
+    "message": "Data stays in this extension’s private storage (OPFS) and does not leave this computer.",
+    "description": "db__storageNote"
+  },
+  "units__dollar": {
+    "message": "US dollars",
+    "description": "units__dollar"
+  },
+  "units__tokens": {
+    "message": "Tokens",
+    "description": "units__tokens"
+  },
+  "appDescription": {
+    "message": "Reads cursor.com usage every 5 minutes, stores it in a local SQLite database, and charts it.",
+    "description": "appDescription"
+  },
+  "actionTitle": {
+    "message": "Cursor usage",
+    "description": "actionTitle"
+  },
+  "lang__label": {
+    "message": "Language",
+    "description": "lang__label"
+  },
+  "lang__en": {
+    "description": "lang__en",
+    "message": "English"
+  },
+  "lang__zh_HK": {
+    "description": "lang__zh_HK",
+    "message": "繁體中文（香港）"
+  },
+  "pools__joiner": {
+    "message": " · ",
+    "description": "pools__joiner"
+  },
+  "nav__aria": {
+    "message": "Sections",
+    "description": "nav__aria"
+  },
+  "punct__list": {
+    "message": ", ",
+    "description": "punct__list"
+  },
+  "punct__pair": {
+    "message": "$p1$: $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "punct__pair"
+  },
+  "punct__paren": {
+    "message": " ($p1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "punct__paren"
+  },
+  "lang__zh_CN": {
+    "description": "lang__zh_CN",
+    "message": "简体中文"
+  },
+  "lang__zh_TW": {
+    "description": "lang__zh_TW",
+    "message": "繁體中文"
+  },
+  "lang__ja": {
+    "description": "lang__ja",
+    "message": "日本語"
+  },
+  "lang__ko": {
+    "description": "lang__ko",
+    "message": "한국어"
+  }
+}

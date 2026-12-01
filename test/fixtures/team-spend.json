@@ -1,0 +1,39 @@
+{
+  "hasAnyFreeUsage": false,
+  "hasAnySpendLimitOverrides": false,
+  "limitedUserCount": 0,
+  "maxUserSpendCents": 1898,
+  "mergedSeatRail": false,
+  "nextCycleStart": "1793404800000",
+  "selfServeTieredPricingEnabled": true,
+  "subscriptionCycleStart": "1790812800000",
+  "subscriptionLimitedUsers": 0,
+  "teamMemberSpend": [
+    {
+      "apiPercentUsed": 214,
+      "autoPercentUsed": 37.59,
+      "billingTier": "tier-a",
+      "includedSpendCents": 1898,
+      "name": "Member 1",
+      "role": "member",
+      "spendCents": 1898,
+      "totalPercentUsed": 37.97,
+      "userId": 2000001
+    },
+    {
+      "billingTier": "tier-a",
+      "name": "Member 2",
+      "role": "member",
+      "userId": 2000002
+    }
+  ],
+  "totalByRole": [
+    {
+      "count": 2,
+      "role": "member"
+    }
+  ],
+  "totalMembers": 2,
+  "totalPages": 1,
+  "unifiedIncludedUsage": true
+}

@@ -1,0 +1,16 @@
+{
+  "error": {
+    "details": [
+      {
+        "debug": {
+          "details": {
+            "title": "Not signed in"
+          },
+          "error": "ERROR_NOT_LOGGED_IN",
+          "isExpected": true
+        }
+      }
+    ],
+    "message": "Unauthorized"
+  }
+}

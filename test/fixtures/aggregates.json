@@ -1,0 +1,109 @@
+{
+  "aggregations": [
+    {
+      "cacheReadTokens": "4004963",
+      "inputTokens": "483",
+      "modelIntent": "claude-opus-5-5-medium",
+      "outputTokens": "24124",
+      "tier": 1,
+      "totalCents": 530.19,
+      "cacheWriteTokens": "1308306"
+    },
+    {
+      "cacheReadTokens": "8281875",
+      "inputTokens": "1107",
+      "modelIntent": "claude-sonnet-5-5-high",
+      "outputTokens": "60944",
+      "tier": 1,
+      "totalCents": 366.79,
+      "cacheWriteTokens": "1127164"
+    },
+    {
+      "cacheReadTokens": "4220671",
+      "inputTokens": "547",
+      "modelIntent": "claude-sonnet-5-5-xhigh",
+      "outputTokens": "25957",
+      "tier": 1,
+      "totalCents": 427.22,
+      "cacheWriteTokens": "1196002"
+    },
+    {
+      "cacheReadTokens": "2587703",
+      "inputTokens": "257",
+      "modelIntent": "claude-haiku-5-5-thinking-xhigh",
+      "outputTokens": "13891",
+      "tier": 1,
+      "totalCents": 56.93,
+      "cacheWriteTokens": "551812"
+    },
+    {
+      "cacheReadTokens": "3317833",
+      "inputTokens": "492",
+      "modelIntent": "claude-haiku-5-5-thinking-high",
+      "outputTokens": "23405",
+      "tier": 1,
+      "totalCents": 34.98,
+      "cacheWriteTokens": "577551"
+    },
+    {
+      "cacheReadTokens": "3057568",
+      "inputTokens": "295",
+      "modelIntent": "claude-haiku-5-5-thinking-max",
+      "outputTokens": "22580",
+      "tier": 1,
+      "totalCents": 54.49,
+      "cacheWriteTokens": "584827"
+    },
+    {
+      "cacheReadTokens": "2217731",
+      "inputTokens": "266",
+      "modelIntent": "grok-4.7-xhigh",
+      "outputTokens": "12718",
+      "tier": 1,
+      "totalCents": 109.04,
+      "cacheWriteTokens": "992687"
+    },
+    {
+      "cacheReadTokens": "1286833",
+      "inputTokens": "201",
+      "modelIntent": "grok-4.7-high",
+      "outputTokens": "10973",
+      "tier": 1,
+      "totalCents": 41.46,
+      "cacheWriteTokens": "530090"
+    },
+    {
+      "cacheReadTokens": "1710263",
+      "inputTokens": "105",
+      "modelIntent": "grok-4.7",
+      "outputTokens": "12772",
+      "tier": 1,
+      "totalCents": 21.19,
+      "cacheWriteTokens": "128907"
+    },
+    {
+      "cacheReadTokens": "2350432",
+      "inputTokens": "394",
+      "modelIntent": "gpt-5.6-luna-xhigh",
+      "outputTokens": "14560",
+      "tier": 1,
+      "totalCents": 176.49,
+      "cacheWriteTokens": "301245"
+    },
+    {
+      "cacheReadTokens": "209687",
+      "inputTokens": "73",
+      "modelIntent": "grok-4.7-low",
+      "outputTokens": "3907",
+      "tier": 1,
+      "totalCents": 5.11,
+      "cacheWriteTokens": "132428"
+    }
+  ],
+  "startDate": "1790812800000",
+  "totalCacheReadTokens": "33245559",
+  "totalCacheWriteTokens": "7431019",
+  "totalCostCents": 1823.89,
+  "totalInputTokens": "4220",
+  "totalOutputTokens": "225831"
+}

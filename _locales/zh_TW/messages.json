@@ -1,0 +1,2056 @@
+{
+  "lang__auto": {
+    "description": "lang__auto",
+    "message": "自動（瀏覽器語言）"
+  },
+  "appName": {
+    "message": "Cursor 用量追蹤",
+    "description": "appName"
+  },
+  "noData": {
+    "message": "第一次更新完成後會有資料",
+    "description": "noData"
+  },
+  "noDataHint": {
+    "message": "擴充功能每 5 分鐘自動更新一次；你亦可以按「立即更新」。",
+    "description": "noDataHint"
+  },
+  "status__signedOut": {
+    "description": "status__signedOut",
+    "message": "Cursor 未登入：請在這個 Chrome 設定檔登入 cursor.com"
+  },
+  "status__signedOutHint": {
+    "description": "status__signedOutHint",
+    "message": "登入後會在下一次更新（最多 5 分鐘內）自動恢復，也可以按「立即更新」。"
+  },
+  "status__error": {
+    "message": "更新失敗",
+    "description": "status__error"
+  },
+  "status__errorHint": {
+    "description": "status__errorHint",
+    "message": "會在下一次排程時再試，不會連續重試。詳情請見儀表板的「診斷」。"
+  },
+  "status__stale": {
+    "message": "資料未有更新",
+    "description": "status__stale"
+  },
+  "status__ok": {
+    "message": "運作正常",
+    "description": "status__ok"
+  },
+  "status__partial": {
+    "message": "有 $p1$ 個項目更新失敗",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "status__partial"
+  },
+  "status__running": {
+    "message": "更新中…",
+    "description": "status__running"
+  },
+  "status__lastError": {
+    "message": "$p1$：$p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "status__lastError"
+  },
+  "popup__today": {
+    "message": "今日用量",
+    "description": "popup__today"
+  },
+  "popup__requests": {
+    "message": "$p1$ 次請求",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "popup__requests"
+  },
+  "popup__cycleLeft": {
+    "message": "本週期尚餘",
+    "description": "popup__cycleLeft"
+  },
+  "popup__daysUnit": {
+    "message": "$p1$ 日",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "popup__daysUnit"
+  },
+  "popup__cycleEnded": {
+    "message": "本週期已結束",
+    "description": "popup__cycleEnded"
+  },
+  "popup__projection": {
+    "message": "預計週期結束",
+    "description": "popup__projection"
+  },
+  "popup__projectionTooEarly": {
+    "message": "週期剛開始，暫時未能推算",
+    "description": "popup__projectionTooEarly"
+  },
+  "popup__projectionNone": {
+    "message": "—",
+    "description": "popup__projectionNone"
+  },
+  "popup__lastUpdate": {
+    "message": "最後更新",
+    "description": "popup__lastUpdate"
+  },
+  "popup__autoPaused": {
+    "message": "自動更新已暫停",
+    "description": "popup__autoPaused"
+  },
+  "popup__nextUpdate": {
+    "message": "下次更新",
+    "description": "popup__nextUpdate"
+  },
+  "popup__nextIn": {
+    "message": "$p1$後",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "popup__nextIn"
+  },
+  "popup__nextSoon": {
+    "message": "稍後",
+    "description": "popup__nextSoon"
+  },
+  "popup__fetchNow": {
+    "message": "立即更新",
+    "description": "popup__fetchNow"
+  },
+  "popup__fetching": {
+    "message": "更新中…",
+    "description": "popup__fetching"
+  },
+  "popup__openDashboard": {
+    "message": "開啟儀表板",
+    "description": "popup__openDashboard"
+  },
+  "pools__cursor__label": {
+    "message": "Cursor 模型",
+    "description": "pools__cursor__label"
+  },
+  "pools__cursor__short": {
+    "message": "Cursor",
+    "description": "pools__cursor__short"
+  },
+  "pools__cursor__members": {
+    "message": "Grok、Composer、Auto",
+    "description": "pools__cursor__members"
+  },
+  "pools__cursor__hint": {
+    "message": "Grok、Composer、Auto 用呢個額度",
+    "description": "pools__cursor__hint"
+  },
+  "pools__other__label": {
+    "message": "其他模型",
+    "description": "pools__other__label"
+  },
+  "pools__other__short": {
+    "message": "其他",
+    "description": "pools__other__short"
+  },
+  "pools__other__members": {
+    "message": "Claude、GPT、Gemini 等",
+    "description": "pools__other__members"
+  },
+  "pools__other__hint": {
+    "message": "Claude、GPT、Gemini 等第三方模型用呢個額度",
+    "description": "pools__other__hint"
+  },
+  "pools__of": {
+    "message": "約 $p1$ ／ $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "pools__of"
+  },
+  "pools__sizeUnknown": {
+    "description": "pools__sizeUnknown",
+    "message": "金額暫時無法推算"
+  },
+  "pools__open": {
+    "message": "未用滿",
+    "description": "pools__open"
+  },
+  "pools__full": {
+    "message": "已用滿",
+    "description": "pools__full"
+  },
+  "pools__unknown": {
+    "message": "暫無數字",
+    "description": "pools__unknown"
+  },
+  "pools__fullSince": {
+    "message": "自 $p1$ 起",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__fullSince"
+  },
+  "pools__fullAtLeast": {
+    "message": "最少自 $p1$ 起",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__fullAtLeast"
+  },
+  "pools__extraAfterFull": {
+    "message": "用滿後額外 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__extraAfterFull"
+  },
+  "pools__extraEarlier": {
+    "message": "本週期早前用滿過，額外 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__extraEarlier"
+  },
+  "pools__barLabel": {
+    "message": "$p1$已用百分比",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__barLabel"
+  },
+  "pools__extraTitle": {
+    "message": "額外用量",
+    "description": "pools__extraTitle"
+  },
+  "pools__extraHint": {
+    "message": "額度用滿後先開始計，按量收費",
+    "description": "pools__extraHint"
+  },
+  "pools__extraNone": {
+    "message": "本週期暫未有額外用量",
+    "description": "pools__extraNone"
+  },
+  "pools__extraPool": {
+    "message": "$p1$ $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "pools__extraPool"
+  },
+  "pools__latest": {
+    "message": "最近使用",
+    "description": "pools__latest"
+  },
+  "pools__latestExtra": {
+    "message": "額外",
+    "description": "pools__latestExtra"
+  },
+  "pools__latestNone": {
+    "message": "暫無使用紀錄",
+    "description": "pools__latestNone"
+  },
+  "pools__latestLine": {
+    "message": "$p1$・$p2$・$p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    },
+    "description": "pools__latestLine"
+  },
+  "pools__blended": {
+    "message": "包含用量（兩個額度合計）",
+    "description": "pools__blended"
+  },
+  "pools__blendedHint": {
+    "description": "pools__blendedHint",
+    "message": "兩個額度合起來計算，不是單一額度"
+  },
+  "pools__blendedOf": {
+    "message": "$p1$ ／ 約 $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "pools__blendedOf"
+  },
+  "pools__blendedUsed": {
+    "message": "$p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__blendedUsed"
+  },
+  "pools__bonus": {
+    "message": "其中贈送用量",
+    "description": "pools__bonus"
+  },
+  "pools__plan": {
+    "message": "方案：$p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__plan"
+  },
+  "pools__planSize": {
+    "message": "兩個額度合共約 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__planSize"
+  },
+  "pools__changed": {
+    "message": "額度已於 $p1$ 調整：兩個額度合共約 $p2$ → $p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    },
+    "description": "pools__changed"
+  },
+  "pools__projection": {
+    "message": "預計週期結束",
+    "description": "pools__projection"
+  },
+  "pools__projectEnd": {
+    "message": "約 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__projectEnd"
+  },
+  "pools__projectFull": {
+    "message": "約 $p1$ 用滿",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__projectFull"
+  },
+  "pools__projectOk": {
+    "description": "pools__projectOk",
+    "message": "週期內不會用滿"
+  },
+  "pools__projectFullNow": {
+    "message": "已用滿",
+    "description": "pools__projectFullNow"
+  },
+  "pools__clampNote": {
+    "description": "pools__clampNote",
+    "message": "百分比最多顯示 100%；用滿後的用量改計入額外用量，不會再讓百分比上升。"
+  },
+  "pools__estimateNote": {
+    "message": "額度金額由每次更新的百分比推算，所以標示「約」。",
+    "description": "pools__estimateNote"
+  },
+  "pools__apiMessages": {
+    "message": "Cursor 原文訊息（英文，僅供參考）",
+    "description": "pools__apiMessages"
+  },
+  "pools__sizeRow": {
+    "message": "兩個額度大小（推算）",
+    "description": "pools__sizeRow"
+  },
+  "pools__cursorSize": {
+    "message": "Cursor 模型額度",
+    "description": "pools__cursorSize"
+  },
+  "pools__otherSize": {
+    "message": "其他模型額度",
+    "description": "pools__otherSize"
+  },
+  "pools__sizeTotal": {
+    "message": "兩個額度合共",
+    "description": "pools__sizeTotal"
+  },
+  "pools__sizeHistory": {
+    "message": "額度大小變更記錄（推算）",
+    "description": "pools__sizeHistory"
+  },
+  "pools__approx": {
+    "message": "約 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "pools__approx"
+  },
+  "pools__approxChange": {
+    "message": "約 $p1$ → $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "pools__approxChange"
+  },
+  "pools__sizeAt": {
+    "message": "Cursor $p1$、其他 $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "pools__sizeAt"
+  },
+  "auto__pause": {
+    "message": "暫停自動更新",
+    "description": "auto__pause"
+  },
+  "auto__resume": {
+    "message": "恢復自動更新",
+    "description": "auto__resume"
+  },
+  "auto__paused": {
+    "message": "自動更新已暫停",
+    "description": "auto__paused"
+  },
+  "auto__running": {
+    "message": "自動更新運作中",
+    "description": "auto__running"
+  },
+  "auto__pausedShort": {
+    "message": "只會手動更新",
+    "description": "auto__pausedShort"
+  },
+  "auto__diag": {
+    "message": "自動更新",
+    "description": "auto__diag"
+  },
+  "auto__diagPaused": {
+    "message": "已暫停",
+    "description": "auto__diagPaused"
+  },
+  "auto__diagRunning": {
+    "message": "運作中",
+    "description": "auto__diagRunning"
+  },
+  "auto__failed": {
+    "message": "未能切換自動更新",
+    "description": "auto__failed"
+  },
+  "time__justNow": {
+    "message": "剛剛",
+    "description": "time__justNow"
+  },
+  "time__secondsAgo": {
+    "message": "$p1$ 秒前",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "time__secondsAgo"
+  },
+  "time__minutesAgo": {
+    "message": "$p1$ 分鐘前",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "time__minutesAgo"
+  },
+  "time__hoursAgo": {
+    "message": "$p1$ 小時前",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "time__hoursAgo"
+  },
+  "time__daysAgo": {
+    "message": "$p1$ 日前",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "time__daysAgo"
+  },
+  "time__minSec": {
+    "message": "$p1$ 分 $p2$ 秒",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "time__minSec"
+  },
+  "time__sec": {
+    "message": "$p1$ 秒",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "time__sec"
+  },
+  "time__never": {
+    "message": "尚未更新",
+    "description": "time__never"
+  },
+  "nav__overview": {
+    "message": "概覽",
+    "description": "nav__overview"
+  },
+  "nav__team": {
+    "message": "團隊額度",
+    "description": "nav__team"
+  },
+  "nav__daily": {
+    "message": "每日用量",
+    "description": "nav__daily"
+  },
+  "nav__ptrend": {
+    "message": "額度走勢",
+    "description": "nav__ptrend"
+  },
+  "nav__trend": {
+    "message": "累計走勢",
+    "description": "nav__trend"
+  },
+  "nav__models": {
+    "message": "模型",
+    "description": "nav__models"
+  },
+  "nav__extra": {
+    "message": "額外用量",
+    "description": "nav__extra"
+  },
+  "nav__breakdown": {
+    "message": "每日明細",
+    "description": "nav__breakdown"
+  },
+  "nav__events": {
+    "message": "事件",
+    "description": "nav__events"
+  },
+  "nav__cycles": {
+    "message": "歷史週期",
+    "description": "nav__cycles"
+  },
+  "nav__plan": {
+    "message": "方案與上限",
+    "description": "nav__plan"
+  },
+  "nav__more": {
+    "message": "其他資料",
+    "description": "nav__more"
+  },
+  "nav__diagnostics": {
+    "message": "診斷",
+    "description": "nav__diagnostics"
+  },
+  "nav__database": {
+    "message": "資料庫",
+    "description": "nav__database"
+  },
+  "dash__title": {
+    "message": "Cursor 用量儀表板",
+    "description": "dash__title"
+  },
+  "dash__cycle": {
+    "message": "計費週期",
+    "description": "dash__cycle"
+  },
+  "dash__cycleRange": {
+    "message": "$p1$ – $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "dash__cycleRange"
+  },
+  "dash__currentCycle": {
+    "message": "（目前）",
+    "description": "dash__currentCycle"
+  },
+  "dash__lastUpdate": {
+    "message": "最後更新",
+    "description": "dash__lastUpdate"
+  },
+  "dash__fetchNow": {
+    "message": "立即更新",
+    "description": "dash__fetchNow"
+  },
+  "dash__fetching": {
+    "message": "更新中…",
+    "description": "dash__fetching"
+  },
+  "dash__fetchDone": {
+    "message": "已更新",
+    "description": "dash__fetchDone"
+  },
+  "dash__fetchFailed": {
+    "message": "更新失敗",
+    "description": "dash__fetchFailed"
+  },
+  "dash__loading": {
+    "message": "載入中…",
+    "description": "dash__loading"
+  },
+  "dash__loadFailed": {
+    "message": "讀取資料庫失敗",
+    "description": "dash__loadFailed"
+  },
+  "dash__updated": {
+    "message": "資料已更新",
+    "description": "dash__updated"
+  },
+  "cards__included": {
+    "message": "包含用量",
+    "description": "cards__included"
+  },
+  "cards__covered": {
+    "message": "計入包含用量的花費",
+    "description": "cards__covered"
+  },
+  "cards__coveredSub": {
+    "message": "其中贈送 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "cards__coveredSub"
+  },
+  "cards__extra": {
+    "message": "額外用量",
+    "description": "cards__extra"
+  },
+  "cards__extraSub": {
+    "message": "按量計費（on-demand）",
+    "description": "cards__extraSub"
+  },
+  "cards__today": {
+    "message": "今日",
+    "description": "cards__today"
+  },
+  "cards__todaySub": {
+    "message": "$p1$ 次請求",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "cards__todaySub"
+  },
+  "cards__cycleSpend": {
+    "message": "本週期事件總額",
+    "description": "cards__cycleSpend"
+  },
+  "cards__cycleSpendSub": {
+    "message": "$p1$ 次請求",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "cards__cycleSpendSub"
+  },
+  "cards__daysLeft": {
+    "message": "週期尚餘",
+    "description": "cards__daysLeft"
+  },
+  "cards__daysUnit": {
+    "message": "$p1$ 日",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "cards__daysUnit"
+  },
+  "cards__daysLeftSub": {
+    "message": "週期結束 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "cards__daysLeftSub"
+  },
+  "cards__projection": {
+    "message": "預計週期結束",
+    "description": "cards__projection"
+  },
+  "cards__projectionSub": {
+    "message": "按目前速度，分開推算兩個額度",
+    "description": "cards__projectionSub"
+  },
+  "cards__projectionNA": {
+    "message": "—",
+    "description": "cards__projectionNA"
+  },
+  "cards__dailyAvg": {
+    "message": "每日平均",
+    "description": "cards__dailyAvg"
+  },
+  "cards__dailyAvgSub": {
+    "message": "本週期至今",
+    "description": "cards__dailyAvgSub"
+  },
+  "daily__title": {
+    "message": "每日用量",
+    "description": "daily__title"
+  },
+  "daily__caption": {
+    "message": "每日事件金額（美元）；有虛線時，為兩個額度合計（推算）的平均每日份額。",
+    "description": "daily__caption"
+  },
+  "daily__paceLine": {
+    "message": "每日平均份額（推算）",
+    "description": "daily__paceLine"
+  },
+  "daily__barLabel": {
+    "message": "$p1$：$p2$，$p3$ 次請求",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    },
+    "description": "daily__barLabel"
+  },
+  "daily__chartLabel": {
+    "message": "共 $p1$ 日的每日用量長條圖，總額 $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "daily__chartLabel"
+  },
+  "daily__extraPart": {
+    "message": "其中額外",
+    "description": "daily__extraPart"
+  },
+  "trend__title": {
+    "message": "累計走勢",
+    "description": "trend__title"
+  },
+  "trend__caption": {
+    "message": "由週期開始起累計的事件金額，對比兩個額度合計（推算，有虛線時），並按目前速度推算至週期結束。",
+    "description": "trend__caption"
+  },
+  "trend__cumulative": {
+    "message": "累計用量",
+    "description": "trend__cumulative"
+  },
+  "trend__limit": {
+    "message": "兩個額度合計（推算）",
+    "description": "trend__limit"
+  },
+  "trend__projected": {
+    "message": "推算",
+    "description": "trend__projected"
+  },
+  "trend__chartLabel": {
+    "message": "累計用量折線圖",
+    "description": "trend__chartLabel"
+  },
+  "ptrend__title": {
+    "message": "額度走勢（每 5 分鐘）",
+    "description": "ptrend__title"
+  },
+  "ptrend__caption": {
+    "description": "ptrend__caption",
+    "message": "每次更新（約每 5 分鐘）記錄 Cursor 模型、其他模型的已用百分比，以及額外用量。垂直虛線標示額度大小改變的時間（例如方案升級）：前後百分比的基準不同。API 沒有提供過往百分比，所以只有安裝後每次更新的數值。"
+  },
+  "ptrend__today": {
+    "message": "今日",
+    "description": "ptrend__today"
+  },
+  "ptrend__cycle": {
+    "message": "本週期",
+    "description": "ptrend__cycle"
+  },
+  "ptrend__rangeLabel": {
+    "message": "時間範圍",
+    "description": "ptrend__rangeLabel"
+  },
+  "ptrend__pctTitle": {
+    "message": "已用百分比",
+    "description": "ptrend__pctTitle"
+  },
+  "ptrend__extraTitle": {
+    "message": "額外用量（美元）",
+    "description": "ptrend__extraTitle"
+  },
+  "ptrend__cursorSeries": {
+    "message": "Cursor 模型",
+    "description": "ptrend__cursorSeries"
+  },
+  "ptrend__otherSeries": {
+    "message": "其他模型",
+    "description": "ptrend__otherSeries"
+  },
+  "ptrend__extraSeries": {
+    "message": "額外用量",
+    "description": "ptrend__extraSeries"
+  },
+  "ptrend__markerLegend": {
+    "message": "額度大小改變（例如方案升級）",
+    "description": "ptrend__markerLegend"
+  },
+  "ptrend__marker": {
+    "message": "額度調整 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "ptrend__marker"
+  },
+  "ptrend__markerTitle": {
+    "message": "$p1$：兩個額度合共約 $p2$ → $p3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    },
+    "description": "ptrend__markerTitle"
+  },
+  "ptrend__since": {
+    "message": "資料由安裝日起（$p1$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "ptrend__since"
+  },
+  "ptrend__none": {
+    "message": "呢個時段暫未有讀數",
+    "description": "ptrend__none"
+  },
+  "ptrend__pctChartLabel": {
+    "message": "Cursor 模型與其他模型已用百分比折線圖",
+    "description": "ptrend__pctChartLabel"
+  },
+  "ptrend__extraChartLabel": {
+    "message": "額外用量折線圖",
+    "description": "ptrend__extraChartLabel"
+  },
+  "models__title": {
+    "message": "模型使用",
+    "description": "models__title"
+  },
+  "models__stackedCaption": {
+    "message": "每日各模型金額（最多 6 個，其餘合併為「其他」）。",
+    "description": "models__stackedCaption"
+  },
+  "models__shareTitle": {
+    "message": "模型佔比",
+    "description": "models__shareTitle"
+  },
+  "models__other": {
+    "message": "其他",
+    "description": "models__other"
+  },
+  "models__model": {
+    "message": "模型",
+    "description": "models__model"
+  },
+  "models__requests": {
+    "message": "請求",
+    "description": "models__requests"
+  },
+  "models__inputTokens": {
+    "message": "輸入",
+    "description": "models__inputTokens"
+  },
+  "models__outputTokens": {
+    "message": "輸出",
+    "description": "models__outputTokens"
+  },
+  "models__cacheRead": {
+    "message": "快取讀取",
+    "description": "models__cacheRead"
+  },
+  "models__cacheWrite": {
+    "message": "快取寫入",
+    "description": "models__cacheWrite"
+  },
+  "models__tokens": {
+    "message": "Token",
+    "description": "models__tokens"
+  },
+  "models__amount": {
+    "message": "金額",
+    "description": "models__amount"
+  },
+  "models__share": {
+    "message": "佔比",
+    "description": "models__share"
+  },
+  "models__covered": {
+    "message": "計入包含用量",
+    "description": "models__covered"
+  },
+  "models__extra": {
+    "message": "額外",
+    "description": "models__extra"
+  },
+  "models__total": {
+    "message": "合計",
+    "description": "models__total"
+  },
+  "models__chartLabel": {
+    "message": "每日各模型金額堆疊長條圖",
+    "description": "models__chartLabel"
+  },
+  "models__aggTitle": {
+    "message": "週期模型彙總（API）",
+    "description": "models__aggTitle"
+  },
+  "models__aggCaption": {
+    "message": "來自「彙總使用事件」；只涵蓋計入包含用量的事件。",
+    "description": "models__aggCaption"
+  },
+  "models__tier": {
+    "message": "等級",
+    "description": "models__tier"
+  },
+  "models__pool": {
+    "message": "額度",
+    "description": "models__pool"
+  },
+  "models__poolTitle": {
+    "message": "按額度",
+    "description": "models__poolTitle"
+  },
+  "models__poolCaption": {
+    "message": "按模型所屬額度加總；額外為額度用滿後按量計費的部分。模型歸入哪個額度，以 Cursor 提供的 Auto 模型清單為先，否則 Grok、Composer、Auto 屬 Cursor 模型，其餘屬其他模型。",
+    "description": "models__poolCaption"
+  },
+  "models__rangeToday": {
+    "message": "今日",
+    "description": "models__rangeToday"
+  },
+  "models__rangeCycle": {
+    "message": "本週期",
+    "description": "models__rangeCycle"
+  },
+  "models__rangeLabel": {
+    "message": "時間範圍",
+    "description": "models__rangeLabel"
+  },
+  "models__todayStacked": {
+    "message": "今日每小時各模型金額（最多 6 個，其餘合併為「其他」）。",
+    "description": "models__todayStacked"
+  },
+  "models__hourLabel": {
+    "message": "$p1$時",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "models__hourLabel"
+  },
+  "models__todayEmpty": {
+    "message": "今日暫未有事件",
+    "description": "models__todayEmpty"
+  },
+  "models__requestsShort": {
+    "message": "$p1$ 次",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "models__requestsShort"
+  },
+  "team__label": {
+    "message": "團隊額度",
+    "description": "team__label"
+  },
+  "team__of": {
+    "message": "$p1$ / $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "team__of"
+  },
+  "team__left": {
+    "message": "尚餘 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "team__left"
+  },
+  "team__overBy": {
+    "message": "超出 $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "team__overBy"
+  },
+  "team__warn": {
+    "message": "快將用盡",
+    "description": "team__warn"
+  },
+  "team__critical": {
+    "message": "幾乎用盡",
+    "description": "team__critical"
+  },
+  "team__over": {
+    "message": "已超出上限",
+    "description": "team__over"
+  },
+  "team__title": {
+    "message": "團隊額度走勢",
+    "description": "team__title"
+  },
+  "team__caption": {
+    "description": "team__caption",
+    "message": "每次更新記錄團隊共用池已用金額（美元），對比團隊硬上限（虛線）。橫軸為整個計費週期；讀數缺漏時不會當作 0。"
+  },
+  "team__series": {
+    "message": "團隊已用",
+    "description": "team__series"
+  },
+  "team__limit": {
+    "message": "團隊硬上限",
+    "description": "team__limit"
+  },
+  "team__since": {
+    "message": "資料由安裝日起（$p1$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "team__since"
+  },
+  "team__none": {
+    "message": "本週期暫未有團隊額度讀數",
+    "description": "team__none"
+  },
+  "team__chartLabel": {
+    "message": "團隊額度已用金額折線圖",
+    "description": "team__chartLabel"
+  },
+  "extra__title": {
+    "message": "額外用量趨勢",
+    "description": "extra__title"
+  },
+  "extra__caption": {
+    "description": "extra__caption",
+    "message": "由週期開始起，按日累計的按量計費（額外）事件金額；橫軸為整個計費週期，沒有額外用量的日子維持不變。下方長條為每日額外金額。"
+  },
+  "extra__series": {
+    "message": "額外用量累計",
+    "description": "extra__series"
+  },
+  "extra__daily": {
+    "message": "每日額外",
+    "description": "extra__daily"
+  },
+  "extra__none": {
+    "message": "本週期暫未有額外用量",
+    "description": "extra__none"
+  },
+  "extra__chartLabel": {
+    "message": "額外用量累計折線圖",
+    "description": "extra__chartLabel"
+  },
+  "extra__dailyLabel": {
+    "message": "每日額外用量長條圖",
+    "description": "extra__dailyLabel"
+  },
+  "breakdown__title": {
+    "message": "每日明細",
+    "description": "breakdown__title"
+  },
+  "breakdown__date": {
+    "message": "日期",
+    "description": "breakdown__date"
+  },
+  "breakdown__requests": {
+    "message": "請求",
+    "description": "breakdown__requests"
+  },
+  "breakdown__tokensIn": {
+    "message": "輸入 Token",
+    "description": "breakdown__tokensIn"
+  },
+  "breakdown__tokensOut": {
+    "message": "輸出 Token",
+    "description": "breakdown__tokensOut"
+  },
+  "breakdown__cache": {
+    "message": "快取 Token",
+    "description": "breakdown__cache"
+  },
+  "breakdown__amount": {
+    "message": "金額",
+    "description": "breakdown__amount"
+  },
+  "breakdown__covered": {
+    "message": "計入包含用量",
+    "description": "breakdown__covered"
+  },
+  "breakdown__extra": {
+    "message": "額外",
+    "description": "breakdown__extra"
+  },
+  "breakdown__cumulative": {
+    "message": "累計",
+    "description": "breakdown__cumulative"
+  },
+  "breakdown__csv": {
+    "message": "匯出 CSV",
+    "description": "breakdown__csv"
+  },
+  "breakdown__csvName": {
+    "message": "cursor-usage-daily-$p1$.csv",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "breakdown__csvName"
+  },
+  "breakdown__empty": {
+    "message": "本週期暫未有事件",
+    "description": "breakdown__empty"
+  },
+  "breakdown__total": {
+    "message": "合計",
+    "description": "breakdown__total"
+  },
+  "events__title": {
+    "message": "事件",
+    "description": "events__title"
+  },
+  "events__time": {
+    "message": "時間",
+    "description": "events__time"
+  },
+  "events__model": {
+    "message": "模型",
+    "description": "events__model"
+  },
+  "events__kind": {
+    "message": "類型",
+    "description": "events__kind"
+  },
+  "events__amount": {
+    "message": "金額",
+    "description": "events__amount"
+  },
+  "events__tokens": {
+    "message": "Token（入／出）",
+    "description": "events__tokens"
+  },
+  "events__cache": {
+    "message": "快取（讀／寫）",
+    "description": "events__cache"
+  },
+  "events__flags": {
+    "message": "標記",
+    "description": "events__flags"
+  },
+  "events__filterModel": {
+    "message": "模型",
+    "description": "events__filterModel"
+  },
+  "events__filterKind": {
+    "message": "類型",
+    "description": "events__filterKind"
+  },
+  "events__filterAll": {
+    "message": "全部",
+    "description": "events__filterAll"
+  },
+  "events__filterText": {
+    "message": "最低金額（美元）",
+    "description": "events__filterText"
+  },
+  "events__shown": {
+    "message": "顯示 $p1$ ／ $p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "events__shown"
+  },
+  "events__more": {
+    "message": "顯示更多",
+    "description": "events__more"
+  },
+  "events__covered": {
+    "message": "計入包含用量",
+    "description": "events__covered"
+  },
+  "events__usageBased": {
+    "message": "額外（按量）",
+    "description": "events__usageBased"
+  },
+  "events__otherKind": {
+    "message": "其他：$p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "events__otherKind"
+  },
+  "events__chargeable": {
+    "message": "可收費",
+    "description": "events__chargeable"
+  },
+  "events__headless": {
+    "message": "無頭",
+    "description": "events__headless"
+  },
+  "events__cloudAgent": {
+    "message": "雲端代理",
+    "description": "events__cloudAgent"
+  },
+  "events__serviceAccount": {
+    "message": "服務帳戶",
+    "description": "events__serviceAccount"
+  },
+  "events__empty": {
+    "message": "沒有符合條件的事件",
+    "description": "events__empty"
+  },
+  "events__csv": {
+    "message": "匯出 CSV",
+    "description": "events__csv"
+  },
+  "events__csvName": {
+    "message": "cursor-usage-events-$p1$.csv",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "events__csvName"
+  },
+  "cycles__title": {
+    "message": "歷史週期",
+    "description": "cycles__title"
+  },
+  "cycles__range": {
+    "message": "週期",
+    "description": "cycles__range"
+  },
+  "cycles__pct": {
+    "message": "最後百分比",
+    "description": "cycles__pct"
+  },
+  "cycles__covered": {
+    "message": "計入包含用量",
+    "description": "cycles__covered"
+  },
+  "cycles__extra": {
+    "message": "額外用量",
+    "description": "cycles__extra"
+  },
+  "cycles__events": {
+    "message": "事件",
+    "description": "cycles__events"
+  },
+  "cycles__eventAmount": {
+    "message": "事件總額",
+    "description": "cycles__eventAmount"
+  },
+  "cycles__snapshots": {
+    "message": "更新次數",
+    "description": "cycles__snapshots"
+  },
+  "cycles__firstSeen": {
+    "message": "首次記錄",
+    "description": "cycles__firstSeen"
+  },
+  "cycles__lastSeen": {
+    "message": "最後記錄",
+    "description": "cycles__lastSeen"
+  },
+  "cycles__note": {
+    "message": "只包含安裝本擴充功能之後記錄到的週期。",
+    "description": "cycles__note"
+  },
+  "cycles__view": {
+    "message": "檢視",
+    "description": "cycles__view"
+  },
+  "cycles__viewing": {
+    "message": "檢視中",
+    "description": "cycles__viewing"
+  },
+  "plan__title": {
+    "message": "方案與上限",
+    "description": "plan__title"
+  },
+  "plan__plan": {
+    "message": "方案",
+    "description": "plan__plan"
+  },
+  "plan__price": {
+    "message": "價格",
+    "description": "plan__price"
+  },
+  "plan__period": {
+    "message": "包含用量週期",
+    "description": "plan__period"
+  },
+  "plan__membership": {
+    "message": "會員類型",
+    "description": "plan__membership"
+  },
+  "plan__subscription": {
+    "message": "訂閱狀態",
+    "description": "plan__subscription"
+  },
+  "plan__pricing": {
+    "message": "定價模式",
+    "description": "plan__pricing"
+  },
+  "plan__seats": {
+    "message": "座位",
+    "description": "plan__seats"
+  },
+  "plan__quota": {
+    "message": "每座位請求額度",
+    "description": "plan__quota"
+  },
+  "plan__yearly": {
+    "message": "年付",
+    "description": "plan__yearly"
+  },
+  "plan__yes": {
+    "message": "是",
+    "description": "plan__yes"
+  },
+  "plan__no": {
+    "message": "否",
+    "description": "plan__no"
+  },
+  "plan__paymentFailed": {
+    "message": "上次付款失敗",
+    "description": "plan__paymentFailed"
+  },
+  "plan__pendingCancel": {
+    "message": "待取消日期",
+    "description": "plan__pendingCancel"
+  },
+  "plan__balance": {
+    "message": "帳戶餘額",
+    "description": "plan__balance"
+  },
+  "plan__hardLimit": {
+    "message": "每月花費上限（硬上限）",
+    "description": "plan__hardLimit"
+  },
+  "plan__ondemandLimit": {
+    "message": "個人按量上限",
+    "description": "plan__ondemandLimit"
+  },
+  "plan__unlimited": {
+    "message": "無上限",
+    "description": "plan__unlimited"
+  },
+  "plan__teamOndemand": {
+    "message": "團隊按量用量",
+    "description": "plan__teamOndemand"
+  },
+  "plan__pooled": {
+    "message": "團隊共用池",
+    "description": "plan__pooled"
+  },
+  "plan__pooledUsed": {
+    "message": "已用",
+    "description": "plan__pooledUsed"
+  },
+  "plan__pooledLimit": {
+    "message": "上限",
+    "description": "plan__pooledLimit"
+  },
+  "plan__pooledRemaining": {
+    "message": "尚餘",
+    "description": "plan__pooledRemaining"
+  },
+  "plan__history": {
+    "message": "方案與上限變更記錄",
+    "description": "plan__history"
+  },
+  "plan__changedAt": {
+    "message": "時間",
+    "description": "plan__changedAt"
+  },
+  "plan__none": {
+    "message": "—",
+    "description": "plan__none"
+  },
+  "plan__autoModels": {
+    "message": "Auto 使用的模型",
+    "description": "plan__autoModels"
+  },
+  "plan__apiMessage": {
+    "message": "API 訊息",
+    "description": "plan__apiMessage"
+  },
+  "plan__bonusNote": {
+    "message": "贈送用量說明",
+    "description": "plan__bonusNote"
+  },
+  "more__title": {
+    "message": "其他資料",
+    "description": "more__title"
+  },
+  "more__legacy": {
+    "message": "舊版請求計數（/api/usage）",
+    "description": "more__legacy"
+  },
+  "more__legacyNote": {
+    "message": "舊式「快速請求」計數，現行方案多數為 0。",
+    "description": "more__legacyNote"
+  },
+  "more__teamSpend": {
+    "message": "本帳戶在團隊用量中的數字",
+    "description": "more__teamSpend"
+  },
+  "more__analytics": {
+    "message": "每日活動（API 提供）",
+    "description": "more__analytics"
+  },
+  "more__day": {
+    "message": "日期",
+    "description": "more__day"
+  },
+  "more__agentRequests": {
+    "message": "Agent 請求",
+    "description": "more__agentRequests"
+  },
+  "more__included": {
+    "message": "包含請求",
+    "description": "more__included"
+  },
+  "more__usageBased": {
+    "message": "按量請求",
+    "description": "more__usageBased"
+  },
+  "more__linesAdded": {
+    "message": "新增行數",
+    "description": "more__linesAdded"
+  },
+  "more__linesDeleted": {
+    "message": "刪除行數",
+    "description": "more__linesDeleted"
+  },
+  "more__accepted": {
+    "message": "已接受行數",
+    "description": "more__accepted"
+  },
+  "more__accepts": {
+    "message": "接受次數",
+    "description": "more__accepts"
+  },
+  "more__applies": {
+    "message": "套用次數",
+    "description": "more__applies"
+  },
+  "more__models": {
+    "message": "當日模型請求",
+    "description": "more__models"
+  },
+  "more__none": {
+    "message": "暫無資料",
+    "description": "more__none"
+  },
+  "more__flags": {
+    "message": "定價旗標",
+    "description": "more__flags"
+  },
+  "more__startOfMonth": {
+    "message": "當月開始",
+    "description": "more__startOfMonth"
+  },
+  "more__requests": {
+    "message": "請求數",
+    "description": "more__requests"
+  },
+  "more__requestsTotal": {
+    "message": "總請求數",
+    "description": "more__requestsTotal"
+  },
+  "more__tokensUsed": {
+    "message": "Token 數",
+    "description": "more__tokensUsed"
+  },
+  "more__maxRequests": {
+    "message": "請求上限",
+    "description": "more__maxRequests"
+  },
+  "more__maxTokens": {
+    "message": "Token 上限",
+    "description": "more__maxTokens"
+  },
+  "more__members": {
+    "message": "團隊成員數",
+    "description": "more__members"
+  },
+  "more__maxUser": {
+    "message": "單一成員最高花費",
+    "description": "more__maxUser"
+  },
+  "more__limitedUsers": {
+    "message": "受限成員數",
+    "description": "more__limitedUsers"
+  },
+  "more__ownSpend": {
+    "message": "本人花費",
+    "description": "more__ownSpend"
+  },
+  "more__ownIncluded": {
+    "message": "本人包含花費",
+    "description": "more__ownIncluded"
+  },
+  "more__ownPct": {
+    "message": "本人包含用量百分比",
+    "description": "more__ownPct"
+  },
+  "diag__title": {
+    "message": "診斷",
+    "description": "diag__title"
+  },
+  "diag__intro": {
+    "message": "每個 API 項目最後一次嘗試的結果。原始回應只存放在本擴充功能內，不會傳送到任何地方；已移除電郵、姓名、各種 ID。",
+    "description": "diag__intro"
+  },
+  "diag__endpoint": {
+    "message": "項目",
+    "description": "diag__endpoint"
+  },
+  "diag__time": {
+    "message": "時間",
+    "description": "diag__time"
+  },
+  "diag__status": {
+    "message": "HTTP",
+    "description": "diag__status"
+  },
+  "diag__duration": {
+    "message": "耗時",
+    "description": "diag__duration"
+  },
+  "diag__error": {
+    "message": "錯誤類別",
+    "description": "diag__error"
+  },
+  "diag__rows": {
+    "message": "寫入筆數",
+    "description": "diag__rows"
+  },
+  "diag__ok": {
+    "message": "成功",
+    "description": "diag__ok"
+  },
+  "diag__never": {
+    "message": "尚未嘗試",
+    "description": "diag__never"
+  },
+  "diag__showRaw": {
+    "message": "顯示原始回應",
+    "description": "diag__showRaw"
+  },
+  "diag__hideRaw": {
+    "message": "收起",
+    "description": "diag__hideRaw"
+  },
+  "diag__noRaw": {
+    "message": "尚未有成功的原始回應",
+    "description": "diag__noRaw"
+  },
+  "diag__rawTitle": {
+    "message": "$p1$ 最後成功的回應（$p2$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "diag__rawTitle"
+  },
+  "diag__fetchNow": {
+    "message": "立即更新",
+    "description": "diag__fetchNow"
+  },
+  "diag__ms": {
+    "message": "$p1$ ms",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "diag__ms"
+  },
+  "diag__runStatus": {
+    "message": "目前狀態",
+    "description": "diag__runStatus"
+  },
+  "diag__dnrOn": {
+    "message": "Origin／Referer 規則：已啟用",
+    "description": "diag__dnrOn"
+  },
+  "diag__dnrOff": {
+    "message": "Origin／Referer 規則：未啟用",
+    "description": "diag__dnrOff"
+  },
+  "diag__extraCheck": {
+    "message": "額外用量核對：API 顯示 $p1$，由事件加總為 $p2$，相差 $p3$。",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      },
+      "p3": {
+        "content": "$3",
+        "example": "1"
+      }
+    },
+    "description": "diag__extraCheck"
+  },
+  "diag__attemptNote": {
+    "message": "「已略過」表示該項目因缺少前置資料（例如用戶 ID）而未有發出請求。",
+    "description": "diag__attemptNote"
+  },
+  "diag__endpoints__teams": {
+    "message": "團隊列表（登入檢查）",
+    "description": "diag__endpoints__teams"
+  },
+  "diag__endpoints__pricing": {
+    "message": "定價旗標與用戶 ID",
+    "description": "diag__endpoints__pricing"
+  },
+  "diag__endpoints__summary": {
+    "message": "用量摘要",
+    "description": "diag__endpoints__summary"
+  },
+  "diag__endpoints__period": {
+    "message": "目前週期用量",
+    "description": "diag__endpoints__period"
+  },
+  "diag__endpoints__cycle": {
+    "message": "目前計費週期",
+    "description": "diag__endpoints__cycle"
+  },
+  "diag__endpoints__monthlyCycle": {
+    "message": "每月計費週期",
+    "description": "diag__endpoints__monthlyCycle"
+  },
+  "diag__endpoints__hardLimit": {
+    "message": "每月花費上限",
+    "description": "diag__endpoints__hardLimit"
+  },
+  "diag__endpoints__planInfo": {
+    "message": "方案資料",
+    "description": "diag__endpoints__planInfo"
+  },
+  "diag__endpoints__stripe": {
+    "message": "訂閱資料",
+    "description": "diag__endpoints__stripe"
+  },
+  "diag__endpoints__teamSpend": {
+    "message": "團隊花費",
+    "description": "diag__endpoints__teamSpend"
+  },
+  "diag__endpoints__legacyUsage": {
+    "message": "舊版請求計數",
+    "description": "diag__endpoints__legacyUsage"
+  },
+  "diag__endpoints__aggregates": {
+    "message": "模型彙總",
+    "description": "diag__endpoints__aggregates"
+  },
+  "diag__endpoints__events": {
+    "message": "使用事件",
+    "description": "diag__endpoints__events"
+  },
+  "diag__endpoints__userAnalytics": {
+    "message": "每日活動",
+    "description": "diag__endpoints__userAnalytics"
+  },
+  "diag__errorClass__unauthorized": {
+    "message": "未登入／無權限",
+    "description": "diag__errorClass__unauthorized"
+  },
+  "diag__errorClass__rate_limited": {
+    "message": "請求過多",
+    "description": "diag__errorClass__rate_limited"
+  },
+  "diag__errorClass__server": {
+    "message": "伺服器錯誤",
+    "description": "diag__errorClass__server"
+  },
+  "diag__errorClass__client": {
+    "message": "請求被拒",
+    "description": "diag__errorClass__client"
+  },
+  "diag__errorClass__network": {
+    "message": "網絡錯誤",
+    "description": "diag__errorClass__network"
+  },
+  "diag__errorClass__timeout": {
+    "message": "逾時",
+    "description": "diag__errorClass__timeout"
+  },
+  "diag__errorClass__parse": {
+    "message": "資料格式不符",
+    "description": "diag__errorClass__parse"
+  },
+  "diag__errorClass__skipped": {
+    "message": "已略過",
+    "description": "diag__errorClass__skipped"
+  },
+  "diag__errorClass__internal": {
+    "message": "內部錯誤",
+    "description": "diag__errorClass__internal"
+  },
+  "db__title": {
+    "message": "資料庫",
+    "description": "db__title"
+  },
+  "db__size": {
+    "message": "檔案大小",
+    "description": "db__size"
+  },
+  "db__rows": {
+    "message": "資料筆數",
+    "description": "db__rows"
+  },
+  "db__export": {
+    "message": "匯出 .sqlite 檔案",
+    "description": "db__export"
+  },
+  "db__exportName": {
+    "message": "cursor-usage-$p1$.sqlite",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "db__exportName"
+  },
+  "db__sizeWarn": {
+    "message": "資料庫已達 $p1$，建議匯出備份。",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "db__sizeWarn"
+  },
+  "db__exportFailed": {
+    "message": "匯出失敗",
+    "description": "db__exportFailed"
+  },
+  "db__tables__snapshots": {
+    "message": "更新快照",
+    "description": "db__tables__snapshots"
+  },
+  "db__tables__events": {
+    "message": "使用事件",
+    "description": "db__tables__events"
+  },
+  "db__tables__fetch_log": {
+    "message": "請求記錄",
+    "description": "db__tables__fetch_log"
+  },
+  "db__tables__cycles": {
+    "message": "計費週期",
+    "description": "db__tables__cycles"
+  },
+  "db__tables__model_aggregates": {
+    "message": "模型彙總",
+    "description": "db__tables__model_aggregates"
+  },
+  "db__tables__plan_history": {
+    "message": "方案記錄",
+    "description": "db__tables__plan_history"
+  },
+  "db__tables__limits_history": {
+    "message": "上限記錄",
+    "description": "db__tables__limits_history"
+  },
+  "db__tables__daily_analytics": {
+    "message": "每日活動",
+    "description": "db__tables__daily_analytics"
+  },
+  "db__tables__extras": {
+    "message": "其他資料",
+    "description": "db__tables__extras"
+  },
+  "db__storageNote": {
+    "message": "資料存放於本擴充功能的私有儲存空間（OPFS），不會離開這部電腦。",
+    "description": "db__storageNote"
+  },
+  "units__dollar": {
+    "message": "美元",
+    "description": "units__dollar"
+  },
+  "units__tokens": {
+    "message": "Token",
+    "description": "units__tokens"
+  },
+  "appDescription": {
+    "message": "每 5 分鐘讀取 cursor.com 用量，存入本機 SQLite，並以圖表顯示。",
+    "description": "appDescription"
+  },
+  "actionTitle": {
+    "message": "Cursor 用量",
+    "description": "actionTitle"
+  },
+  "lang__label": {
+    "message": "語言",
+    "description": "lang__label"
+  },
+  "lang__en": {
+    "description": "lang__en",
+    "message": "English"
+  },
+  "lang__zh_HK": {
+    "description": "lang__zh_HK",
+    "message": "繁體中文（香港）"
+  },
+  "pools__joiner": {
+    "message": "・",
+    "description": "pools__joiner"
+  },
+  "nav__aria": {
+    "message": "章節",
+    "description": "nav__aria"
+  },
+  "punct__list": {
+    "message": "、",
+    "description": "punct__list"
+  },
+  "punct__pair": {
+    "message": "$p1$：$p2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      },
+      "p2": {
+        "content": "$2",
+        "example": "1"
+      }
+    },
+    "description": "punct__pair"
+  },
+  "punct__paren": {
+    "message": "（$p1$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1",
+        "example": "1"
+      }
+    },
+    "description": "punct__paren"
+  },
+  "lang__zh_CN": {
+    "description": "lang__zh_CN",
+    "message": "简体中文"
+  },
+  "lang__zh_TW": {
+    "description": "lang__zh_TW",
+    "message": "繁體中文"
+  },
+  "lang__ja": {
+    "description": "lang__ja",
+    "message": "日本語"
+  },
+  "lang__ko": {
+    "description": "lang__ko",
+    "message": "한국어"
+  }
+}

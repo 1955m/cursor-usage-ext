@@ -1,0 +1,20 @@
+{
+  "customerBalance": 0,
+  "individualMembershipType": "free",
+  "isOnBillableAuto": false,
+  "isOnStudentPlan": false,
+  "isTeamMember": true,
+  "isYearlyPlan": false,
+  "lastPaymentFailed": false,
+  "membershipType": "enterprise",
+  "paymentId": "pay-synthetic",
+  "paymentRecoveryAction": null,
+  "pendingCancellationDate": null,
+  "studentDiscountApplied": false,
+  "teamId": 1000001,
+  "teamMembershipType": "team",
+  "trialEligible": false,
+  "trialLengthDays": 14,
+  "trialWasCancelled": false,
+  "verifiedStudent": false
+}
