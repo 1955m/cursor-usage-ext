@@ -8,3 +8,4 @@ test-results/
 shots/
 *.log
 .DS_Store
+cursor-usage-*.zip

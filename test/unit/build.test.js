@@ -19,6 +19,8 @@ describe('production build', () => {
   });
 
   it('production talks only to cursor.com and ships both languages', () => {
+    const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
+    expect(manifest.version).toBe(pkg.version);
     expect(manifest.default_locale).toBe('en');
     expect(manifest.name).toBe('__MSG_appName__');
     expect(manifest.description).toBe('__MSG_appDescription__');
